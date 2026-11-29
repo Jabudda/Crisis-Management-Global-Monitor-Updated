@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T11:09:18.698664Z",
+  "last_updated": "2026-11-29T11:35:39.320766Z",
   "event_count": 225,
   "events": [
     {
@@ -332,15 +332,18 @@
       "is_ticker": false
     },
     {
-      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones",
-      "description": "Russian attacks killed at least three people and wounded more than a dozen across Ukraine, authorities said Sunday",
-      "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
-      "published": "Sun, 29 Nov 2026 06:06:21 -0500",
+      "title": "Death toll from building collapse in southern Pakistan rises to 16",
+      "description": "Rescuers were still searching for some people believed trapped beneath rubble.",
+      "url": "https://abcnews.com/International/wireStory/death-toll-building-collapse-southern-pakistan-rises-16-138511900",
+      "published": "Sun, 29 Nov 2026 06:14:50 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 22,
       "severity_level": "Critical",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 Death toll from building collapse in southern Pakistan rises to 16"
     },
     {
       "title": "‘Far too much failure’: UN deputy chief’s final call to end violence against women",
@@ -383,9 +386,9 @@
     },
     {
       "title": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-      "description": "Myanmar's military has conducted airstrikes over two days, killing more than 70 people, including children, according to opposition groups and media reports",
+      "description": "The military-backed government did not immediately comment.",
       "url": "https://abcnews.com/International/wireStory/myanmar-opposition-groups-report-70-killed-military-airstrikes-138510354",
-      "published": "Sun, 29 Nov 2026 02:02:47 -0500",
+      "published": "Sun, 29 Nov 2026 06:13:43 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 21,
@@ -510,17 +513,6 @@
       "ticker_label": "🪖 16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work"
     },
     {
-      "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-      "description": "Leader Kim Jong Un reportedly visited facilities that produce nuclear ingredients and called for building more nuclear weapons to cope with threats from the U.S. and South Korea.",
-      "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-      "published": "Thu, 26 Nov 2026 08:31:28 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 17,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Credit rating agency S&P may downgrade France's credit rating",
       "description": "Credit rating agency S&P on Friday maintained France's A+ credit rating but lowered its outlook for the country to negative from stable, warning of a possible downgrade as the country struggles to bring down its budget deficit.",
       "url": "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
@@ -577,20 +569,6 @@
       "ticker_label": "🌪️ AI-generated lawsuits flood German courts"
     },
     {
-      "title": "Death toll from building collapse in southern Pakistan rises to 16",
-      "description": "Officials say the death toll from the collapse of a six-story residential building under construction in Pakistan’s southern port city of Karachi has risen to 16 after rescuers recovered eight more bodies over the past 24 hours",
-      "url": "https://abcnews.com/International/wireStory/death-toll-building-collapse-southern-pakistan-rises-16-138511900",
-      "published": "Sun, 29 Nov 2026 06:05:03 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "mass_casualty",
-      "ticker_emoji": "🚑",
-      "ticker_label": "🚑 Death toll from building collapse in southern Pakistan rises to 16"
-    },
-    {
       "title": "Maritime trade stagnates amid geopolitical uncertainty",
       "description": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
@@ -628,6 +606,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Somalia: Famine risk decreases in Baidoa – but millions still going hungry"
+    },
+    {
+      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "description": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+      "published": "Sun, 29 Nov 2026 10:50:38 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Russian strikes on Ukraine kill three as Moscow claims to capture village"
     },
     {
       "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
@@ -681,6 +673,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Doctors Without Borders 'outraged' after staff killed in Gaza"
+    },
+    {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "description": "Saudi Arabia has been facing mounting pressure after the Iran war erupted.",
+      "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
+      "published": "Sun, 29 Nov 2026 06:16:44 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks"
     },
     {
       "title": "Explosion at a school in eastern Afghanistan kills 10, wounds 110",
@@ -938,6 +944,17 @@
       "ticker_label": "🪖 Dozens killed in Myanmar military strikes on wedding venue and school"
     },
     {
+      "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+      "description": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+      "published": "Sun, 29 Nov 2026 10:19:27 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
       "description": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
@@ -961,6 +978,31 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 How permanent crisis fuels an appetite for radical change"
+    },
+    {
+      "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones",
+      "description": "Russia and Ukraine have escalated their aerial strikes in recent months.",
+      "url": "https://abcnews.com/International/wireStory/russian-attacks-kill-3-ukraine-moscow-downed-1000-138511552",
+      "published": "Sun, 29 Nov 2026 06:15:34 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones"
+    },
+    {
+      "title": "Family outraged after bride-to-be killed in suspected DUI crash by repeat offender: ‘It’s just so wrong’",
+      "description": "Police say Diego Arreola caused the Courtney Campbell Causeway crash that killed Leanna Blaize Albertson-Czerwinski, 27, of Tarpon Springs, Florida.",
+      "url": "https://www.foxnews.com/us/family-outraged-bride-to-be-killed-suspected-dui-crash-repeat-offender-just-so-wrong",
+      "published": "Sun, 29 Nov 2026 06:00:46 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "Fugitive football coach fled into woods of small mountain town; a year later, hunt for truth faces steep climb",
@@ -1342,6 +1384,17 @@
       "is_ticker": false
     },
     {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "description": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "published": "Sun, 29 Nov 2026 06:29:44 -0500",
+      "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Sudan's lost generation: War is stealing the childhood of millions",
       "description": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
       "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
@@ -1379,17 +1432,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 As Spain votes, what could change for Europe?"
-    },
-    {
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "description": "Pakistan's military is sending troops to Saudi Arabia to bolster defenses against Houthi rebel attacks from Yemen",
-      "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541",
-      "published": "Sun, 29 Nov 2026 06:07:08 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
@@ -1501,20 +1543,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Norse Atlantic airline suspends all flights, on brink of bankruptcy amid rising fuel costs"
-    },
-    {
-      "title": "Christians increasingly targeted across Europe as watchdog warns of rising hostility",
-      "description": "Anti-Christian hate crimes in Europe rose 44% last year, says the Vienna observatory, which documented 2,465 incidents in 2025 across the continent.",
-      "url": "https://www.foxnews.com/world/christians-increasingly-targeted-across-europe-watchdog-warns-rising-hostility",
-      "published": "Wed, 25 Nov 2026 11:51:21 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Christians increasingly targeted across Europe as watchdog warns of rising hostility"
     },
     {
       "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
@@ -2061,17 +2089,6 @@
       "ticker_label": "💥 Israeli West Bank settler industries are strangling the Palestinian economy"
     },
     {
-      "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
-      "description": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 10:19:27 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
       "description": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
       "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
@@ -2083,7 +2100,7 @@
       "is_ticker": false
     },
     {
-      "title": "Spain elections live: Polls open as Sanchez, Feijoo seek to become PM",
+      "title": "Spain elections live: Sanchez, Feijoo in PM race; far right Vox eyes gains",
       "description": "Voters across Spain are heading to the polls to decide future of PM Sanchez's government.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
       "published": "Sun, 29 Nov 2026 09:40:55 +0000",
@@ -2131,17 +2148,6 @@
       "description": "Democratic indicators may be abysmally low in the MENA region, but Arab democracy is not dead.",
       "url": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
       "published": "Sun, 29 Nov 2026 07:11:21 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Spain votes as far right eyes first government role in half a century",
-      "description": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
-      "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
-      "published": "Sun, 29 Nov 2026 04:50:30 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2284,7 +2290,7 @@
       "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - IV Time 2026-11-29 04:08:59 UTC 2026-11-29 04:08:59 UTC at epicenter Location 33.850°N 118.455°W Depth 12.35 km (7.67 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
-      "published": "2026-11-29T10:15:05.638Z",
+      "published": "2026-11-29T11:17:21.684Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2306,7 +2312,7 @@
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "published": "2026-11-29T10:54:17.211Z",
+      "published": "2026-11-29T11:29:15.751Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2653,11 +2659,11 @@
       "is_ticker": false
     },
     {
-      "title": "Pregnant inmate escapes in New Mexico prison transport SUV during Whataburger stop",
-      "description": "Pregnant inmate Rebecca Taylor escaped a New Mexico corrections vehicle during a Whataburger stop in Albuquerque following a prenatal appointment.",
-      "url": "https://www.foxnews.com/us/pregnant-inmate-escapes-new-mexico-prison-transport-suv-whataburger-stop",
-      "published": "Fri, 27 Nov 2026 05:55:03 -0500",
-      "source": "Fox News US",
+      "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
+      "description": "Spain's election could end Pedro Sánchez's eight years of Socialist rule as polls show the People's Party and Vox nearing the 176-seat majority mark.",
+      "url": "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+      "published": "Sun, 29 Nov 2026 06:11:54 -0500",
+      "source": "Fox News World",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
