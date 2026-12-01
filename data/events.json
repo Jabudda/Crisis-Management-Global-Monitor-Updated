@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T02:46:00.893301Z",
+  "last_updated": "2026-12-01T03:18:37.446704Z",
   "event_count": 228,
   "events": [
     {
@@ -110,6 +110,20 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Ebola deaths in DR Congo top 6,000"
+    },
+    {
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 02:05:08 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 29,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Los Angeles braces for 'life-threatening' storms and flash floods"
     },
     {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -258,14 +272,17 @@
     },
     {
       "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "description": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+      "description": "Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.",
       "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 00:21:48 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 22,
       "severity_level": "Critical",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 US judge pauses planned firing squad execution of Fort Hood attacker"
     },
     {
       "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
@@ -700,20 +717,6 @@
       "severity_score": 14,
       "severity_level": "High",
       "is_ticker": false
-    },
-    {
-      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-      "description": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 14:28:39 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 14,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Ukraine curbing of news reports on Russian strikes criticised by press freedom group"
     },
     {
       "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
@@ -2152,7 +2155,7 @@
       "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
       "description": "PAGER - GREEN ShakeMap - VI DYFI? - V Time 2026-11-30 18:01:30 UTC 2026-11-30 18:01:30 UTC at epicenter Location 39.296°N 119.070°W Depth 6.00 km (3.73 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
-      "published": "2026-12-01T02:43:29.807Z",
+      "published": "2026-12-01T03:12:56.782Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2174,7 +2177,7 @@
       "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
       "description": "PAGER - GREEN ShakeMap - VIII DYFI? - IV Time 2026-11-30 03:07:41 UTC 2026-11-30 03:07:41 UTC at epicenter Location 51.769°N 177.149°E Depth 10.00 km (6.21 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-      "published": "2026-12-01T02:25:51.040Z",
+      "published": "2026-12-01T03:17:45.050Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2207,7 +2210,7 @@
       "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - VI Time 2026-11-28 19:41:21 UTC 2026-11-28 19:41:21 UTC at epicenter Location 33.852°N 118.470°W Depth 12.75 km (7.92 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "published": "2026-12-01T02:35:54.442Z",
+      "published": "2026-12-01T02:48:55.368Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2218,7 +2221,7 @@
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "published": "2026-12-01T02:41:05.723Z",
+      "published": "2026-12-01T03:04:04.629Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2499,17 +2502,6 @@
       "ticker_label": "💥 Newborn baby who lost mum to Ebola survives disease"
     },
     {
-      "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
-      "description": "Quebec’s highest court has temporarily allowed provincial lawmakers to take their seats without swearing allegiance to King Charles III",
-      "url": "https://abcnews.com/International/wireStory/quebec-court-ruling-allows-lawmakers-skip-swearing-allegiance-138542268",
-      "published": "Mon, 30 Nov 2026 15:44:47 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Pakistani and 2 Chinese astronauts return to Earth after China’s first space mission with foreigner",
       "description": "The launch was the first joint flight involving Chinese and foreign astronauts.",
       "url": "https://abcnews.com/International/wireStory/pakistani-2-chinese-astronauts-return-earth-after-chinas-138520842",
@@ -2525,6 +2517,17 @@
       "description": "Personal items belonging to Margaret Thatcher, including a fragment of the Berlin Wall, will be sold at auction next month",
       "url": "https://abcnews.com/International/wireStory/margaret-thatchers-belongings-including-fragment-berlin-wall-sold-138534349",
       "published": "Mon, 30 Nov 2026 10:55:27 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
+      "description": "Quebec’s highest court has temporarily allowed provincial lawmakers to take their seats without swearing allegiance to King Charles III",
+      "url": "https://abcnews.com/International/wireStory/quebec-court-ruling-allows-lawmakers-skip-swearing-allegiance-138542268",
+      "published": "Mon, 30 Nov 2026 15:44:47 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
