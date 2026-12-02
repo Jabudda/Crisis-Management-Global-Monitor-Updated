@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T11:14:24.656380Z",
+  "last_updated": "2026-12-02T11:39:51.129511Z",
   "event_count": 227,
   "events": [
     {
@@ -15,20 +15,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ California storm prompts emergency rescues as flooding intensifies"
-    },
-    {
-      "title": "World remembers legendary investor Warren Buffett after his death at 96",
-      "description": "Warren Buffett's death is drawing reaction from the business and philanthropy worlds, as well as friends and family from the Berkshire Hathaway legend's Nebraska hometown. He died Tuesday at age 96. Shortly after his company announced his passing, the internet was flooded with tributes from business titans who expressed deep respect for Buffett's unmatched business acumen. But most also chose to remember Buffett's virtuous way of living. Many emphasized his deep generosity and commitment to improving the world. FRANCE 24's Emilie Musset reports from New York City, United States.",
-      "url": "https://www.france24.com/en/video/20261202-world-remembers-legendary-investor-warren-buffett-after-his-death-at-96",
-      "published": "Wed, 02 Dec 2026 11:12:00 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 40,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ World remembers legendary investor Warren Buffett after his death at 96"
     },
     {
       "title": "US forces hit suspected drug-running speedboat in Caribbean, killing six in latest strike",
@@ -96,6 +82,20 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’"
+    },
+    {
+      "title": "Gaza storm live: 20,000 tents flooded, 2,000 buildings at risk of collapse",
+      "description": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
+      "published": "Wed, 02 Dec 2026 07:42:12 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 29,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Gaza storm live: 20,000 tents flooded, 2,000 buildings at risk of collapse"
     },
     {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -232,20 +232,6 @@
       "is_ticker": false
     },
     {
-      "title": "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
-      "description": "Local authorities report that a Russian strike on a bus station in Kharkiv, Ukraine, killed at least six people and injured 12 others",
-      "url": "https://abcnews.com/International/wireStory/russian-strike-kharkiv-bus-station-kills-6-wounds-138592078",
-      "published": "Wed, 02 Dec 2026 04:30:19 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 22,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 A Russian strike on Kharkiv bus station kills 6 and wounds 12"
-    },
-    {
       "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
       "description": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
@@ -272,6 +258,17 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Toronto police make arrests, shut down conference allegedly organized by designated terrorist group"
+    },
+    {
+      "title": "Advances in HIV treatment allow patients 'to live a normal, healthy life'",
+      "description": "People living with HIV can now lead normal, healthy lives with a single daily pill costing less than $100 a year. New treatments, including long-acting injectables, offer further possibilities, but access to these technologies remains inaccessible in certain parts of the world. USAID funding cuts have threatened advances made in sub-Saharan Africa, with interruptions to treatment increasing the risk of drug resistance. “If the drugs are interrupted, this gives the virus the opportunity to adapt to the drugs and generate resistance,” explains Professor Ravindra Gupta, Co-Director of the Hong Kong Jockey Club Global Health Institute at the University of Cambridge. Gupta, who helped cure the London patient of HIV, reflects on subsequent cases of long-term remission and the challenges of developing safer, more widely applicable cures. “It shows that the principle is there. We can do it.”",
+      "url": "https://www.france24.com/en/advances-in-hiv-treatment-allow-patients-to-live-a-normal-healthy-life",
+      "published": "Tue, 01 Dec 2026 20:28:38 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 21,
+      "severity_level": "Critical",
+      "is_ticker": false
     },
     {
       "title": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity",
@@ -358,20 +355,6 @@
       "ticker_label": "🪖 Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack"
     },
     {
-      "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
-      "description": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-      "published": "Wed, 02 Dec 2026 07:42:12 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ Gaza storm live: Enclave facing worsening humanitarian situation"
-    },
-    {
       "title": "Trump officials warn US companies of China risks amid Nvidia scandal",
       "description": "Government warns of ‘elevated risks’ and says all companies doing business in China ‘should be concerned’ The United States on Monday issued a dire new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with US laws and may cause them to rethink their relationships there. In a joint notice issued by the state department and the homeland security department, along with the US trade representative, the Trump administration said American and other foreign companies were at risk for the confiscation of proprietary information and products, punishment for complying with US export laws, and travel disruptions in and out of China for Chinese and foreign executives and workers. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
@@ -398,6 +381,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Canadian government detects suspected AI-assisted cyberattack"
+    },
+    {
+      "title": "A Russian strike on Kharkiv bus station kills 6 and wounds 12",
+      "description": "At least six people have been killed and 12 injured in a Russian strike on a bus station in Kharkiv, Ukraine",
+      "url": "https://abcnews.com/International/wireStory/russian-strike-kharkiv-bus-station-kills-6-wounds-138592078",
+      "published": "Wed, 02 Dec 2026 06:06:26 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 A Russian strike on Kharkiv bus station kills 6 and wounds 12"
     },
     {
       "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
@@ -540,17 +537,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Warren Buffett: Oracle of Omaha dies"
-    },
-    {
-      "title": "Lebanon: Hezbollah supporters take to streets over arms court referral",
-      "description": "Lebanon’s cabinet on Tuesday referred the seizure of Hezbollah explosives to a special judicial body, prompting protests by the Iran-backed group’s supporters who blocked roads around Beirut. The army said a soldier was struck by a car and killed during the unrest amid mounting government pressure on Hezbollah to disarm.",
-      "url": "https://www.france24.com/en/video/20261202-lebanon-hezbollah-supporters-take-to-streets-over-arms-court-referral",
-      "published": "Wed, 02 Dec 2026 11:06:23 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High",
-      "is_ticker": false
     },
     {
       "title": "Hezbollah supporters take to Beirut streets over explosives court referral",
@@ -914,6 +900,20 @@
       "is_ticker": false
     },
     {
+      "title": "Nvidia chief accused of 'willful blindness' over US national security risks",
+      "description": "A senior Republican lawmaker accused Nvidia CEO Jensen Huang of “willful blindness” to national security risks on Tuesday after Huang denied disclosing secrets during an affair with a suspected Chinese spy. House Foreign Affairs Committee Chairman Brian Mast questioned Huang’s awareness of security risks surrounding Nvidia’s chips following a closed-door session.",
+      "url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks",
+      "published": "Wed, 02 Dec 2026 04:26:22 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Nvidia chief accused of 'willful blindness' over US national security risks"
+    },
+    {
       "title": "Judge halts firing squad execution of mass killer",
       "description": "The planned firing squad execution of an ex-US army psychiatrist who killed 13 people on a military base has been temporarily halted by a federal judge - just days before it was due to take place.",
       "url": "https://news.sky.com/story/judge-halts-firing-squad-execution-of-fort-hood-shooter-who-killed-13-people-13618595",
@@ -956,7 +956,7 @@
       "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
       "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
       "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 10:12:34 GMT",
+      "published": "Wed, 02 Dec 2026 11:26:40 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 12,
@@ -976,6 +976,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Live: Saudi Arabia strikes cities across Yemen, Houthi media reports"
+    },
+    {
+      "title": "'Too big to regulate'? Jensen Huang, Nvidia and AI oversight",
+      "description": "Can fallen masters of the universe ever find redemption? Reinstated Nvidia boss Jensen Huang is trading in his signature black leather jacket this week for a suit and tie to meet with US Congress. He is answering everything from why the publicly traded AI-leading firm valued at $3 trillion broke its own compliance rules to bring back its boss, to whether his extramarital affair opened a backdoor for China to circumvent US trade rules and profit from the world’s most powerful chips.",
+      "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
+      "published": "Tue, 01 Dec 2026 20:21:35 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "Mother of slain college hockey player allegedly killed by illegal immigrant vows long fight for justice",
@@ -1050,17 +1061,6 @@
       "url": "https://www.cnn.com/2022/03/22/world/air-pollution-2021-iqair-report-climate/index.html",
       "published": "Tue, 22 Mar 2022 16:43:47 GMT",
       "source": "CNN World",
-      "type": "rss",
-      "severity_score": 11,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Nvidia's Huang acknowledged some chips were 'diverted' to China, US lawmaker says",
-      "description": "US Democratic lawmaker Gregory Meeks on Tuesday said Nvidia CEO Jensen Huang had admitted that some of the company's chips had been \"diverted\" to China. Meek's statement came on the heels of House Foreign Affairs Committee Chairman Brian Mast accusing Huang of “willful blindness” to national security risks following a closed-door session.",
-      "url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks",
-      "published": "Wed, 02 Dec 2026 04:26:22 GMT",
-      "source": "France24",
       "type": "rss",
       "severity_score": 11,
       "severity_level": "High",
@@ -1322,7 +1322,7 @@
       "title": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
       "description": "NATO foreign ministers are gathering in Brussels to discuss how to confront Moscow as the war in Ukraine drags on and the US challenges the alliance from within. Follow DW for the latest.",
       "url": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Wed, 2 Dec 2026 09:30:00 GMT",
+      "published": "Wed, 2 Dec 2026 11:35:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 8,
@@ -1356,20 +1356,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Legendary investor Warren Buffett dead at 96"
-    },
-    {
-      "title": "Pentagon accuses China of testing a space-based weapon",
-      "description": "The Pentagon on Tuesday said that China had tested a space-based weapon system and argued that space was now broadly recognised as \"a warfighting domain\". The US military in September admitted to having deployed its own weapons in Earth's orbit.",
-      "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
-      "published": "Wed, 02 Dec 2026 10:48:10 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Pentagon accuses China of testing a space-based weapon"
     },
     {
       "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
@@ -1862,7 +1848,7 @@
       "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
       "description": "China and North Korea are celebrating their deepening cooperation during North Korean leader Kim Jong Un's state visit to China",
       "url": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
-      "published": "Wed, 02 Dec 2026 04:40:35 -0500",
+      "published": "Wed, 02 Dec 2026 06:06:26 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
@@ -2041,7 +2027,7 @@
       "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
       "description": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
       "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 10:48:04 GMT",
+      "published": "Wed, 02 Dec 2026 11:20:30 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2064,6 +2050,17 @@
       "description": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
       "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 02:40:16 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "MLB lockout begins after failure to agree deal",
+      "description": "The start of the 2027 Major League Baseball season is in doubt after owners and the players' union fail to agree on a collective bargaining agreement.",
+      "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 07:26:22 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2097,17 +2094,6 @@
       "description": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
       "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 15:36:57 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Trump given ‘magnificent’ rug with his face on it",
-      "description": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
-      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 19:43:01 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2554,6 +2540,17 @@
       "description": "Sales of new light passenger vehicles in France jumped in November, with electric cars accounting for 47 percent of the total. Together with plug-in hybrid cars, electric car sales surpassed those of internal combustion engine cars. French legacy carmakers are increasingly under competitive pressure from Chinese automakers, while Tesla is making a strong comeback. But first: Nvidia's stock rose to a two-week high as CEO Jensen Huang faced a grilling on Capitol Hill.",
       "url": "https://www.france24.com/en/tv-shows/business/20261201-nearly-one-in-two-new-cars-sold-in-france-is-electric",
       "published": "Tue, 01 Dec 2026 21:50:25 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "AI-generated kissing photos of Donald Trump and Natalie Harp go viral again",
+      "description": "AI-generated photos purporting to show Donald Trump on a romantic Thanksgiving getaway with his White House aide Natalie Harp have gone viral, reigniting rumours about their relationship. An invisible SynthID watermark reveals the images were created using OpenAI tools. Similar fake kissing photos circulated in September. Harp's proximity to the president has fuelled speculation, but these fabricated images provide no evidence of an affair, as Vedika Bahl explains in Truth or Fake.",
+      "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261201-ai-generated-kissing-photos-of-donald-trump-and-natalie-harp-go-viral-again",
+      "published": "Tue, 01 Dec 2026 20:47:54 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 1,
