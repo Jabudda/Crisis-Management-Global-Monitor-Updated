@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T10:14:46.548545Z",
+  "last_updated": "2026-12-02T10:40:32.578127Z",
   "event_count": 227,
   "events": [
     {
@@ -260,20 +260,6 @@
       "ticker_label": "💥 Toronto police make arrests, shut down conference allegedly organized by designated terrorist group"
     },
     {
-      "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
-      "description": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-      "published": "Mon, 30 Nov 2026 05:00:00 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Can Duterte's 'drug war' trial restore faith in international justice?"
-    },
-    {
       "title": "Advances in HIV treatment allow patients 'to live a normal, healthy life'",
       "description": "People living with HIV can now lead normal, healthy lives with a single daily pill costing less than $100 a year. New treatments, including long-acting injectables, offer further possibilities, but access to these technologies remains inaccessible in certain parts of the world. USAID funding cuts have threatened advances made in sub-Saharan Africa, with interruptions to treatment increasing the risk of drug resistance. “If the drugs are interrupted, this gives the virus the opportunity to adapt to the drugs and generate resistance,” explains Professor Ravindra Gupta, Co-Director of the Hong Kong Jockey Club Global Health Institute at the University of Cambridge. Gupta, who helped cure the London patient of HIV, reflects on subsequent cases of long-term remission and the challenges of developing safer, more widely applicable cures. “It shows that the principle is there. We can do it.”",
       "url": "https://www.france24.com/en/advances-in-hiv-treatment-allow-patients-to-live-a-normal-healthy-life",
@@ -341,15 +327,32 @@
       "ticker_label": "🪖 Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'"
     },
     {
-      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-      "description": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
-      "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 19:24:34 GMT",
+      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "description": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 19:05:05 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Inside a West Bank church set on fire by Israeli extremists"
+    },
+    {
+      "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+      "description": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+      "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+      "published": "Wed, 02 Dec 2026 10:10:35 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak"
     },
     {
       "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
@@ -480,6 +483,20 @@
       "is_ticker": false
     },
     {
+      "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
+      "description": "The first vaccine designed specifically to protect against a rare virus that causes Ebola has begun testing in Congo, where the disease has killed more than 6,000 people in the country’s deadliest outbreak",
+      "url": "https://abcnews.com/International/wireStory/testing-ebola-vaccine-begins-congo-6000-people-died-138562980",
+      "published": "Tue, 01 Dec 2026 16:38:20 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 17,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died"
+    },
+    {
       "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
       "description": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
@@ -492,6 +509,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96"
+    },
+    {
+      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "description": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 01:54:24 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack"
     },
     {
       "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
@@ -925,18 +956,15 @@
       "ticker_label": "🪖 Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine"
     },
     {
-      "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
-      "description": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
-      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
-      "published": "Wed, 02 Dec 2026 04:44:15 +0000",
-      "source": "Al Jazeera",
+      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "description": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 10:12:34 GMT",
+      "source": "BBC News",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Iran threatens Gulf oil exports as Trump says he’s not looking for a deal"
+      "is_ticker": false
     },
     {
       "title": "Live: Saudi Arabia strikes cities across Yemen, Houthi media reports",
@@ -953,8 +981,8 @@
       "ticker_label": "🪖 Live: Saudi Arabia strikes cities across Yemen, Houthi media reports"
     },
     {
-      "title": "Too big to regulate? Jensen Huang, Nvidia and AI oversight",
-      "description": "Do fallen masters of the universe do redemption? Jensen Huang trading in his signature black leather jacket for a suit and tie as the recently reinstated Nvidia co-founder does the rounds in Congress. Huang to answer on everything from why a publicly-traded 3-trillion-dollar company that's world leader in AI computing broke its own compliance rules to bring back the boss to whether Huang’s extramarital affair opened a backdoor for China to profit from the world’s most powerful chips.",
+      "title": "'Too big to regulate'? Jensen Huang, Nvidia and AI oversight",
+      "description": "Can fallen masters of the universe ever find redemption? Reinstated Nvidia boss Jensen Huang is trading in his signature black leather jacket this week for a suit and tie to meet with US Congress. He is answering everything from why the publicly traded AI-leading firm valued at $3 trillion broke its own compliance rules to bring back its boss, to whether his extramarital affair opened a backdoor for China to circumvent US trade rules and profit from the world’s most powerful chips.",
       "url": "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
       "published": "Tue, 01 Dec 2026 20:21:35 GMT",
       "source": "France24",
@@ -1096,17 +1124,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 China espionage: \"Whether or not Nvidia was aware, it should be held accountable\", expert says"
-    },
-    {
-      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-      "description": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-      "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 14:11:21 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
@@ -1461,11 +1478,22 @@
       "is_ticker": false
     },
     {
-      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
-      "description": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 16:44:17 GMT",
-      "source": "BBC News",
+      "title": "Delcy Rodríguez says Venezuela will issue pardons in December for protest participants",
+      "description": "Venezuela’s acting President Delcy Rodríguez plans to issue pardons in December for those involved in opposition-led protests",
+      "url": "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877",
+      "published": "Tue, 01 Dec 2026 17:34:43 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 7,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Greek students solve housing problems by becoming ‘refugees’",
+      "description": "A century-old refugee housing estate is coming back to life as Greek property rentals soar out of reach of students.",
+      "url": "https://www.aljazeera.com/news/2026/12/2/greece-housing-challenges-students?traffic_source=rss",
+      "published": "Wed, 02 Dec 2026 10:02:28 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 6,
       "severity_level": "Medium",
@@ -1521,6 +1549,17 @@
       "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
       "published": "Mon, 30 Nov 2026 15:10:33 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "India’s lower house passes landmark legislation to expand Parliament",
+      "description": "India’s lower house of Parliament has passed a landmark bill to expand the national legislature and reserve more seats for women",
+      "url": "https://abcnews.com/International/wireStory/indias-lower-house-passes-landmark-legislation-expand-parliament-138562660",
+      "published": "Tue, 01 Dec 2026 13:28:16 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 6,
       "severity_level": "Medium",
@@ -1602,17 +1641,6 @@
       "ticker_label": "💥 Lebanon: Hezbollah protesters block roads over weapons case"
     },
     {
-      "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
-      "description": "Paraguayan police have arrested former first lady Leticia Ocampos, expanding an investigation into a major bank collapse",
-      "url": "https://abcnews.com/International/wireStory/paraguay-bank-collapse-probe-widens-arrest-lady-leticia-138576333",
-      "published": "Tue, 01 Dec 2026 14:39:03 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine",
       "description": "Cambodian Prime Minister Hun Manet has ordered an investigation into claims that citizens are being lured to Russia with job offers, only to be forced into fighting in Ukraine",
       "url": "https://abcnews.com/International/wireStory/cambodia-investigate-viral-plea-purportedly-man-forced-fight-138592351",
@@ -1624,29 +1652,15 @@
       "is_ticker": false
     },
     {
-      "title": "Trump’s threats have united Canada like never before, former prime ministers say",
-      "description": "Former Canadian Prime Ministers Stephen Harper and Jean Chrétien say they have never seen Canada so united",
-      "url": "https://abcnews.com/International/wireStory/trumps-threats-united-canada-former-prime-ministers-138554206",
-      "published": "Mon, 30 Nov 2026 23:50:17 -0500",
+      "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband",
+      "description": "Paraguayan police have arrested former first lady Leticia Ocampos, expanding an investigation into a major bank collapse",
+      "url": "https://abcnews.com/International/wireStory/paraguay-bank-collapse-probe-widens-arrest-lady-leticia-138576333",
+      "published": "Tue, 01 Dec 2026 14:39:03 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
       "is_ticker": false
-    },
-    {
-      "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
-      "description": "Russia has fired drones and missiles at Kyiv and other Ukrainian cities",
-      "url": "https://abcnews.com/International/wireStory/russia-fires-drones-ukraine-zelenskyy-warns-ballistic-missile-138557086",
-      "published": "Tue, 01 Dec 2026 09:50:28 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles"
     },
     {
       "title": "Beagle sniffing out threats to America's food supply intercepts nearly 15,000 pounds of agricultural products",
@@ -1804,6 +1818,17 @@
       "is_ticker": false
     },
     {
+      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+      "description": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+      "published": "Wed, 02 Dec 2026 05:22:26 -0500",
+      "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
       "description": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
       "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
@@ -1837,6 +1862,17 @@
       "is_ticker": false
     },
     {
+      "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
+      "description": "China and North Korea are celebrating their deepening cooperation during North Korean leader Kim Jong Un's state visit to China",
+      "url": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
+      "published": "Wed, 02 Dec 2026 04:40:35 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Car bomb shakes town in north-central Mexico, with no injuries reported",
       "description": "A car bomb has exploded in a town in north-central Mexico",
       "url": "https://abcnews.com/International/wireStory/car-bomb-shakes-town-north-central-mexico-injuries-138576271",
@@ -1849,17 +1885,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Car bomb shakes town in north-central Mexico, with no injuries reported"
-    },
-    {
-      "title": "China and North Korea draw closer as Xi says he and Kim agree to deepen cooperation",
-      "description": "China and North Korea are celebrating their deepening cooperation during North Korean leader Kim Jong Un's state visit to China",
-      "url": "https://abcnews.com/International/wireStory/china-north-korea-draw-closer-xi-kim-agree-138591813",
-      "published": "Wed, 02 Dec 2026 04:40:35 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low",
-      "is_ticker": false
     },
     {
       "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
@@ -1911,6 +1936,17 @@
       "url": "https://www.dw.com/en/india-news-rajya-sabha-debates-parliament-expansion-after-lok-sabha-nod/live-80112968?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Wed, 2 Dec 2026 06:48:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Suspicious package investigated at British airbase that includes US personnel",
+      "description": "Authorities are investigating reports of a suspicious package at a British air force base housing U.S. and NATO intelligence personnel",
+      "url": "https://abcnews.com/International/wireStory/suspicious-package-investigated-british-airbase-includes-us-personnel-138576062",
+      "published": "Tue, 01 Dec 2026 14:26:14 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low",
@@ -1994,10 +2030,10 @@
       "is_ticker": false
     },
     {
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 04:45:43 GMT",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "description": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 10:18:44 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2016,10 +2052,10 @@
       "is_ticker": false
     },
     {
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "description": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 22:32:29 GMT",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 04:45:43 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2049,6 +2085,17 @@
       "is_ticker": false
     },
     {
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "description": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 22:32:29 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
       "description": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
       "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
@@ -2060,10 +2107,10 @@
       "is_ticker": false
     },
     {
-      "title": "French mother sentenced to 16 years for role as IS propagandist",
-      "description": "Émilie König admitted joining the armed group in Syria and her role in radicalising others at a trial in Paris.",
-      "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 11:16:35 GMT",
+      "title": "Trump given ‘magnificent’ rug with his face on it",
+      "description": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 19:43:01 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2071,11 +2118,11 @@
       "is_ticker": false
     },
     {
-      "title": "Ford to end car production in Germany after more than 100 years",
-      "description": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 13:54:09 GMT",
-      "source": "BBC News",
+      "title": "The resurgence of Bangladesh’s Jamaat-e-Islami",
+      "description": "Sreenivasan Jain challenges the leader of Bangladesh's Jamaat-e-Islami on the party’s past and vision for the future.",
+      "url": "https://www.aljazeera.com/video/the-india-report/2026/12/2/the-resurgence-of-bangladeshs-jamaat-e-islami?traffic_source=rss",
+      "published": "Wed, 02 Dec 2026 10:00:34 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
@@ -2086,28 +2133,6 @@
       "description": "Iran's currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
       "url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss",
       "published": "Wed, 02 Dec 2026 06:02:06 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "OpenAI models beat UK watchdog’s toughest-ever cybersecurity test",
-      "description": "AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures.",
-      "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss",
-      "published": "Wed, 02 Dec 2026 05:03:15 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Papua New Guinea rejects Bougainville’s bid for independence",
-      "description": "Lawmakers vote against ratifying a referendum in which residents of Bougainville overwhelmingly chose independence.",
-      "url": "https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss",
-      "published": "Wed, 02 Dec 2026 04:50:35 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2561,28 +2586,6 @@
       "is_ticker": false
     },
     {
-      "title": "UNESCO adds Black Christ pilgrimage and Maya cooking traditions to cultural heritage list",
-      "description": "UNESCO has added the pilgrimage honoring the Black Christ of Esquipulas and Guatemala’s Maya sauces, known as recados, to its list of intangible cultural heritage",
-      "url": "https://abcnews.com/International/wireStory/unesco-adds-black-christ-pilgrimage-maya-cooking-traditions-138571569",
-      "published": "Tue, 01 Dec 2026 12:45:56 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "A royal look for the perfect shot at Thailand’s Buddhist temples",
-      "description": "At Bangkok’s Buddhist temples, tourists dress in traditional Thai clothing to pose for photographs",
-      "url": "https://abcnews.com/International/wireStory/royal-perfect-shot-thailands-buddhist-temples-138585488",
-      "published": "Wed, 02 Dec 2026 00:46:21 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Poland urges NATO to destroy Russian missiles, drones before they land in Europe",
       "description": "Poland is urging its NATO allies to find ways to destroy Russian missiles and drones before they land in Europe",
       "url": "https://abcnews.com/International/wireStory/poland-urges-nato-destroying-russian-missiles-drones-land-138591720",
@@ -2608,32 +2611,10 @@
       "is_ticker": false
     },
     {
-      "title": "Greek islands seek UNESCO recognition for centuries-old cheesemaking tradition",
-      "description": "Beyond feta, Greece’s Cyclades islands boast a rich cheesemaking tradition shaped by rugged landscapes, centuries-old techniques and generations of farming families",
-      "url": "https://abcnews.com/International/wireStory/greek-islands-seek-unesco-recognition-centuries-cheesemaking-tradition-138555519",
-      "published": "Tue, 01 Dec 2026 02:30:39 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Why the end of Pedro Sánchez's tenure in Spain has thrilled Trump and Europe's far right",
-      "description": "The electoral victory by Spain’s conservatives and far-right parties that ousted the progressive government of Pedro Sánchez sets the stage for a major shift in policy priorities for the European nation",
-      "url": "https://abcnews.com/International/wireStory/end-pedro-snchezs-tenure-spain-thrilled-trump-europes-138554969",
-      "published": "Tue, 01 Dec 2026 09:10:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Germany prepares to deploy almost 5,000 troops in Lithuania next year",
-      "description": "German Defense Minister Boris Pistorius visits Lithuania to review preparations for the permanent deployment of German troops",
-      "url": "https://abcnews.com/International/wireStory/germany-prepares-deploy-5000-troops-lithuania-year-138567321",
-      "published": "Tue, 01 Dec 2026 10:30:03 -0500",
+      "title": "UNESCO adds Black Christ pilgrimage and Maya cooking traditions to cultural heritage list",
+      "description": "UNESCO has added the pilgrimage honoring the Black Christ of Esquipulas and Guatemala’s Maya sauces, known as recados, to its list of intangible cultural heritage",
+      "url": "https://abcnews.com/International/wireStory/unesco-adds-black-christ-pilgrimage-maya-cooking-traditions-138571569",
+      "published": "Tue, 01 Dec 2026 12:45:56 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2653,6 +2634,28 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Russian missile incident in Poland poses a new challenge to NATO as allies mull how to respond"
+    },
+    {
+      "title": "Germany prepares to deploy almost 5,000 troops in Lithuania next year",
+      "description": "German Defense Minister Boris Pistorius visits Lithuania to review preparations for the permanent deployment of German troops",
+      "url": "https://abcnews.com/International/wireStory/germany-prepares-deploy-5000-troops-lithuania-year-138567321",
+      "published": "Tue, 01 Dec 2026 10:30:03 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "A royal look for the perfect shot at Thailand’s Buddhist temples",
+      "description": "At Bangkok’s Buddhist temples, tourists dress in traditional Thai clothing to pose for photographs",
+      "url": "https://abcnews.com/International/wireStory/royal-perfect-shot-thailands-buddhist-temples-138585488",
+      "published": "Wed, 02 Dec 2026 00:46:21 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
     },
     {
       "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
