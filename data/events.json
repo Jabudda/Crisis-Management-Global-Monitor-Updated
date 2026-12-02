@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T01:48:49.615264Z",
+  "last_updated": "2026-12-02T02:20:44.526703Z",
   "event_count": 226,
   "events": [
     {
@@ -110,6 +110,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Russia strikes key Ukrainian bridge in major daytime attack"
+    },
+    {
+      "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
+      "description": "Authorities have yet to establish whether the explosions are connected as experts report a rise in bomb attacks.",
+      "url": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
+      "published": "Wed, 02 Dec 2026 01:46:52 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 30,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Two explosions rock Mexico’s Zacatecas state amid cartel turf war"
     },
     {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -408,20 +422,6 @@
       "severity_score": 19,
       "severity_level": "High",
       "is_ticker": false
-    },
-    {
-      "title": "Heavy rain pummels California in US as millions face flood risk",
-      "description": "Heavy rain and flash floods pound California as an El Nino-driven storm sweeps across the state.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
-      "published": "Tue, 01 Dec 2026 20:49:37 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 18,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ Heavy rain pummels California in US as millions face flood risk"
     },
     {
       "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
@@ -837,6 +837,17 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 13,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
+      "title": "Lebanese soldier killed during Hezbollah protests",
+      "description": "A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
+      "published": "Wed, 02 Dec 2026 01:53:44 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 12,
       "severity_level": "High",
       "is_ticker": false
     },
@@ -1306,7 +1317,7 @@
     },
     {
       "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
-      "description": "Tennessee death row killer Christa Pike will leave prison infirmary for housing with inmate contact, two months after surviving a botched lethal injection.",
+      "description": "Tennessee death row killer Christa Pike will leave a prison infirmary for housing with inmate contact, two months after surviving a botched lethal injection.",
       "url": "https://www.foxnews.com/us/tennessee-agrees-move-killer-christa-pike-out-isolation-after-survived-execution",
       "published": "Tue, 01 Dec 2026 20:33:53 -0500",
       "source": "Fox News US",
@@ -2076,17 +2087,6 @@
       "is_ticker": false
     },
     {
-      "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
-      "description": "Leticia Ocampos Villate, the wife of former President Santiago Pena, is among dozens of people arrested in case.",
-      "url": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
-      "published": "Tue, 01 Dec 2026 20:54:35 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Markets digest bank earnings after recent turmoil",
       "description": "No description available.",
       "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
@@ -2577,17 +2577,6 @@
       "is_ticker": false
     },
     {
-      "title": "Germany prepares to deploy almost 5,000 troops in Lithuania next year",
-      "description": "German Defense Minister Boris Pistorius visits Lithuania to review preparations for the permanent deployment of German troops",
-      "url": "https://abcnews.com/International/wireStory/germany-prepares-deploy-5000-troops-lithuania-year-138567321",
-      "published": "Tue, 01 Dec 2026 10:30:03 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Russian missile incident in Poland poses a new challenge to NATO as allies mull how to respond",
       "description": "NATO is struggling to decide on how to respond to three Russian missiles striking Polish territory last month",
       "url": "https://abcnews.com/International/wireStory/russian-missile-incident-poland-poses-new-challenge-nato-138567429",
@@ -2600,6 +2589,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Russian missile incident in Poland poses a new challenge to NATO as allies mull how to respond"
+    },
+    {
+      "title": "Germany prepares to deploy almost 5,000 troops in Lithuania next year",
+      "description": "German Defense Minister Boris Pistorius visits Lithuania to review preparations for the permanent deployment of German troops",
+      "url": "https://abcnews.com/International/wireStory/germany-prepares-deploy-5000-troops-lithuania-year-138567321",
+      "published": "Tue, 01 Dec 2026 10:30:03 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
     },
     {
       "title": "Meet Gambia's fathers fighting against female genital cutting",
