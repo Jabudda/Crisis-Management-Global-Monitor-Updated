@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T20:40:33.778313Z",
+  "last_updated": "2026-12-03T21:12:19.054520Z",
   "event_count": 226,
   "events": [
     {
@@ -82,20 +82,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique"
-    },
-    {
-      "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
-      "description": "Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 15:35:08 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 28,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board"
     },
     {
       "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
@@ -345,7 +331,7 @@
     },
     {
       "title": "Germany news: Merkel issues warning about likely AfD state premier",
-      "description": "The ex-chancellor called on members of her CDU not to support the far right in Saxony-Anhalt. Meanwhile, Berlin has summoned the Russian ambassador after the German embassy in Kyiv was strike by a drone. DW has more.",
+      "description": "The ex-chancellor called on members of her CDU not to support the far right in Saxony-Anhalt. Meanwhile, Berlin has summoned the Russian ambassador after the German embassy in Kyiv was strike by a drone.",
       "url": "https://www.dw.com/en/germany-news-merkel-issues-warning-about-likely-afd-state-premier/live-80126284?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Thu, 3 Dec 2026 10:03:00 GMT",
       "source": "Deutsche Welle",
@@ -717,6 +703,20 @@
       "is_ticker": false
     },
     {
+      "title": "Bitcoin plunges on encryption warnings",
+      "description": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
+      "published": "Thu, 03 Dec 2026 20:29:09 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Bitcoin plunges on encryption warnings"
+    },
+    {
       "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
       "description": "The UN-mandated 'stabilisation' force will include troops from several countries.",
       "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
@@ -872,6 +872,17 @@
       "ticker_label": "🪖 Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
     },
     {
+      "title": "Masked French police attack protesters outside high school",
+      "description": "Masked French police officers violently dispersed student protesters and their parents outside a high school.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss",
+      "published": "Thu, 03 Dec 2026 20:52:10 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
       "description": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
@@ -990,20 +1001,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding"
-    },
-    {
-      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-      "description": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 16:18:50 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 11,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ Jerusalem Daily: Child drowns after heavy rain floods Gaza"
     },
     {
       "title": "These were the best and worst places for air quality in 2021, new report shows",
@@ -1260,10 +1257,10 @@
       "ticker_label": "💥 Possible Michigan serial killer’s glowing obituary resurfaces after remains of 4 missing women found at home"
     },
     {
-      "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "description": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 20:11:57 GMT",
+      "published": "Thu, 03 Dec 2026 21:11:03 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 8,
@@ -1535,17 +1532,6 @@
       "ticker_label": "🪖 Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'"
     },
     {
-      "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
-      "description": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 15:42:21 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 7,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
       "description": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with resistance firming to Labor’s looming legislation threatening to shatter hopes of bipartisan cooperation. Guardian Australia understands the draft laws – covering datacentres, copyright, and privacy and safety issues – will not be released this year, as Anthony Albanese had pledged in September. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
@@ -1612,7 +1598,7 @@
       "is_ticker": false
     },
     {
-      "title": "Salvadoran soldiers in Haiti: A PR stunt for President Bukele or real progress on the ground?",
+      "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
       "description": "Salvadoran troops that deployed to Haiti in late October have helped Haitian forces regain ground in the capital, Port-au-Prince, that was lost to gangs for years. Residents have largely welcomed the operation, but questions remain amid a lack of transparency and over what Haiti's future might look like once its capital is reclaimed.",
       "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
       "published": "Thu, 03 Dec 2026 18:46:17 GMT",
@@ -1649,17 +1635,6 @@
       "description": "A huge fire swept through Manila’s densely populated Parola community, engulfing rows of homes",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/manila-fire-injures-five-people-displaces-hundreds-of-families?traffic_source=rss",
       "published": "Thu, 03 Dec 2026 17:08:35 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
-      "description": "Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 15:53:12 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
@@ -1860,8 +1835,8 @@
       "is_ticker": false
     },
     {
-      "title": "Vatican finds ‘many’ nuns, friars abused by superiors in new report",
-      "description": "Vatican commission faults Catholic Church for 'gaslighting' abuse victims, says 24,000 cases reported last year alone.",
+      "title": "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
+      "description": "Vatican commission report faults the church for 'gaslighting' abuse victims, says 24,000 cases reported last year alone.",
       "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss",
       "published": "Thu, 03 Dec 2026 20:09:38 +0000",
       "source": "Al Jazeera",
@@ -2116,6 +2091,39 @@
       "is_ticker": false
     },
     {
+      "title": "UK court finds eight activists guilty over break-in at Israel-linked firm",
+      "description": "Prosecutor alleged the group targeted the factory because of its links to Elbit Systems.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/uk-court-finds-eight-activists-guilty-over-break-in-at-israel-linked-firm?traffic_source=rss",
+      "published": "Thu, 03 Dec 2026 20:49:33 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+      "description": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump’s intervention.",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+      "published": "Thu, 03 Dec 2026 20:45:35 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+      "description": "Israel's Prime Minister-designate Gadi Eisenkot faces a Sunday deadline to form the next governing coalition",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+      "published": "Thu, 03 Dec 2026 20:30:29 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Jared Kushner sues publisher over book claiming he controlled ‘slush fund’",
       "description": "The book alleges Kushner received billions from Middle Eastern leaders in his role as a senior government adviser.",
       "url": "https://www.aljazeera.com/news/2026/12/3/jared-kushner-sues-publisher-over-book-claiming-he-controlled-slush-fund?traffic_source=rss",
@@ -2175,17 +2183,6 @@
       "description": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
       "published": "Thu, 03 Dec 2026 17:11:02 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
-      "description": "US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.",
-      "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss",
-      "published": "Thu, 03 Dec 2026 16:14:19 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2315,9 +2312,9 @@
     },
     {
       "title": "M 4.0 - 8 km WSW of Manhattan Beach, CA",
-      "description": "ShakeMap - III DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.849°N 118.484°W Depth 12.14 km (7.54 mi)",
+      "description": "ShakeMap - IV DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.849°N 118.484°W Depth 12.14 km (7.54 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
-      "published": "2026-12-03T20:39:11.517Z",
+      "published": "2026-12-03T21:07:05.421Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2416,7 +2413,7 @@
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "description": "PAGER - GREEN ShakeMap - VI DYFI? - VI Time 2026-11-28 17:30:29 UTC 2026-11-28 17:30:29 UTC at epicenter Location 33.857°N 118.460°W Depth 12.82 km (7.97 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "published": "2026-12-03T19:41:47.089Z",
+      "published": "2026-12-03T21:09:28.089Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
