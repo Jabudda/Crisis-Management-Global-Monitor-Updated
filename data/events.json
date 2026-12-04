@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T18:13:42.463209Z",
+  "last_updated": "2026-12-04T18:37:11.424662Z",
   "event_count": 229,
   "events": [
     {
@@ -45,7 +45,7 @@
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 15:41:38 GMT",
+      "published": "Fri, 04 Dec 2026 18:19:52 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 39,
@@ -322,20 +322,6 @@
       "severity_score": 23,
       "severity_level": "Critical",
       "is_ticker": false
-    },
-    {
-      "title": "Nepal declares thousands missing in August floods dead, clearing way for closure",
-      "description": "Nepal has declared thousands missing in August's devastating floods as dead, including hundreds of foreign nationals",
-      "url": "https://abcnews.com/International/wireStory/nepal-declares-thousands-missing-august-floods-dead-clearing-138625196",
-      "published": "Thu, 03 Dec 2026 08:06:21 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 23,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ Nepal declares thousands missing in August floods dead, clearing way for closure"
     },
     {
       "title": "Five die at Russian nuclear arms centre",
@@ -778,6 +764,20 @@
       "ticker_label": "🪖 Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'"
     },
     {
+      "title": "Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary",
+      "description": "Police in Indonesia say the death toll from unrest in Indonesia’s Papua region has risen to 62",
+      "url": "https://abcnews.com/International/wireStory/death-toll-rises-62-unrest-indonesias-papua-region-138658932",
+      "published": "Fri, 04 Dec 2026 13:22:45 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary"
+    },
+    {
       "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
       "description": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
@@ -975,7 +975,7 @@
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 16:09:39 GMT",
+      "published": "Fri, 04 Dec 2026 18:24:10 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 9,
@@ -1268,6 +1268,20 @@
       "is_ticker": false
     },
     {
+      "title": "Russia summons UK, French ambassadors over Macron-Burnham transcript branded fake",
+      "description": "The U.K. ambassador to Russia has been summoned over a transcript of a conversation about the Ukraine war between British and French leaders",
+      "url": "https://abcnews.com/International/wireStory/russia-summons-uk-french-ambassadors-alleged-macron-burnham-138658515",
+      "published": "Fri, 04 Dec 2026 06:34:46 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Russia summons UK, French ambassadors over Macron-Burnham transcript branded fake"
+    },
+    {
       "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
       "description": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Geneva.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
@@ -1440,17 +1454,6 @@
       "ticker_label": "💥 Japanese court backs overseas same-sex marriage for first time"
     },
     {
-      "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
-      "description": "Supporters chanting \"Elections now!\" have welcomed Edmundo Gonzalez Urrutia back to Venezuela. The former presidential candidate returns to a country where Nicolas Maduro is gone and no election date has been set.",
-      "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 4 Dec 2026 05:22:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Joshua Wong appeals his 10-year prison term in Hong Kong national security case",
       "description": "Hong Kong pro-democracy activist Joshua Wong is appealing the 10-year prison sentence he received for his second conviction under a national security law",
       "url": "https://abcnews.com/International/wireStory/joshua-wong-appeals-10-year-prison-term-hong-138655460",
@@ -1465,7 +1468,7 @@
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 17:01:21 GMT",
+      "published": "Fri, 04 Dec 2026 18:33:59 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 5,
@@ -1489,6 +1492,17 @@
       "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
       "published": "Thu, 03 Dec 2026 07:24:02 -0500",
       "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Crete: Protests as more and more refugees arrive from Libya",
+      "description": "Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.",
+      "url": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 4 Dec 2026 18:33:00 GMT",
+      "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -1522,17 +1536,6 @@
       "url": "https://www.france24.com/en/video/20261204-french-presidential-hopefuls-to-set-out-visions-for-ai-at-paris-summit",
       "published": "Fri, 04 Dec 2026 14:52:52 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "122 bodies found in storage facility and communal graves in South Africa funeral homes investigation",
-      "description": "The discovery of 122 bodies that were meant to have been cremated has prompted an investigation into alleged malpractice by funeral homes in South Africa",
-      "url": "https://abcnews.com/International/wireStory/122-bodies-found-storage-facility-communal-graves-south-138633421",
-      "published": "Thu, 03 Dec 2026 10:17:38 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -1760,6 +1763,17 @@
       "is_ticker": false
     },
     {
+      "title": "Pope approves ouster of 2 Eastern Rite patriarchs under new rule to remove problematic leaders",
+      "description": "Pope Leo XIV has approved the ouster of two Eastern Rite Catholic patriarchs who were removed by their fellow bishops",
+      "url": "https://abcnews.com/International/wireStory/pope-approves-ouster-2-eastern-rite-patriarchs-new-138660206",
+      "published": "Fri, 04 Dec 2026 13:22:43 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Swiss officials seek help identifying a heavily mummified alpinist found in a glacier",
       "description": "Officials in central Switzerland have issued an appeal for help identifying a mummified body found in a glacier",
       "url": "https://abcnews.com/International/wireStory/swiss-officials-seek-identifying-heavily-mummified-alpinist-found-138659946",
@@ -1774,10 +1788,10 @@
       "ticker_label": "💥 Swiss officials seek help identifying a heavily mummified alpinist found in a glacier"
     },
     {
-      "title": "Criminal groups tighten grip across the Brazilian Amazon, now in over half its cities",
-      "description": "A new report finds that criminal groups have expanded their reach across the Brazilian Amazon and now operate in more than half its municipalities",
-      "url": "https://abcnews.com/International/wireStory/criminal-groups-tighten-grip-brazilian-amazon-now-half-138626760",
-      "published": "Thu, 03 Dec 2026 07:02:21 -0500",
+      "title": "UN expresses concern as Kosovo expels two of its officials over security claims",
+      "description": "The United Nations has expressed concern over Kosovo's expulsion of two of its officials",
+      "url": "https://abcnews.com/International/wireStory/expresses-concern-kosovo-expels-officials-security-claims-138658719",
+      "published": "Fri, 04 Dec 2026 13:22:47 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
@@ -1840,32 +1854,21 @@
       "is_ticker": false
     },
     {
-      "title": "Ice Love: 80-year-old ice dancers glide across Budapest's City Park rink as it marks 100 years",
-      "description": "Two octogenarian ice dancers glide gracefully through the winter air at Budapest's City Park Ice Rink",
-      "url": "https://abcnews.com/International/wireStory/ice-love-80-year-ice-dancers-glide-budapests-138625048",
-      "published": "Thu, 03 Dec 2026 07:34:14 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 2,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government",
-      "description": "For the tiny and dwindling Christian population in Israel, this season of Advent is filled with hopeful expectation – not just for Christmas but for a new Israeli government that could better support and empower Arab communities like theirs",
-      "url": "https://abcnews.com/International/wireStory/nazareth-jesus-hometown-christians-prepare-christmas-hope-new-138657453",
-      "published": "Fri, 04 Dec 2026 02:16:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 2,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Devils and grim reapers join St. Nicholas in a pre-Christmas tradition",
       "description": "In the Czech village of Lidečko, devils join St. Nicholas in a unique pre-Christmas tradition",
       "url": "https://abcnews.com/International/wireStory/devils-grim-reapers-join-st-nicholas-pre-christmas-138660538",
       "published": "Fri, 04 Dec 2026 08:25:25 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Bruised hearts and resignation as residents of Senegalese town await survivors of deadly shipwreck",
+      "description": "Cheikh Amadou Sarr managed to dissuade his son twice from taking the sea route from Senegal to Spain, a voyage so dangerous it’s been dubbed “Barcelona or die.”",
+      "url": "https://abcnews.com/International/wireStory/bruised-hearts-resignation-residents-senegalese-town-await-survivors-138657454",
+      "published": "Fri, 04 Dec 2026 01:57:29 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 2,
@@ -1901,7 +1904,7 @@
       "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
       "description": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
       "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 17:30:48 GMT",
+      "published": "Fri, 04 Dec 2026 18:34:47 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2256,7 +2259,7 @@
       "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
       "description": "ShakeMap - IV DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.850°N 118.477°W Depth 12.70 km (7.89 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
-      "published": "2026-12-04T16:48:43.096Z",
+      "published": "2026-12-04T18:12:41.716Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2300,7 +2303,7 @@
       "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-11-30 13:36:01 UTC 2026-11-30 13:36:01 UTC at epicenter Location 16.475°N 93.598°W Depth 138.61 km (86.13 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-      "published": "2026-12-02T03:06:14.141Z",
+      "published": "2026-12-04T18:15:26.881Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2531,10 +2534,10 @@
       "is_ticker": false
     },
     {
-      "title": "Serb ex-leader Vucic’s party to boycott presidential vote, upping chances for students’ candidate",
-      "description": "Serbia's former populist President Aleksandar Vucic's party has voted to boycott the upcoming presidential election",
-      "url": "https://abcnews.com/International/wireStory/serb-leader-vucics-party-boycott-presidential-vote-upping-138647653",
-      "published": "Fri, 04 Dec 2026 02:27:55 -0500",
+      "title": "Planes drops leaflets over Havana calling for free elections",
+      "description": "Two small planes dropped leaflets over Havana on Friday, demanding rights like free elections and free speech",
+      "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
+      "published": "Fri, 04 Dec 2026 13:19:16 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2553,10 +2556,10 @@
       "is_ticker": false
     },
     {
-      "title": "Analysis: India’s parliamentary expansion draws scrutiny over gerrymandering and gains for Modi",
-      "description": "Prime Minister Narendra Modi has initiated a significant electoral overhaul in India, aiming to expand Parliament and redraw voting boundaries before the 2029 general election",
-      "url": "https://abcnews.com/International/wireStory/indias-parliamentary-expansion-draws-scrutiny-gerrymandering-political-gains-138628937",
-      "published": "Thu, 03 Dec 2026 23:26:13 -0500",
+      "title": "Brazil Supreme Court reviews law that would reduce ex-president Bolsonaro's sentence",
+      "description": "Brazil’s Supreme Court is examining the constitutionality of a law that would reduce former President Jair Bolsonaro's 27-year prison sentence for attempting a coup",
+      "url": "https://abcnews.com/International/wireStory/brazils-supreme-court-reviews-law-reduce-president-bolsonaros-138666073",
+      "published": "Fri, 04 Dec 2026 10:49:01 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2564,10 +2567,10 @@
       "is_ticker": false
     },
     {
-      "title": "Brazil Supreme Court reviews law that would reduce ex-president Bolsonaro's sentence",
-      "description": "Brazil’s Supreme Court is examining the constitutionality of a law that would reduce former President Jair Bolsonaro's 27-year prison sentence for attempting a coup",
-      "url": "https://abcnews.com/International/wireStory/brazils-supreme-court-reviews-law-reduce-president-bolsonaros-138666073",
-      "published": "Fri, 04 Dec 2026 10:49:01 -0500",
+      "title": "Ethiopia scraps the prime minister’s post. 3 things to know as Abiy moves to the presidency",
+      "description": "Ethiopian lawmakers have voted to scrap the prime minister’s post and make Abiy Ahmed an executive president",
+      "url": "https://abcnews.com/International/wireStory/ethiopia-scraps-prime-ministers-post-3-things-abiy-138664389",
+      "published": "Fri, 04 Dec 2026 09:47:38 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2586,10 +2589,10 @@
       "is_ticker": false
     },
     {
-      "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
-      "description": "Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and regulations in his push to make Canada an energy superpower",
-      "url": "https://abcnews.com/International/wireStory/carney-concedes-canada-miss-climate-targets-shifts-investment-138634593",
-      "published": "Thu, 03 Dec 2026 12:55:47 -0500",
+      "title": "European leaders meet in Paris to take aim at Russia's shadow fleet",
+      "description": "Top diplomats from across Europe are meeting in Paris to intensify action against Russia's shadow fleet",
+      "url": "https://abcnews.com/International/wireStory/european-leaders-meet-paris-aim-russias-shadow-fleet-138659217",
+      "published": "Fri, 04 Dec 2026 06:35:34 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2597,10 +2600,10 @@
       "is_ticker": false
     },
     {
-      "title": "3 men charged with trying to enter UK steel plant that forges barrels for Ukraine guns",
-      "description": "Three British men have been charged with trying to enter a U.K. military-operated steel plant",
-      "url": "https://abcnews.com/International/wireStory/3-men-charged-enter-uk-steel-plant-forges-138637384",
-      "published": "Thu, 03 Dec 2026 11:34:57 -0500",
+      "title": "Philippine VP testifies in impeachment trial on charge of having unexplained wealth",
+      "description": "Philippine Vice President Sara Duterte has taken the witness stand in her impeachment trial",
+      "url": "https://abcnews.com/International/wireStory/philippine-vice-president-testifies-impeachment-trial-charge-unexplained-138657273",
+      "published": "Fri, 04 Dec 2026 02:54:55 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2608,10 +2611,10 @@
       "is_ticker": false
     },
     {
-      "title": "Ethiopia scraps the prime minister’s post. 3 things to know as Abiy moves to the presidency",
-      "description": "Ethiopian lawmakers have voted to scrap the prime minister’s post and make Abiy Ahmed an executive president",
-      "url": "https://abcnews.com/International/wireStory/ethiopia-scraps-prime-ministers-post-3-things-abiy-138664389",
-      "published": "Fri, 04 Dec 2026 09:47:38 -0500",
+      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+      "description": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
+      "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
+      "published": "Fri, 04 Dec 2026 05:38:25 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2633,10 +2636,10 @@
       "ticker_label": "💥 After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home"
     },
     {
-      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
-      "description": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
-      "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
-      "published": "Fri, 04 Dec 2026 05:38:25 -0500",
+      "title": "Serb ex-leader Vucic’s party to boycott presidential vote, upping chances for students’ candidate",
+      "description": "Serbia's former populist President Aleksandar Vucic's party has voted to boycott the upcoming presidential election",
+      "url": "https://abcnews.com/International/wireStory/serb-leader-vucics-party-boycott-presidential-vote-upping-138647653",
+      "published": "Fri, 04 Dec 2026 02:27:55 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
