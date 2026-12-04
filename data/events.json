@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T12:16:04.494381Z",
+  "last_updated": "2026-12-04T12:39:29.872500Z",
   "event_count": 228,
   "events": [
     {
@@ -24,17 +24,6 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 43,
-      "severity_level": "Critical",
-      "is_ticker": false
-    },
-    {
-      "title": "Explosion at Russian nuclear research center kills 5 employees",
-      "description": "Five were killed in a fire at Russia's secretive Sarov nuclear center after an ammunition site blast, according to the center, which said there was no threat to the public or environment.",
-      "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 4 Dec 2026 10:48:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 36,
       "severity_level": "Critical",
       "is_ticker": false
     },
@@ -92,6 +81,17 @@
       "ticker_label": "🚨 Victims of French racist shooting outraged that far right planned to attend memorial"
     },
     {
+      "title": "Explosion at Russian nuclear research center kills 5 employees",
+      "description": "The five people killed worked at an \"experimental assembly site\" in the secretive Russian city of Sarov.",
+      "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 4 Dec 2026 12:17:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 29,
+      "severity_level": "Critical",
+      "is_ticker": false
+    },
+    {
       "title": "Five killed in serious incident at Russian nuclear weapons research centre",
       "description": "Five people have died in an \"emergency\" that triggered a fire at Russia's main nuclear arms research centre, officials said.",
       "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
@@ -132,6 +132,17 @@
       "ticker_category": "airline_disaster",
       "ticker_emoji": "✈️",
       "ticker_label": "✈️ 'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy"
+    },
+    {
+      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+      "description": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 09:21:24 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 27,
+      "severity_level": "Critical",
+      "is_ticker": false
     },
     {
       "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
@@ -202,17 +213,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn"
-    },
-    {
-      "title": "Indonesian police report at least 62 people killed in Papua unrest",
-      "description": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 07:57:49 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 25,
-      "severity_level": "Critical",
-      "is_ticker": false
     },
     {
       "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
@@ -333,17 +333,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Houthi rebels strike central Riyadh for first time in years-long war"
-    },
-    {
-      "title": "Five dead in explosives accident at Russian nuclear centre, officials say",
-      "description": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 09:21:24 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 20,
-      "severity_level": "Critical",
-      "is_ticker": false
     },
     {
       "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
@@ -700,20 +689,6 @@
       "is_ticker": false
     },
     {
-      "title": "LA firefighters rebuke streamer for social media stunt during flooding — and it may cost him",
-      "description": "The LAFD says a streamer's viral video of rafting down the flooded Los Angeles River triggered a 68-minute search with two helicopters and 100+ personnel.",
-      "url": "https://www.foxnews.com/us/la-firefighters-rebuke-streamer-social-media-stunt-flooding-may-cost-him",
-      "published": "Thu, 03 Dec 2026 09:14:32 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ LA firefighters rebuke streamer for social media stunt during flooding — and it may cost him"
-    },
-    {
       "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
       "description": "He'd spent years backpacking around the world, and Japanese traveler Daisuke Kajiyama was finally ready to return home to pursue his long-held dream of opening up a guesthouse.",
       "url": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html",
@@ -784,7 +759,7 @@
     },
     {
       "title": "Twenty years of FRANCE 24: Different times, different journalism?",
-      "description": "It's been 20 years since we flicked the switch on FRANCE 24, followed by 20 years of reporting from the four corners of the globe in English, French, Arabic and Spanish. It also means 20 years of The FRANCE 24 Debate, where panellists bring their differing perspectives on a fast-changing world. The speed and quick pace of live news today come up against the even speedier instant answers of chatbots and faster pace of TikTok videos. We ask our panel if it's politics that have changed our media, or the evolution of the media since 2006 that’s changed our politics.",
+      "description": "It's been 20 years since we flicked the switch on FRANCE 24, followed by two decades of reporting from the four corners of the globe in English, French, Arabic and Spanish. We've also brought you 20 years of The FRANCE 24 Debate, where panellists bring their differing perspectives on a fast-changing world. The speed and quick pace of live news today come up against the even speedier instant answers of chatbots and faster pace of TikTok videos. We ask our panel if it's politics that have changed our media, or the evolution of the media since 2006 that’s changed our politics.",
       "url": "https://www.france24.com/en/tv-shows/the-debate/20261204-twenty-years-of-france-24-different-times-different-journalism",
       "published": "Fri, 04 Dec 2026 01:51:05 GMT",
       "source": "France24",
@@ -1221,6 +1196,17 @@
       "ticker_label": "🪖 BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms"
     },
     {
+      "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+      "description": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 12:02:10 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
       "description": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
       "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
@@ -1264,17 +1250,6 @@
       "description": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her.",
       "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
       "published": "Fri, 04 Dec 2026 08:20:17 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Marseille fan charged after violence at Europa League match against Levski",
-      "description": "Marseille's UEFA Europa League match against Levski Sofia was the focus of attention after allegations of Nazi salutes.",
-      "url": "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 08:01:18 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
@@ -1341,6 +1316,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 'Crazy' November record heat hit levels not expected until the 2030s"
+    },
+    {
+      "title": "Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'",
+      "description": "Western allies are meeting in Paris to tighten the noose on Russia's war economy. The European Commission has disbursed nearly €1.8 billion to Ukraine. Follow DW.",
+      "url": "https://www.dw.com/en/ukraine-paris-conference-to-raise-pressure-on-russia-s-shadow-fleet/live-80140321?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 4 Dec 2026 12:21:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'"
     },
     {
       "title": "Norway: Nobel Peace Prize chair set to be replaced",
@@ -1416,6 +1405,20 @@
       "severity_score": 8,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "Amazon warns Mamdani’s delivery push could send jobs and businesses packing and more top headlines",
+      "description": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "url": "https://www.foxnews.com/us/amazon-warns-mamdanis-delivery-push-could-send-businesses-packing-more-top-headlines",
+      "published": "Fri, 04 Dec 2026 07:33:21 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Amazon warns Mamdani’s delivery push could send jobs and businesses packing and more top headlines"
     },
     {
       "title": "Daughter says dad caught with human skeleton is 'not a serial killer'; police rule out link to missing student",
@@ -1659,17 +1662,6 @@
       "is_ticker": false
     },
     {
-      "title": "EU says Meta failed to spot scam AI ads on Facebook and Instagram",
-      "description": "The European Commission said Meta didn't do enough to spot scam advertisements, including AI-generated content, on its platforms. The Commission threatened to fine the company over the \"deceptive advertisements.\"",
-      "url": "https://www.dw.com/en/eu-says-meta-failed-to-spot-scam-ai-ads-on-facebook-and-instagram/a-80129793?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 3 Dec 2026 14:29:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Eisenkot on cusp of new Israel government after torpedo attempt backfires",
       "description": "Gadi Eisenkot appeared back on track on Thursday in his bid to unseat Israeli Prime Minister Benjamin Netanyahu, after a group of allied lawmakers broke with their party leader's rejection of forming a coalition that depends on Israel's main Arab factions.",
       "url": "https://www.france24.com/en/video/20261204-eisenkot-on-cusp-of-new-israel-government-after-torpedo-attempt-backfires",
@@ -1761,6 +1753,17 @@
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
+      "description": "Manchester City were not given a handball in the Premier League match against Arsenal, leading to a VAR debate.",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/maresca-calls-for-var-audio-after-pro-ref-admits-arsenal-review-error?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 12:16:58 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low",
       "is_ticker": false
     },
     {
@@ -2067,6 +2070,17 @@
       "is_ticker": false
     },
     {
+      "title": "Dutch FA condemns 3 players for racist remarks on old social media posts",
+      "description": "Posts by Caitlin Dijkstra, ⁠Janou Levels ⁠and Marisa Olislagers in 2017 have led to criticism from their football body.",
+      "url": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
+      "published": "Fri, 04 Dec 2026 12:15:52 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Indian minister uses derogatory slur against Muslims in parliament",
       "description": "India’s Home Minister Amit Shah has caused outrage after using an Islamophobic slur during a speech in parliament.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss",
@@ -2126,17 +2140,6 @@
       "description": "Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club.",
       "url": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
       "published": "Fri, 04 Dec 2026 08:28:11 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
-      "description": "Uzbekistan and the Taliban build pragmatic ties through trade and diplomacy, but water disputes could unravel.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 07:36:12 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2290,7 +2293,7 @@
       "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
       "description": "ShakeMap - IV DYFI? - IV Time 2026-12-03 20:05:50 UTC 2026-12-03 20:05:50 UTC at epicenter Location 33.850°N 118.477°W Depth 12.70 km (7.89 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
-      "published": "2026-12-04T11:29:44.528Z",
+      "published": "2026-12-04T12:18:19.515Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
