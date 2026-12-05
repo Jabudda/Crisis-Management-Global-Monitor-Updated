@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T02:15:17.630265Z",
+  "last_updated": "2026-12-05T02:35:47.912301Z",
   "event_count": 232,
   "events": [
     {
@@ -171,20 +171,6 @@
       "ticker_category": "airline_disaster",
       "ticker_emoji": "✈️",
       "ticker_label": "✈️ 'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy"
-    },
-    {
-      "title": "Russian attacks target Ukrainian railways, buses and ports as 6 are killed in Kharkiv",
-      "description": "Russian attacks have damaged ports and transport infrastructure across Ukraine, including a strike on a bus station that killed six people and wounded 12",
-      "url": "https://abcnews.com/International/wireStory/russian-strike-kharkiv-bus-station-kills-6-wounds-138592078",
-      "published": "Wed, 02 Dec 2026 07:26:22 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 26,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Russian attacks target Ukrainian railways, buses and ports as 6 are killed in Kharkiv"
     },
     {
       "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
@@ -678,6 +664,20 @@
       "is_ticker": false
     },
     {
+      "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+      "description": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 02:14:48 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "airline_disaster",
+      "ticker_emoji": "✈️",
+      "ticker_label": "✈️ US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’"
+    },
+    {
       "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
       "description": "Around 250,000 people are still missing in Syria and determining what happened to them is critical for the country’s progress.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
@@ -1020,7 +1020,7 @@
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 21:13:36 GMT",
+      "published": "Sat, 05 Dec 2026 02:34:15 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 9,
@@ -1197,6 +1197,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms"
+    },
+    {
+      "title": "ICC hears testimony linking ex-Philippines president to death squads",
+      "description": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+      "published": "Sat, 05 Dec 2026 02:27:54 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
     },
     {
       "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
@@ -1921,6 +1932,17 @@
       "is_ticker": false
     },
     {
+      "title": "Bruised hearts and resignation as residents of Senegalese town await survivors of deadly shipwreck",
+      "description": "Cheikh Amadou Sarr managed to dissuade his son twice from taking the sea route from Senegal to Spain, a voyage so dangerous it’s been dubbed “Barcelona or die.”",
+      "url": "https://abcnews.com/International/wireStory/bruised-hearts-resignation-residents-senegalese-town-await-survivors-138657454",
+      "published": "Fri, 04 Dec 2026 01:57:29 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Brazen Florida home invasion caught on camera as armed men make off with thousands",
       "description": "Surveillance video captured two armed suspects forcing a Cooper City, Florida, couple to open their home at gunpoint before stealing $2,000 in cash.",
       "url": "https://www.foxnews.com/us/brazen-florida-home-invasion-caught-camera-armed-men-make-thousands",
@@ -2126,28 +2148,6 @@
       "description": "How The Gambia’s 65-year-old voting system uses metal drums, marbles, bicycle bells and sawdust to cast ballots.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/marbles-bells-and-metal-drums-how-the-gambia-votes?traffic_source=rss",
       "published": "Fri, 04 Dec 2026 21:00:04 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
-      "description": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 20:29:29 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-      "description": "Intense negotiations to form a coalition government continue.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
-      "published": "Fri, 04 Dec 2026 20:21:51 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2604,6 +2604,17 @@
       "is_ticker": false
     },
     {
+      "title": "Planes drops leaflets over Havana calling for free elections",
+      "description": "Two small planes dropped leaflets over Havana on Friday, demanding rights like free elections and free speech",
+      "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
+      "published": "Fri, 04 Dec 2026 13:19:16 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "A 2,000-year-old engineering marvel from ancient Rome opens to the public after major restoration",
       "description": "Visitors can now explore one of ancient Rome’s largest reservoirs after a major restoration",
       "url": "https://abcnews.com/International/wireStory/2000-year-engineering-marvel-ancient-rome-opens-public-138667548",
@@ -2626,17 +2637,6 @@
       "is_ticker": false
     },
     {
-      "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
-      "description": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development",
-      "url": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
-      "published": "Fri, 04 Dec 2026 09:57:21 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Ethiopia scraps the prime minister’s post. 3 things to know as Abiy moves to the presidency",
       "description": "Ethiopian lawmakers have voted to scrap the prime minister’s post and make Abiy Ahmed an executive president",
       "url": "https://abcnews.com/International/wireStory/ethiopia-scraps-prime-ministers-post-3-things-abiy-138664389",
@@ -2648,35 +2648,10 @@
       "is_ticker": false
     },
     {
-      "title": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
-      "description": "A tragic chapter of history is closing as the remains of six Indigenous people from French Guiana and Suriname are finally returning home after 134 years",
-      "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664",
-      "published": "Fri, 04 Dec 2026 02:23:28 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home"
-    },
-    {
-      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
-      "description": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
-      "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
-      "published": "Fri, 04 Dec 2026 05:38:25 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Planes drops leaflets over Havana calling for free elections",
-      "description": "Two small planes dropped leaflets over Havana on Friday, demanding rights like free elections and free speech",
-      "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
-      "published": "Fri, 04 Dec 2026 13:19:16 -0500",
+      "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
+      "description": "King Charles III is hosting tech leaders in Britain to discuss responsible AI development",
+      "url": "https://abcnews.com/International/wireStory/king-charles-iii-tech-leaders-unveil-principles-head-138661349",
+      "published": "Fri, 04 Dec 2026 09:57:21 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2704,6 +2679,31 @@
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
+    },
+    {
+      "title": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+      "description": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong socialite Abby Choi guilty of murder",
+      "url": "https://abcnews.com/International/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655461",
+      "published": "Fri, 04 Dec 2026 05:38:25 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home",
+      "description": "A tragic chapter of history is closing as the remains of six Indigenous people from French Guiana and Suriname are finally returning home after 134 years",
+      "url": "https://abcnews.com/International/wireStory/after-134-years-6-indigenous-people-south-america-138651664",
+      "published": "Fri, 04 Dec 2026 02:23:28 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 After 134 years, 6 Indigenous people from South America who died in Paris' 'human zoo' head home"
     },
     {
       "title": "Serb ex-leader Vucic’s party to boycott presidential vote, upping chances for students’ candidate",
