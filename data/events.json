@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T22:35:17.020053Z",
+  "last_updated": "2026-12-06T23:09:26.450985Z",
   "event_count": 227,
   "events": [
     {
@@ -762,9 +762,9 @@
       "ticker_label": "🌪️ Flash floods tear through villages in Indonesia’s Aceh"
     },
     {
-      "title": "Huge car bomb explodes near Pakistani copper mine, officials say",
+      "title": "Car bomb used in militant attack on Pakistani mine, officials say",
       "description": "Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans.",
-      "url": "https://www.dw.com/en/huge-car-bomb-explodes-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/car-bomb-used-in-militant-attack-on-pakistani-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sun, 6 Dec 2026 13:51:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
@@ -773,7 +773,7 @@
       "is_ticker": true,
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
-      "ticker_label": "💥 Huge car bomb explodes near Pakistani copper mine, officials say"
+      "ticker_label": "💥 Car bomb used in militant attack on Pakistani mine, officials say"
     },
     {
       "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
@@ -963,20 +963,6 @@
       "severity_score": 12,
       "severity_level": "High",
       "is_ticker": false
-    },
-    {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "description": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 13:24:41 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 11,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Surfer dies in shark attack in eastern Australia"
     },
     {
       "title": "These were the best and worst places for air quality in 2021, new report shows",
@@ -1181,6 +1167,20 @@
       "ticker_label": "🚨 Crowds gather on Bondi Beach to mark anniversary of mass shooting"
     },
     {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "description": "Police identified the surfer as 22-year-old Phillip Davies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 13:24:41 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Surfer dies in shark attack in eastern Australia"
+    },
+    {
       "title": "US military executes Fort Hood attacker by firing squad",
       "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
@@ -1261,6 +1261,17 @@
       "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
       "published": "Fri, 14 Apr 2023 14:29:52 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+      "description": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+      "published": "Sun, 06 Dec 2026 17:49:03 -0500",
+      "source": "NPR World News",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium",
@@ -1453,15 +1464,18 @@
       "is_ticker": false
     },
     {
-      "title": "Etan Patz case: How a longtime suspect was tracked to his deathbed",
-      "description": "Filmmaker Josh Zeman raced to the deathbed of Jose Ramos, the convicted pedophile long suspected in Etan Patz's 1979 disappearance, hoping for answers.",
-      "url": "https://www.foxnews.com/us/etan-patz-case-how-longtime-suspect-tracked-deathbed",
-      "published": "Sat, 05 Dec 2026 07:00:28 -0500",
-      "source": "Fox News US",
+      "title": "CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him",
+      "description": "CIA Director John Ratcliffe says Iran's IRGC put Mojtaba Khamenei in power and can remove him, as his long absence fuels questions about his health.",
+      "url": "https://www.foxnews.com/world/cia-chief-warns-irans-irgc-could-oust-mojtaba-khamenei-army-clerics-rally-behind-him",
+      "published": "Sun, 06 Dec 2026 17:43:43 -0500",
+      "source": "Fox News World",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 CIA chief warns Iran's IRGC could oust Mojtaba Khamenei as army, clerics rally behind him"
     },
     {
       "title": "Iran warns civilian planes could be mistaken for military aircraft as new missile debuts",
@@ -1677,6 +1691,20 @@
       "is_ticker": false
     },
     {
+      "title": "Deadly Seattle highway ambush puts purple Dodge Challenger at center of troopers’ search",
+      "description": "One woman died and two were hurt when gunfire erupted in their car on a Seattle highway, and a purple Dodge Challenger sped off southbound, troopers say.",
+      "url": "https://www.foxnews.com/us/deadly-seattle-highway-ambush-purple-dodge-challenger-center-troopers-search",
+      "published": "Sun, 06 Dec 2026 18:00:16 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Deadly Seattle highway ambush puts purple Dodge Challenger at center of troopers’ search"
+    },
+    {
       "title": "US aircraft mistakenly targeted F-16, forcing pilot to eject near Strait of Hormuz, officials say",
       "description": "CENTCOM says its preliminary assessment points to mistaken targeting by another U.S. aircraft. The pilot remains in good condition as the investigation continues.",
       "url": "https://www.foxnews.com/us/us-aircraft-mistakenly-targeted-f-16-forcing-pilot-eject-near-strait-hormuz-officials-say",
@@ -1848,17 +1876,6 @@
       "is_ticker": false
     },
     {
-      "title": "UK opposition leader mocks education secretary's spelling in fiery clash over reforms: 'She can't spell'",
-      "description": "UK Education Secretary Lucy Powell faced claims she cannot spell during a fiery Parliament debate over ending compulsory grammar exams for 11-year-olds.",
-      "url": "https://www.foxnews.com/world/uk-kemi-badenoch-lucy-powell-education-reforms-clash",
-      "published": "Thu, 03 Dec 2026 04:28:33 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Commission says Manchester City officials misled inquiry into club finances",
       "description": "Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.",
       "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
@@ -1897,17 +1914,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
       "published": "Fri, 04 Dec 2026 05:24:48 GMT",
       "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 2,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-      "description": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
-      "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-      "published": "Fri, 04 Dec 2026 11:21:45 -0500",
-      "source": "NPR World News",
       "type": "rss",
       "severity_score": 2,
       "severity_level": "Low",
@@ -2316,10 +2322,10 @@
       "is_ticker": false
     },
     {
-      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-      "description": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-      "published": "Sun, 06 Dec 2026 15:46:57 -0500",
+      "title": "Israel's Gadi Eisenkot announces formation of government",
+      "description": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "published": "Sun, 06 Dec 2026 17:49:07 -0500",
       "source": "NPR World News",
       "type": "rss",
       "severity_score": 1,
@@ -2327,10 +2333,10 @@
       "is_ticker": false
     },
     {
-      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-      "description": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-      "published": "Fri, 04 Dec 2026 12:45:22 -0500",
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "description": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "published": "Sun, 06 Dec 2026 15:46:57 -0500",
       "source": "NPR World News",
       "type": "rss",
       "severity_score": 1,
