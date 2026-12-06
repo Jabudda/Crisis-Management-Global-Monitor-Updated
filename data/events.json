@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T23:09:26.450985Z",
+  "last_updated": "2026-12-06T23:35:22.952606Z",
   "event_count": 227,
   "events": [
     {
@@ -726,6 +726,20 @@
       "ticker_label": "💥 New West Africa sea tragedy believed to leave more than 100 dead"
     },
     {
+      "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
+      "description": "U.S. forces disabled the Iran-linked tanker M/T Fogas in the Gulf of Oman after its crew ignored repeated warnings from American forces, CENTCOM said.",
+      "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+      "published": "Sun, 06 Dec 2026 18:17:39 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings"
+    },
+    {
       "title": "New Yorkers march to honour immigrant chef killed in subway attack",
       "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
       "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
@@ -1246,7 +1260,7 @@
     },
     {
       "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-      "description": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
+      "description": "Eisenkot invites Netanyahu's Likud party to join his proposed coalition ahead of a Knesset confidence vote.",
       "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
       "published": "Sun, 06 Dec 2026 19:28:45 +0000",
       "source": "Al Jazeera",
@@ -1323,20 +1337,6 @@
       "severity_score": 8,
       "severity_level": "Medium",
       "is_ticker": false
-    },
-    {
-      "title": "Armenia's draft equality law leaves queer citizens skeptical",
-      "description": "Armenia’s draft equality law includes sexual orientation for the first time. While PM Pashinyan says it aims to curb EU asylum claims, queer Armenians warn that without enforcement, little will change.",
-      "url": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Sat, 5 Dec 2026 14:44:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Armenia's draft equality law leaves queer citizens skeptical"
     },
     {
       "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
@@ -1531,15 +1531,18 @@
       "ticker_label": "💥 Arrest of wildlife reserve head sparks debate over conservation in Kenya"
     },
     {
-      "title": "NSW resident isolating as possible first Ebola case in Australia",
-      "description": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast New South Wales health authorities say they are supporting a person who could have Ebola after recently returning from the Democratic Republic of the Congo, which has a current outbreak of the disease. NSW Health said the person reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”. Continue reading...",
+      "title": "NSW man isolating as possible first Ebola case in Australia",
+      "description": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email , free app or daily news podcast A New South Wales man with a possible Ebola infection has undergone testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak. The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
       "published": "Sun, 06 Dec 2026 22:03:52 GMT",
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 7,
       "severity_level": "Medium",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "airline_disaster",
+      "ticker_emoji": "✈️",
+      "ticker_label": "✈️ NSW man isolating as possible first Ebola case in Australia"
     },
     {
       "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
@@ -1669,6 +1672,20 @@
       "ticker_label": "🪖 Israeli strike kills Hamas military chief in Gaza"
     },
     {
+      "title": "US says American aircraft mistakenly targeted F-16 downed near Iran",
+      "description": "The US military says a preliminary assessment points to \"incorrect targeting\" by another American aircraft. Meanwhile, the Pentagon says it will no longer refer to such incidents as \"friendly fire.\"",
+      "url": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Sun, 6 Dec 2026 23:26:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "airline_disaster",
+      "ticker_emoji": "✈️",
+      "ticker_label": "✈️ US says American aircraft mistakenly targeted F-16 downed near Iran"
+    },
+    {
       "title": "Yemen: Saudi coalition launches operation against Houthis",
       "description": "Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to target key Riyadh landmarks.",
       "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-xml-mrss",
@@ -1728,17 +1745,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ Nayib Bukele says Salvadoran troops, Haitian forces stormed coastal gang stronghold in sea raid"
-    },
-    {
-      "title": "Germany eyes dramatic reversal of Merkel's open-door migration policy amid crime and security concerns",
-      "description": "Ten years after German Chancellor Angela Merkel's \"Wir schaffen das,\" Berlin reportedly weighs €8,000 payments and housing aid to send Syrians home.",
-      "url": "https://www.foxnews.com/world/germany-eyes-dramatic-reversal-merkels-open-door-migration-policy-amid-crime-security-concerns",
-      "published": "Thu, 03 Dec 2026 13:11:20 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "Qatar PM says Middle East security must come from within the region",
