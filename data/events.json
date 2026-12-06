@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T01:11:12.386985Z",
+  "last_updated": "2026-12-06T01:38:55.676082Z",
   "event_count": 228,
   "events": [
     {
@@ -23,6 +23,20 @@
       "severity_score": 42,
       "severity_level": "Critical",
       "is_ticker": false
+    },
+    {
+      "title": "Black man killed in racially motivated murder in Paris suburbs honored at national tribute",
+      "description": "The mother of a 26-year-old martial arts fighter has paid tribute to her son after he was killed in what prosecutors have called a racist terrorist attack",
+      "url": "https://abcnews.com/International/wireStory/black-man-killed-racially-motivated-murder-paris-suburbs-138662537",
+      "published": "Fri, 04 Dec 2026 09:05:31 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 40,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Black man killed in racially motivated murder in Paris suburbs honored at national tribute"
     },
     {
       "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
@@ -441,6 +455,17 @@
       "ticker_label": "🪖 Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes"
     },
     {
+      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+      "description": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+      "published": "Sun, 06 Dec 2026 01:04:55 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 22,
+      "severity_level": "Critical",
+      "is_ticker": false
+    },
+    {
       "title": "Five die at Russian nuclear arms centre",
       "description": "Five people have been killed after gunpowder \"spontaneously detonated\" and triggered a fire at Russia's main nuclear arms research centre.",
       "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
@@ -625,17 +650,6 @@
       "ticker_label": "🪖 France to halve number of tourist visas to Russians amid growing fears of foreign interference"
     },
     {
-      "title": "Pakistani official says 5 killed in mine camp attack, hostages held",
-      "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member",
-      "url": "https://abcnews.com/International/wireStory/gunmen-attack-copper-gold-mine-pakistan-foreign-hostages-138685455",
-      "published": "Sat, 05 Dec 2026 05:49:14 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 18,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Nepal flood survivors seethe as aid lags 100 days after thousands killed",
       "description": "Survivors in Nepal are still waiting to rebuild their homes 100 days after devastating floods killed thousands",
       "url": "https://abcnews.com/International/wireStory/nepal-flood-survivors-seethe-aid-lags-100-days-138687093",
@@ -648,6 +662,17 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ Nepal flood survivors seethe as aid lags 100 days after thousands killed"
+    },
+    {
+      "title": "Pakistani official says 5 killed in mine camp attack, hostages held",
+      "description": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member",
+      "url": "https://abcnews.com/International/wireStory/gunmen-attack-copper-gold-mine-pakistan-foreign-hostages-138685455",
+      "published": "Sat, 05 Dec 2026 05:49:14 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "Gaza: Suspected meningitis cases quadruple",
@@ -810,20 +835,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Full stop saves Palestine Action protester from ‘terrorism’ arrest"
-    },
-    {
-      "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
-      "description": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
-      "published": "Sat, 05 Dec 2026 19:35:28 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence"
     },
     {
       "title": "China proposes ‘emotions kill switch’ for robot companions",
@@ -1275,6 +1286,17 @@
       "url": "https://www.france24.com/en/france/20261205-who-pays-when-french-politicians-misbehave",
       "published": "Sat, 05 Dec 2026 13:18:52 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Ukrainian soldier lost eyes, hands and much of his face. His wife wants world to see",
+      "description": "A Russian drone struck his vehicle while he was on active duty last fall.",
+      "url": "https://abcnews.com/International/wireStory/ukrainian-soldier-lost-eyes-hands-face-wife-world-138685125",
+      "published": "Sat, 05 Dec 2026 13:39:44 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium",
@@ -1749,7 +1771,7 @@
     },
     {
       "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-      "description": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost. Continue reading...",
+      "description": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our daily political email , free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement . The report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost. Sign up for Guardian Australia’s Politics, really newsletter here Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
       "published": "Sat, 05 Dec 2026 19:00:35 GMT",
       "source": "The Guardian World",
@@ -1789,17 +1811,6 @@
       "url": "https://news.sky.com/story/donald-trump-posthumously-pardons-singer-billie-holiday-for-1947-drugs-conviction-13620107",
       "published": "Fri, 04 Dec 2026 20:56:00 +0000",
       "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Joshua Wong appeals his 10-year prison term in Hong Kong national security case",
-      "description": "Hong Kong pro-democracy activist Joshua Wong is appealing the 10-year prison sentence he received for his second conviction under a national security law",
-      "url": "https://abcnews.com/International/wireStory/joshua-wong-appeals-10-year-prison-term-hong-138655460",
-      "published": "Fri, 04 Dec 2026 02:59:13 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 6,
       "severity_level": "Medium",
@@ -2043,31 +2054,6 @@
       "is_ticker": false
     },
     {
-      "title": "Pope approves ouster of 2 Eastern Rite patriarchs under new rule to remove problematic leaders",
-      "description": "Pope Leo XIV has approved the ouster of two Eastern Rite Catholic patriarchs who were removed by their fellow bishops",
-      "url": "https://abcnews.com/International/wireStory/pope-approves-ouster-2-eastern-rite-patriarchs-new-138660206",
-      "published": "Fri, 04 Dec 2026 13:22:43 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Swiss officials seek help identifying a heavily mummified alpinist found in a glacier",
-      "description": "Officials in central Switzerland have issued an appeal for help identifying a mummified body found in a glacier",
-      "url": "https://abcnews.com/International/wireStory/swiss-officials-seek-identifying-heavily-mummified-alpinist-found-138659946",
-      "published": "Fri, 04 Dec 2026 07:43:24 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Swiss officials seek help identifying a heavily mummified alpinist found in a glacier"
-    },
-    {
       "title": "Russian allies demand repatriation of citizens recruited to military under false pretenses: report",
       "description": "Kazakhstan and Kyrgyzstan pressed Moscow to return citizens recruited into the Russian military under the guise of civilian jobs, reports say.",
       "url": "https://www.foxnews.com/world/russian-allies-demand-repatriation-citizens-recruited-military-false-pretenses-report",
@@ -2161,17 +2147,6 @@
       "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 4 Dec 2026 23:02:00 GMT",
       "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 2,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Ice Love: 80-year-old ice dancers glide across Budapest's City Park rink as it marks 100 years",
-      "description": "Two octogenarian ice dancers glide gracefully through the winter air at Budapest's City Park Ice Rink",
-      "url": "https://abcnews.com/International/wireStory/ice-love-80-year-ice-dancers-glide-budapests-138625048",
-      "published": "Thu, 03 Dec 2026 07:34:14 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 2,
       "severity_level": "Low",
@@ -2613,32 +2588,10 @@
       "is_ticker": false
     },
     {
-      "title": "Bright purple fences in South Africa fuel a growing push against disability stigma",
-      "description": "In Orange Farm, South Africa, families are painting their homes purple to challenge stigma against people with disabilities",
-      "url": "https://abcnews.com/International/wireStory/bright-purple-fences-south-africa-fuel-growing-push-138681465",
-      "published": "Fri, 04 Dec 2026 21:41:08 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Mass for Venezuela’s patron saint interrupted by political chants as bishop calls for elections",
       "description": "A Catholic Mass honoring Venezuela’s patron saint turned political as government and opposition supporters packed a basilica in Guanare dedicated to Our Lady of Coromoto",
       "url": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422",
       "published": "Sat, 05 Dec 2026 14:56:33 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Copenhagen opens Water Culture House with 10 pools after public demand",
-      "description": "Copenhagen has opened a new municipal swimming facility called the Water Culture House KAI",
-      "url": "https://abcnews.com/International/wireStory/copenhagen-opens-water-culture-house-10-pools-after-138687362",
-      "published": "Sat, 05 Dec 2026 11:15:21 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2657,10 +2610,43 @@
       "is_ticker": false
     },
     {
-      "title": "Serb ex-leader Vucic’s party to boycott presidential vote, upping chances for students’ candidate",
-      "description": "Serbia's former populist President Aleksandar Vucic's party has voted to boycott the upcoming presidential election",
-      "url": "https://abcnews.com/International/wireStory/serb-leader-vucics-party-boycott-presidential-vote-upping-138647653",
-      "published": "Fri, 04 Dec 2026 02:27:55 -0500",
+      "title": "Copenhagen opens Water Culture House with 10 pools after public demand",
+      "description": "Copenhagen has opened a new municipal swimming facility called the Water Culture House KAI",
+      "url": "https://abcnews.com/International/wireStory/copenhagen-opens-water-culture-house-10-pools-after-138687362",
+      "published": "Sat, 05 Dec 2026 11:15:21 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Bright purple fences in South Africa fuel a growing push against disability stigma",
+      "description": "In Orange Farm, South Africa, families are painting their homes purple to challenge stigma against people with disabilities",
+      "url": "https://abcnews.com/International/wireStory/bright-purple-fences-south-africa-fuel-growing-push-138681465",
+      "published": "Fri, 04 Dec 2026 21:41:08 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Gambians are voting with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+      "description": "Gambians are voting, using marbles to choose a president",
+      "url": "https://abcnews.com/International/wireStory/gambians-voting-marbles-president-incumbent-barrow-seeking-3rd-138684089",
+      "published": "Fri, 04 Dec 2026 23:57:26 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Planes drops leaflets over Havana calling for free elections",
+      "description": "Two small planes dropped leaflets over Havana on Friday, demanding rights like free elections and free speech",
+      "url": "https://abcnews.com/International/wireStory/planes-drops-leaflets-havana-calling-free-elections-138667457",
+      "published": "Fri, 04 Dec 2026 13:19:16 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2679,10 +2665,21 @@
       "is_ticker": false
     },
     {
-      "title": "Analysis: India’s parliamentary expansion draws scrutiny over gerrymandering and gains for Modi",
-      "description": "Prime Minister Narendra Modi has initiated a significant electoral overhaul in India, aiming to expand Parliament and redraw voting boundaries before the 2029 general election",
-      "url": "https://abcnews.com/International/wireStory/indias-parliamentary-expansion-draws-scrutiny-gerrymandering-political-gains-138628937",
-      "published": "Thu, 03 Dec 2026 23:26:13 -0500",
+      "title": "Brazil Supreme Court reviews law that would reduce ex-president Bolsonaro's sentence",
+      "description": "Brazil’s Supreme Court is examining the constitutionality of a law that would reduce former President Jair Bolsonaro's 27-year prison sentence for attempting a coup",
+      "url": "https://abcnews.com/International/wireStory/brazils-supreme-court-reviews-law-reduce-president-bolsonaros-138666073",
+      "published": "Fri, 04 Dec 2026 10:49:01 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Ethiopia scraps the prime minister’s post. 3 things to know as Abiy moves to the presidency",
+      "description": "Ethiopian lawmakers have voted to scrap the prime minister’s post and make Abiy Ahmed an executive president",
+      "url": "https://abcnews.com/International/wireStory/ethiopia-scraps-prime-ministers-post-3-things-abiy-138664389",
+      "published": "Fri, 04 Dec 2026 09:47:38 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
