@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T19:35:50.768089Z",
+  "last_updated": "2026-12-06T20:10:45.500606Z",
   "event_count": 227,
   "events": [
     {
@@ -216,20 +216,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'"
-    },
-    {
-      "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
-      "description": "Russian drone attacks killed at least 10 people in Kyiv, reportedly injuring more than 50 as fires hit the historic center and damaged the German Embassy.",
-      "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy",
-      "published": "Wed, 02 Dec 2026 17:14:10 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 28,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "airline_disaster",
-      "ticker_emoji": "✈️",
-      "ticker_label": "✈️ 'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy"
     },
     {
       "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
@@ -540,6 +526,20 @@
       "severity_score": 20,
       "severity_level": "Critical",
       "is_ticker": false
+    },
+    {
+      "title": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
+      "description": "The drone attack escalates tensions in the latest front in the Iran war.",
+      "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931",
+      "published": "Sun, 06 Dec 2026 14:38:43 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 20,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Skyscraper in Saudi capital hit by Iran-backed Houthis"
     },
     {
       "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
@@ -882,17 +882,6 @@
       "ticker_label": "🪖 Israeli military kills chief of Hamas' armed wing in Gaza strike"
     },
     {
-      "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-      "description": "Iran-backed Houthi rebels in Yemen have hit a skyscraper in Saudi Arabia’s capital, Riyadh",
-      "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931",
-      "published": "Sun, 06 Dec 2026 12:09:46 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 13,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
       "description": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections. It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
@@ -1100,6 +1089,17 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes"
+    },
+    {
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "description": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 19:42:03 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "Mugabe’s Secret Genocide | True Crime Reports",
@@ -1335,17 +1335,6 @@
       "ticker_label": "🚨 Australians honour Bondi victims one year since mass shooting"
     },
     {
-      "title": "Former envoy to Yemen says US should be more involved",
-      "description": "Former US envoy to Yemen says the US should ‘play a more vigorous role’ in resolving the crisis.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
-      "published": "Sun, 06 Dec 2026 14:03:59 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Retail spending fell in March as consumers pull back",
       "description": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
       "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
@@ -1457,9 +1446,9 @@
       "ticker_label": "🪖 Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award"
     },
     {
-      "title": "Arizona deputies launch urgent search for missing 6-year-old boy last seen on hiking trail",
-      "description": "The Pima County Sheriff's Department is searching for Genghis Ahmed, 6, last seen Saturday at Pontatoc Trails. Anyone with information should call 911.",
-      "url": "https://www.foxnews.com/us/arizona-deputies-launch-urgent-search-missing-6-year-old-boy-last-seen-hiking-trail",
+      "title": "Missing 6-year-old boy found safe after overnight search in Arizona mountains, sheriff says",
+      "description": "Genghis Ahmed, 6, was found safe after disappearing Saturday afternoon while hiking with his family near Tucson, Arizona. Search teams used drones and scent dogs to look for him.",
+      "url": "https://www.foxnews.com/us/missing-6-year-old-boy-found-safe-after-overnight-search-arizona-mountains-sheriff-says",
       "published": "Sun, 06 Dec 2026 14:06:55 -0500",
       "source": "Fox News US",
       "type": "rss",
@@ -1681,17 +1670,6 @@
       "is_ticker": false
     },
     {
-      "title": "British runner 'stable' after Colombia crash",
-      "description": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
-      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 10:48:06 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Hezbollah says it is launching political campaign to defend its existence",
       "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
@@ -1703,15 +1681,18 @@
       "is_ticker": false
     },
     {
-      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-      "description": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-      "published": "Sun, 06 Dec 2026 13:40:49 +0000",
+      "title": "Schumer’s victory: The Establishment Strikes Back",
+      "description": "Chuck Schumer holds on as Democratic leader, but the left’s media is a rising force.",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
+      "published": "Sun, 06 Dec 2026 19:30:25 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Schumer’s victory: The Establishment Strikes Back"
     },
     {
       "title": "Israeli strike kills Hamas military chief in Gaza",
@@ -2081,6 +2062,28 @@
       "is_ticker": false
     },
     {
+      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "description": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+      "published": "Sun, 06 Dec 2026 19:37:35 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Eisenkot secures agreement to form a government in Israel",
+      "description": "Gadi Eisenkot had been tasked by Israel's president to form a new government after Israel's October election.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+      "published": "Sun, 06 Dec 2026 19:28:45 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
       "description": "Mohammed Kudus's stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
       "url": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
@@ -2151,17 +2154,6 @@
       "description": "Ukrainian President Volodymyr Zelenskyy attended Ukraine’s Army Day parade in Kyiv.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
       "published": "Sun, 06 Dec 2026 15:39:18 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
-      "description": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
-      "published": "Sun, 06 Dec 2026 13:56:54 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2623,10 +2615,10 @@
       "is_ticker": false
     },
     {
-      "title": "Mass for Venezuela’s patron saint interrupted by political chants as bishop calls for elections",
-      "description": "A Catholic Mass honoring Venezuela’s patron saint turned political as government and opposition supporters packed a basilica in Guanare dedicated to Our Lady of Coromoto",
-      "url": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422",
-      "published": "Sat, 05 Dec 2026 14:56:33 -0500",
+      "title": "Israeli opposition leader Eisenkot says he's formed new government",
+      "description": "Eisenkot has been putting together coalition aimed at unseating Netanyahu.",
+      "url": "https://abcnews.com/International/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138700480",
+      "published": "Sun, 06 Dec 2026 15:02:37 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2634,10 +2626,10 @@
       "is_ticker": false
     },
     {
-      "title": "Corgis in their Christmas jumpers enjoy London stroll in honor of late Queen Elizabeth II",
-      "description": "Around 150 corgis — and their human owners — have enjoyed a nice stroll through some of London’s parks to pay their annual Christmas homage to the late Queen Elizabeth II",
-      "url": "https://abcnews.com/International/wireStory/corgis-christmas-jumpers-enjoy-london-stroll-honor-late-138691230",
-      "published": "Sat, 05 Dec 2026 13:09:23 -0500",
+      "title": "Mass for Venezuela’s patron saint interrupted by political chants as bishop calls for elections",
+      "description": "A Catholic Mass honoring Venezuela’s patron saint turned political as government and opposition supporters packed a basilica in Guanare dedicated to Our Lady of Coromoto",
+      "url": "https://abcnews.com/International/wireStory/mass-venezuelas-patron-saint-interrupted-political-chants-bishop-138692422",
+      "published": "Sat, 05 Dec 2026 14:56:33 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2726,6 +2718,17 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Nidal Hasan’s firing squad execution set for Saturday after latest appeal is denied"
+    },
+    {
+      "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
+      "description": "Gadi Eisenkot says he has secured the backing to form Israel's next government, bringing together right-wing, left-wing, ultra-Orthodox and Arab parties.",
+      "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition",
+      "published": "Sun, 06 Dec 2026 14:59:12 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
     },
     {
       "title": "Netanyahu rival looks to secure leadership in final hours before deadline",
