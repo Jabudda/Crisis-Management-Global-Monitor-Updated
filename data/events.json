@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T19:37:02.707000Z",
+  "last_updated": "2026-12-09T20:11:57.190043Z",
   "event_count": 222,
   "events": [
     {
@@ -29,6 +29,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan"
+    },
+    {
+      "title": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight",
+      "description": "New Zealand aviation safety investigators say 13,000 Airbus aircraft worldwide have switches that, if faulty, could shut down a plane engine without warning",
+      "url": "https://abcnews.com/International/wireStory/new-zealand-finds-design-problems-airbus-jet-switch-138787118",
+      "published": "Wed, 09 Dec 2026 10:52:13 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 37,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "airline_disaster",
+      "ticker_emoji": "✈️",
+      "ticker_label": "✈️ New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight"
     },
     {
       "title": "Child among three killed in Israeli attacks on Gaza",
@@ -134,6 +148,17 @@
       "is_ticker": false
     },
     {
+      "title": "Malaria cases and deaths rose in 2025 as funding gaps persisted, WHO says",
+      "description": "The World Health Organization reports that malaria cases and deaths rose worldwide in 2025",
+      "url": "https://abcnews.com/International/wireStory/malaria-cases-deaths-rose-2025-funding-gaps-persisted-138785824",
+      "published": "Wed, 09 Dec 2026 10:52:17 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 26,
+      "severity_level": "Critical",
+      "is_ticker": false
+    },
+    {
       "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
       "description": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
@@ -220,20 +245,6 @@
       "is_ticker": false
     },
     {
-      "title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
-      "description": "Pakistan says that it carried out an overnight airstrike in Afghanistan’s southwestern Nimroz province that killed more than three dozen militants at a compound it linked to the deadly attack on the Reko Diq mining project in southwest Pakistan",
-      "url": "https://abcnews.com/International/wireStory/pakistan-airstrike-afghanistan-security-post-kills-3-wounds-138746405",
-      "published": "Tue, 08 Dec 2026 05:58:19 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 22,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says"
-    },
-    {
       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
       "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
       "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
@@ -243,20 +254,6 @@
       "severity_score": 21,
       "severity_level": "Critical",
       "is_ticker": false
-    },
-    {
-      "title": "Thousands rally across Germany after far right takes power in Saxony-Anhalt",
-      "description": "In Germany, for the first time since World War Two, a far-right government has come to power in the state of Saxony-Anhalt. The AfD says it is not associated with Neo-Nazism, although some eastern branches have been designated as extremist by Germany's domestic intelligence agency. Following the AfD’s victory, Thousands rallied in the eastern state - but also in major cities- to express their concern, anger and sadness that the party has come to power.",
-      "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt",
-      "published": "Wed, 09 Dec 2026 13:00:33 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Thousands rally across Germany after far right takes power in Saxony-Anhalt"
     },
     {
       "title": "Live: Myanmar crisis in the spotlight",
@@ -282,17 +279,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Former ICC judge Pillay to collect Nobel Peace Prize in Oslo"
-    },
-    {
-      "title": "Van carrying wedding guests plunges into ravine in Pakistan, killing at least 9",
-      "description": "Officials in Pakistan say a van carrying wedding guests has plunged into a ravine in the northwest of the country and killed at least nine people and injured several others",
-      "url": "https://abcnews.com/International/wireStory/van-carrying-wedding-guests-plunges-ravine-northwestern-pakistan-138746510",
-      "published": "Tue, 08 Dec 2026 04:12:51 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 20,
-      "severity_level": "Critical",
-      "is_ticker": false
     },
     {
       "title": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
@@ -388,17 +374,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Far-right party to govern German state for first time since Second World War"
-    },
-    {
-      "title": "As climate change causes problems for cricket, players are batting for a safer game",
-      "description": "The impacts of climate change are disrupting cricket worldwide, putting players at risk and damaging venues",
-      "url": "https://abcnews.com/International/wireStory/climate-change-causes-problems-cricket-players-batting-safer-138772194",
-      "published": "Tue, 08 Dec 2026 21:08:51 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High",
-      "is_ticker": false
     },
     {
       "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
@@ -524,17 +499,6 @@
       "ticker_label": "🪖 Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’"
     },
     {
-      "title": "Does the world still need OPEC?",
-      "description": "As OPEC Plus turns 10, a looming oil glut and increasing US and Chinese influence could reshape global energy markets.",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/9/does-the-world-still-need-opec?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 15:41:33 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 17,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
       "description": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
       "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
@@ -547,6 +511,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Iran-backed Houthi rebels strike skyscraper in Saudi capital"
+    },
+    {
+      "title": "Hundreds flee critical crossroads as forces intensify attack on gangs",
+      "description": "Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area",
+      "url": "https://abcnews.com/International/wireStory/hundreds-flee-critical-crossroads-haiti-forces-intensify-attack-138794331",
+      "published": "Wed, 09 Dec 2026 14:14:28 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 17,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "Storms tear through Paraguay's capital, killing at least 8 and cutting power",
@@ -649,28 +624,6 @@
       "is_ticker": false
     },
     {
-      "title": "Macron announces eight more French nuclear reactors",
-      "description": "French President Emmanuel Macron on Tuesday announced plans for eight new nuclear reactors to go into operation from 2050, setting the country on course for decades of costly construction to shore up its energy independence.",
-      "url": "https://www.france24.com/en/video/20261209-macron-announces-eight-more-french-nuclear-reactors",
-      "published": "Wed, 09 Dec 2026 13:29:59 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Nigeria allows states to form police forces to face rising attacks",
-      "description": "Nigeria's President Bola Tinubu has signed a bill decentralizing the country's police system, allowing state governments to establish their own forces",
-      "url": "https://abcnews.com/International/wireStory/nigeria-allows-states-form-police-forces-face-rising-138759694",
-      "published": "Tue, 08 Dec 2026 13:20:48 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
       "description": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
@@ -708,20 +661,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 EXCLUSIVE: Iran’s secret power brokers face ticking clock as uprising threat looms under Trump pressure"
-    },
-    {
-      "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
-      "description": "Hezbollah supporters block Beirut roads as 115 soldiers and police are hurt in a week of unrest over an explosives case sent to the Judicial Council.",
-      "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
-      "published": "Mon, 07 Dec 2026 13:00:11 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war"
     },
     {
       "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
@@ -786,6 +725,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 British troops dig trenches on Estonia's border to counter possible Russian attacks"
+    },
+    {
+      "title": "Commandos and elephants search for injured tiger that escaped a zoo in southern India",
+      "description": "Armed commandos and rescuers are using drones, live animal bait, and trained elephants to capture a 12-year-old male tiger with an injured leg in southern India",
+      "url": "https://abcnews.com/International/wireStory/commandos-elephants-search-injured-tiger-escaped-zoo-southern-138779284",
+      "published": "Wed, 09 Dec 2026 06:23:27 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
@@ -930,17 +880,6 @@
       "is_ticker": false
     },
     {
-      "title": "The manager of famed Haiti hotel that gangs destroyed ponders its future",
-      "description": "The manager of Haiti’s famed Grand Hôtel Oloffson that gangs destroyed last year has returned to the country for the first time since the attack to survey the damage and decide what’s next for a venerated space whose guests included presidents, writers...",
-      "url": "https://abcnews.com/International/wireStory/manager-famed-haiti-hotel-gangs-destroyed-ponders-future-138764341",
-      "published": "Tue, 08 Dec 2026 16:13:54 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 13,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "North Korea turns to crowdfunding for warship construction program",
       "description": "North Korea’s state media has reported that it's running a smartphone-based donation program to raise various state funds, though it’s supposed to be a tax-free socialist nation",
       "url": "https://abcnews.com/International/wireStory/north-korea-turns-crowdfunding-warship-construction-program-138781361",
@@ -1006,20 +945,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Civilians wounded in strikes on eastern DRC"
-    },
-    {
-      "title": "Activist disrupts defence contractors forum over ‘US war machine’",
-      "description": "A protester from the anti-war organisation CODEPINK questioned a panel of US officials and arms industry experts.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 15:22:45 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Activist disrupts defence contractors forum over ‘US war machine’"
     },
     {
       "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
@@ -1177,17 +1102,6 @@
       "is_ticker": false
     },
     {
-      "title": "Why Indonesia's treason probe shakes the country's political establishment",
-      "description": "Indonesia’s widening treason investigation has become one of the biggest political crises of President Prabowo Subianto’s administration",
-      "url": "https://abcnews.com/International/wireStory/indonesias-treason-probe-shakes-countrys-political-establishment-138773589",
-      "published": "Wed, 09 Dec 2026 09:30:11 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 10,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Qatar sculpture sets Guinness World Record with 21,689 participants",
       "description": "Qatar sculpture sets Guinness World Record with 21,689 participants",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/qatar-sculpture-sets-guinness-world-record-with-21689-participants?traffic_source=rss",
@@ -1221,29 +1135,18 @@
       "is_ticker": false
     },
     {
-      "title": "Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died",
-      "description": "An apparent shooting has occurred at a dental clinic in the western Japanese city of Hiroshima, and two men were found dead",
-      "url": "https://abcnews.com/International/wireStory/japanese-police-investigating-shooting-dental-clinic-hiroshima-2-138775581",
-      "published": "Wed, 09 Dec 2026 02:29:00 -0500",
-      "source": "ABC News International",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "description": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 19:25:51 GMT",
+      "source": "BBC News",
       "type": "rss",
-      "severity_score": 9,
+      "severity_score": 8,
       "severity_level": "Medium",
       "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died"
-    },
-    {
-      "title": "Australia's federal police arrest a man they accuse of compiling spy dossiers for China",
-      "description": "Australian authorities have arrested a man in Sydney for allegedly collecting information for China's Ministry of State Security",
-      "url": "https://abcnews.com/International/wireStory/australias-federal-police-arrest-man-accuse-compiling-spy-138741889",
-      "published": "Tue, 08 Dec 2026 04:06:14 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support"
     },
     {
       "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -1357,6 +1260,17 @@
       "is_ticker": false
     },
     {
+      "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
+      "description": "Beijing expressed \"serious concern\" Wednesday after a media report said that the CIA was sharing intelligence and analysis with leading US AI firms to help them keep ahead of Chinese rivals. The Washington Post report, citing one current and two former US officials, comes as China and the United States vie for dominance in artificial intelligence technology. The Post said that the intelligence briefings on China's AI work appear to break with a long-standing policy mandating that the Central Intelligence Agency and other spy agencies do not provide foreign trade secrets they collect to private US companies to give them a competitive economic advantage. FRANCE 24's Camille Corcoran reports.",
+      "url": "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms",
+      "published": "Wed, 09 Dec 2026 19:54:07 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "'Dealing with Iran would require uncomfortable political compromises Trump is not willing to make'",
       "description": "Carys Garland is pleased to welcome Ali Vaez, Crisis Group's Iran Project Director and Senior Adviser to the President. “The Iranians would much prefer to shut down their economy rather than capitulating to US terms,” explains Vaez. As Iran faces mounting economic pressure and energy shortages, Vaez argues Washington's strategy is unlikely to bring Tehran \"to its knees.\" He describes the difficulties facing ordinary Iranians, from soaring food prices to shortages of medicine. Yet he sees little evidence of imminent economic collapse and cautions that countries might experience “economic collapse but not necessarily regime collapse”.",
       "url": "https://www.france24.com/en/dealing-with-iran-would-require-uncomfortable-political-compromises-trump-is-not-willing-to-make",
@@ -1386,17 +1300,6 @@
       "description": "Russian forces have launched a massive overnight air attack on two regions of Ukraine, according to the Defense Ministry in Moscow",
       "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
       "published": "Wed, 09 Dec 2026 06:18:57 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Ethiopian athletics mourns steeplechase medalist Frehiwot Gesese, found dead at home",
-      "description": "Ethiopia’s athletics federation says police told it that 20-year-old steeplechase medalist Frehiwot Gesese was killed Saturday and that officers found her body at her home late Sunday",
-      "url": "https://abcnews.com/International/wireStory/ethiopian-athletics-mourns-steeplechase-medalist-frehiwot-gesese-found-138751360",
-      "published": "Tue, 08 Dec 2026 09:02:27 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -1557,6 +1460,20 @@
       "ticker_label": "💥 CIA downplayed Havana syndrome medical findings, House committee report finds"
     },
     {
+      "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+      "description": "Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters.",
+      "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Wed, 9 Dec 2026 19:54:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 7,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Israel: Eisenkot strikes deal with ultra-Orthodox party"
+    },
+    {
       "title": "US Federal Reserve raises interest rates in final meeting of the year",
       "description": "The decision comes amid growing rhetorical pressure from the White House to cut rates.",
       "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
@@ -1612,6 +1529,28 @@
       "is_ticker": false
     },
     {
+      "title": "British-Iranian charged with carrying out surveillance on UK Foreign Office staff",
+      "description": "Tensions between the U.K. and Iran deepened Wednesday after a British-Iranian dual national was arrested on allegations of conducting surveillance on workers at Britain’s Foreign Office",
+      "url": "https://abcnews.com/International/wireStory/british-iranian-national-charged-carrying-surveillance-uk-foreign-138778320",
+      "published": "Wed, 09 Dec 2026 05:42:18 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Nipah virus outbreak kills five people in southern India",
+      "description": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+      "published": "Wed, 09 Dec 2026 19:48:54 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Bayern Munich reeling as problems pile up",
       "description": "Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions.",
       "url": "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-xml-mrss",
@@ -1657,6 +1596,31 @@
       "severity_score": 5,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
+      "description": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp",
+      "url": "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
+      "published": "Wed, 09 Dec 2026 12:48:33 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes",
+      "description": "Afghanistan says it has carried out retaliatory strikes against Pakistan",
+      "url": "https://abcnews.com/International/wireStory/afghanistan-struck-pakistan-retaliation-deadly-airstrikes-138778494",
+      "published": "Wed, 09 Dec 2026 09:28:23 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Afghanistan says it struck Pakistan in retaliation for deadly airstrikes"
     },
     {
       "title": "TSA bans English Christmas crackers from checked and carry-on bags",
@@ -1742,6 +1706,17 @@
       "is_ticker": false
     },
     {
+      "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+      "description": "US Secretary of State Marco Rubio has called Ukrainian President Zelenskyy’s criticism of Trump 'ungreatful'.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+      "published": "Wed, 09 Dec 2026 19:33:19 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Why has the far-right won power in Germany?",
       "description": "AfD to govern eastern state after voters reject centrist parties.",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
@@ -1786,6 +1761,17 @@
       "is_ticker": false
     },
     {
+      "title": "Vietnam says US trade talks have concluded as Hanoi fast-tracks a Trump Tower project",
+      "description": "Vietnam says trade negotiations with the United States have concluded, days after Hanoi unveiled plans to fast-track a $920 million Trump Tower",
+      "url": "https://abcnews.com/International/wireStory/vietnam-us-trade-talks-concluded-hanoi-fast-tracks-138780208",
+      "published": "Wed, 09 Dec 2026 06:22:27 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
       "description": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era",
       "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
@@ -1795,20 +1781,6 @@
       "severity_score": 4,
       "severity_level": "Low",
       "is_ticker": false
-    },
-    {
-      "title": "A Kenyan court nullifies a $2.5bn 'America First' health deal",
-      "description": "Kenya’s High Court on Tuesday nullified a multimillion-dollar health agreement between the governments of the United States and Kenya, ruling that the deal violated the Kenyan Constitution",
-      "url": "https://abcnews.com/International/wireStory/kenyan-court-nullifies-25bn-america-health-deal-138747785",
-      "published": "Tue, 08 Dec 2026 05:58:29 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 A Kenyan court nullifies a $2.5bn 'America First' health deal"
     },
     {
       "title": "Look of the Week: Blackpink headline Coachella in Korean hanboks",
@@ -1849,6 +1821,17 @@
       "url": "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Wed, 9 Dec 2026 12:57:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Chatbots for children? Human interactions in the age of AI toys",
+      "description": "Attention Christmas shoppers. There's humanity’s screen addiction issues, that choice between Lego or the Lego app. And then there's the next level. Introducing AI toys, which include cuddly chatbots for children, interactive furry friends that tell your tots their secrets are safe with them.",
+      "url": "https://www.france24.com/en/tv-shows/the-debate/20261209-chatbots-for-children-human-interactions-in-the-age-of-ai-toys",
+      "published": "Wed, 09 Dec 2026 19:33:37 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low",
@@ -2015,15 +1998,29 @@
       "is_ticker": false
     },
     {
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 21:42:06 GMT",
-      "source": "BBC News",
+      "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+      "description": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today.",
+      "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+      "published": "Wed, 09 Dec 2026 19:40:20 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
+    },
+    {
+      "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+      "description": "If Smotrich's 'settlement administration' is abolished, authority of the occupied West Bank goes to Defence Ministry.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+      "published": "Wed, 09 Dec 2026 19:28:05 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Israel may strip Smotrich’s West Bank settlement powers; what’s next?"
     },
     {
       "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
@@ -2085,28 +2082,6 @@
       "description": "Advocates say new bill removes measure to integrate US-Israel military industries, in major victory.",
       "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
       "published": "Wed, 09 Dec 2026 16:30:45 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Sweden voted left. So why does the far right still hold the keys?",
-      "description": "From Sweden to Spain and Germany, analysts say mainstream parties are turning to the far right to win power.",
-      "url": "https://www.aljazeera.com/features/2026/12/9/sweden-voted-left-so-why-does-the-far-right-still-hold-the-keys?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 15:30:53 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Denmark’s Christian Eriksen retires from professional football at 34",
-      "description": "Denmark midfielder Christian Eriksen announces his retirement from professional football.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-christian-eriksen-retires-professional-football?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 15:27:16 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2417,11 +2392,11 @@
       "is_ticker": false
     },
     {
-      "title": "President Steinmeier's Middle East farewell tour: A focus on diplomacy",
-      "description": "As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.",
-      "url": "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Tue, 8 Dec 2026 18:16:00 GMT",
-      "source": "Deutsche Welle",
+      "title": "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
+      "description": "No description available.",
+      "url": "https://www.france24.com/en/europe/20250125-liberation-auschwitz-80-years-on-ginette-kolinka-humour-survive-horror",
+      "published": "Wed, 09 Dec 2026 19:47:32 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
@@ -2465,17 +2440,6 @@
       "description": "Israel's parliament has repealed one of Benjamin Netanyahu's signature, and highly divisive, legislative moves - a reform to the judiciary. This comes before a key vote in the Knesset to oust Netanyahu from office. Solange Mougin has more.",
       "url": "https://www.france24.com/en/video/20261209-israel-parliament-repeals-key-parts-of-netanyahu-s-judicial-overhaul",
       "published": "Wed, 09 Dec 2026 14:57:23 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "French govt forces through partial budget, triggers no-confidence motions",
-      "description": "The French government on Tuesday used a constitutional power to force part of its budget for next year through parliament, exposing itself to a no-confidence vote. Prime minister Sébastien Lecornu is expected to invoke article 49-3 of the constitution several times this week in an effort to get spending plans through a deeply fragmented parliament.",
-      "url": "https://www.france24.com/en/video/20261209-french-govt-forces-through-partial-budget-triggers-no-confidence-motions",
-      "published": "Wed, 09 Dec 2026 13:01:54 GMT",
       "source": "France24",
       "type": "rss",
       "severity_score": 1,
@@ -2527,10 +2491,10 @@
       "is_ticker": false
     },
     {
-      "title": "Ulrich Siegmund at 36 is the face of the German far-right's historic victory",
-      "description": "Ulrich Siegmund, a charismatic 36-year-old, has led the far-right Alternative for Germany party to its biggest victory yet",
-      "url": "https://abcnews.com/International/wireStory/ulrich-siegmund-36-face-german-rights-historic-victory-138756864",
-      "published": "Tue, 08 Dec 2026 13:21:03 -0500",
+      "title": "UK prosecutors charge influencer Andrew Tate with 4 new counts of sexual activity",
+      "description": "British prosecutors have charged influencer Andrew Tate with four new counts of sexual activity with a 15-year-old girl",
+      "url": "https://abcnews.com/International/wireStory/uk-prosecutors-charge-influencer-andrew-tate-4-new-138787491",
+      "published": "Wed, 09 Dec 2026 10:52:10 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2538,10 +2502,32 @@
       "is_ticker": false
     },
     {
-      "title": "For NATO's new data sharing system the biggest hurdle is politics, not tech",
-      "description": "NATO has been working on a new system called the Data Backbone to improve data sharing among its member countries",
-      "url": "https://abcnews.com/International/wireStory/natos-new-data-sharing-system-biggest-hurdle-politics-138777712",
-      "published": "Wed, 09 Dec 2026 04:54:14 -0500",
+      "title": "EU rolls out economic defenses aimed at China in all but name",
+      "description": "The European Commission has announced new economic measures to protect its industries and secure critical supplies for technologies like electric vehicles and AI",
+      "url": "https://abcnews.com/International/wireStory/eu-rolls-economic-defenses-aimed-china-138786101",
+      "published": "Wed, 09 Dec 2026 10:56:28 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "System failures delay or cancel more than 100 domestic flights across Japan",
+      "description": "System failures have caused over 100 domestic flight cancellations or delays at airports across Japan, affecting thousands of passengers",
+      "url": "https://abcnews.com/International/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138782848",
+      "published": "Wed, 09 Dec 2026 09:36:23 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Thai court to rule next year in trial of an Australian man accused of killing a teenage girl",
+      "description": "A court in Thailand will rule in February in the trial of an Australian man accused of killing a 17-year-old girl",
+      "url": "https://abcnews.com/International/wireStory/thai-court-rule-year-trial-australian-man-accused-138779193",
+      "published": "Wed, 09 Dec 2026 06:32:21 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2645,6 +2631,17 @@
       "url": "https://www.foxnews.com/us/socialite-vanishes-ritzy-holiday-gala-deputies-search-nearby-lake-sonar-drones-helicopter",
       "published": "Tue, 08 Dec 2026 11:53:47 -0500",
       "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Cuban opposition secretly prepares for regime’s fall as Rubio turns attention to Havana",
+      "description": "Cuban opposition leader Rosa María Payá says her encrypted registry of lawyers, doctors and engineers will ready teams to serve a transitional government.",
+      "url": "https://www.foxnews.com/world/cuban-opposition-secretly-prepares-regimes-fall-rubio-turns-attention-havana",
+      "published": "Wed, 09 Dec 2026 13:57:15 -0500",
+      "source": "Fox News World",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
