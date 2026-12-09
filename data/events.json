@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T17:36:35.986611Z",
-  "event_count": 222,
+  "last_updated": "2026-12-09T18:14:31.140570Z",
+  "event_count": 223,
   "events": [
     {
       "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
@@ -45,15 +45,18 @@
       "ticker_label": "✈️ New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight"
     },
     {
-      "title": "Guterres: International humanitarian law under serious attack worldwide",
-      "description": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
-      "published": "Mon, 07 Dec 2026 12:00:00 +0000",
-      "source": "UN News",
+      "title": "Child among two killed in Israeli drone attack on northern Gaza",
+      "description": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+      "published": "Wed, 09 Dec 2026 17:28:18 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
-      "severity_score": 37,
+      "severity_score": 36,
       "severity_level": "Critical",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Child among two killed in Israeli drone attack on northern Gaza"
     },
     {
       "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
@@ -168,20 +171,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan"
-    },
-    {
-      "title": "Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says",
-      "description": "Security minister warns states 'increasingly willing' to wield cyberattacks outside conflict.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 13:05:41 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 25,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Iran ‘highly likely’ behind cyberattack hitting industrial devices, UK says"
     },
     {
       "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
@@ -536,7 +525,7 @@
     },
     {
       "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-      "description": "The UN Security Council is meeting on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
+      "description": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
       "published": "Wed, 09 Dec 2026 12:00:00 +0000",
       "source": "UN News",
@@ -791,6 +780,20 @@
       "ticker_label": "💥 US disrupts lethal narco-terror pipeline from China to violent Mexican cartels in historic meth chemical bust"
     },
     {
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "description": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+      "published": "Wed, 09 Dec 2026 17:40:01 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike"
+    },
+    {
       "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
       "description": "He'd spent years backpacking around the world, and Japanese traveler Daisuke Kajiyama was finally ready to return home to pursue his long-held dream of opening up a guesthouse.",
       "url": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html",
@@ -894,20 +897,6 @@
       "ticker_label": "🪖 North Korea turns to crowdfunding for warship construction program"
     },
     {
-      "title": "Poland’s National Museum displays a chimpanzee's painting in its 'Bestiary' exhibition",
-      "description": "A chimpanzee's painting has earned a spot in a major exhibition at the Polish National Museum in Warsaw",
-      "url": "https://abcnews.com/International/wireStory/polands-national-museum-displays-chimpanzees-painting-bestiary-exhibition-138777710",
-      "published": "Wed, 09 Dec 2026 01:50:40 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 13,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Poland’s National Museum displays a chimpanzee's painting in its 'Bestiary' exhibition"
-    },
-    {
       "title": "British spy chief under scrutiny over report she fears far-right more than Islamist terrorism",
       "description": "A report claims MI6 chief Blaise Metreweli privately said the far-right worries her more than Islamist terrorism, raising questions.",
       "url": "https://www.foxnews.com/world/british-spy-chief-under-scrutiny-over-report-she-fears-far-right-more-than-islamist-terrorism",
@@ -931,6 +920,20 @@
       "severity_score": 12,
       "severity_level": "High",
       "is_ticker": false
+    },
+    {
+      "title": "Civilians wounded in strikes on eastern DRC",
+      "description": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
+      "published": "Wed, 09 Dec 2026 17:18:52 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Civilians wounded in strikes on eastern DRC"
     },
     {
       "title": "Activist disrupts defence contractors forum over ‘US war machine’",
@@ -1218,20 +1221,6 @@
       "ticker_label": "🪖 Flights cancelled across Japan after outage hits travel software firm Amadeus"
     },
     {
-      "title": "EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?",
-      "description": "Analysts warn that protectionism alone cannot restore Europe's competitiveness.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 13:31:14 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 EU’s trade ‘kill switch’: A deterrent or a step towards a trade war?"
-    },
-    {
       "title": "Retail spending fell in March as consumers pull back",
       "description": "Spending at US retailers fell in March as consumers pulled back amid recessionary fears fueled by the banking crisis.",
       "url": "https://www.cnn.com/2023/04/14/economy/march-retail-sales/index.html",
@@ -1311,17 +1300,6 @@
       "description": "The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.",
       "url": "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Wed, 9 Dec 2026 09:22:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
-      "description": "A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deepen the domestic crisis.",
-      "url": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Tue, 8 Dec 2026 16:18:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 8,
@@ -1559,17 +1537,6 @@
       "is_ticker": false
     },
     {
-      "title": "Hezbollah supporters block roads in latest protest",
-      "description": "Pro-Hezbollah supporters have staged protests in Beirut as a political standoff with Lebanon’s government continues.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss",
-      "published": "Wed, 09 Dec 2026 13:06:39 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
       "description": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas. They are one of only two Black families in the 20-flat building. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
@@ -1622,6 +1589,17 @@
       "url": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810",
       "published": "Wed, 09 Dec 2026 08:58:00 +0000",
       "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
+      "description": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp",
+      "url": "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
+      "published": "Wed, 09 Dec 2026 12:48:33 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -1833,6 +1811,20 @@
       "severity_score": 3,
       "severity_level": "Low",
       "is_ticker": false
+    },
+    {
+      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "description": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "UN News",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Civilian harm in Ukraine at highest level since early 2022, new report finds"
     },
     {
       "title": "US, Australia conduct secretive hypersonic missile tests as China expands military might",
@@ -2314,6 +2306,17 @@
       "is_ticker": false
     },
     {
+      "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+      "description": "Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.",
+      "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Wed, 9 Dec 2026 18:00:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "EU announces economic protection measures",
       "description": "Although not mentioned by name, China appears to be the target of a package of European Union economic protection proposals. The EU insists that it is \"not seeking revenge\" on anybody and is merely looking to diversify.",
       "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-xml-mrss",
@@ -2421,6 +2424,17 @@
       "url": "https://www.france24.com/en/video/20261209-french-govt-forces-through-partial-budget-triggers-no-confidence-motions",
       "published": "Wed, 09 Dec 2026 13:01:54 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "MPs call on UK government to sanction Israeli non-profit accused of promoting illegal settlement activities",
+      "description": "MPs from three parties have joined two major organisations in calling on the British government to translate the promised sanctions against illegal Israeli settlements into \"meaningful action\" against a non-profit organisation accused of promoting activities in such settlements.",
+      "url": "https://news.sky.com/story/mps-call-on-uk-government-to-sanction-israeli-non-profit-accused-of-promoting-illegal-settlement-activities-13621957",
+      "published": "Wed, 09 Dec 2026 15:43:00 +0000",
+      "source": "Sky News World",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
