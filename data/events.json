@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T10:38:31.014506Z",
+  "last_updated": "2026-12-10T11:12:43.075570Z",
   "event_count": 222,
   "events": [
     {
@@ -31,20 +31,6 @@
       "ticker_label": "💥 Colombia president says his helicopter targeted in drone attack"
     },
     {
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
-      "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 06:07:39 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 46,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Colombian president says his helicopter was targeted in fatal drone attack"
-    },
-    {
       "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
       "description": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
@@ -71,6 +57,20 @@
       "ticker_category": "airline_disaster",
       "ticker_emoji": "✈️",
       "ticker_label": "✈️ Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral"
+    },
+    {
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "description": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 06:07:39 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 39,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Colombian president says his helicopter was targeted in drone attack that killed woman"
     },
     {
       "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
@@ -330,34 +330,6 @@
       "ticker_label": "🪖 Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
     },
     {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 12:49:43 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Iran in public shutdown over flu outbreak and gas shortages"
-    },
-    {
-      "title": "A far-right party will lead a German state for the first time since the Nazi era",
-      "description": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
-      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-      "published": "Tue, 08 Dec 2026 07:29:28 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 A far-right party will lead a German state for the first time since the Nazi era"
-    },
-    {
       "title": "Far-right party to govern German state for first time since Second World War",
       "description": "A far-right party has taken charge of a German state for the first time since 1945 and the collapse of the Nazis.",
       "url": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391",
@@ -481,6 +453,20 @@
       "ticker_label": "🪖 General Assembly reaffirms support for UNRWA and warns against dismantling agency"
     },
     {
+      "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
+      "description": "Russian government documents obtained by Fox News Digital reveal a directive to expand nuclear financing and oil and gas deals with Iran during the war.",
+      "url": "https://www.foxnews.com/world/exclusive-russian-documents-reveal-moscows-push-deepen-iran-ties-after-war-began",
+      "published": "Thu, 10 Dec 2026 06:00:11 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began"
+    },
+    {
       "title": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
       "description": "IAEA chief Rafael Grossi says inspectors have lost continuity of knowledge on Iran's enriched uranium, with Qatar and Pakistan mediating talks with Trump.",
       "url": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
@@ -563,6 +549,17 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 17,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "description": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 10:27:49 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 16,
       "severity_level": "High",
       "is_ticker": false
     },
@@ -674,6 +671,20 @@
       "ticker_category": "active_shooter",
       "ticker_emoji": "🚨",
       "ticker_label": "🚨 What part did ChatGPT play in Canadian mass shooting?"
+    },
+    {
+      "title": "AI heralds 'new age' in warfare, Macron tells France's top military brass",
+      "description": "Growing use of artificial intelligence (AI) heralds a new age of warfare that will transform how conflicts are waged, French President Emmanuel Macron said Thursday in a speech marking the 150th anniversary of the École de Guerre, a training school for top officers in Paris.",
+      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
+      "published": "Thu, 10 Dec 2026 09:22:48 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 AI heralds 'new age' in warfare, Macron tells France's top military brass"
     },
     {
       "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
@@ -1029,6 +1040,17 @@
       "is_ticker": false
     },
     {
+      "title": "EU states agree deal to fast-track military movement across Europe",
+      "description": "The move to speed up military responses comes amid growing concern over Russian threats to the European continent.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 10:33:35 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Cyberattacks against Australia’s retailers expand",
       "description": "At least 14 Australian companies, including Woolworths and Australia Post, have reported cyberattacks.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
@@ -1209,6 +1231,20 @@
       "ticker_label": "🪖 Flights cancelled across Japan after outage hits travel software firm Amadeus"
     },
     {
+      "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+      "description": "The chipmaker's CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 10:35:26 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Nvidia cuts Jensen Huang’s salary to $1: How will he get by?"
+    },
+    {
       "title": "North Korea spends second day launching ballistic missiles",
       "description": "Pyongyang continues weapons testing for second straight day with launches towards the East Sea/Sea of Japan.",
       "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
@@ -1235,17 +1271,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 When Israeli raids in occupied West Bank homes kill"
-    },
-    {
-      "title": "Israeli who lost parents on October 7 holds government accountable",
-      "description": "Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 05:57:38 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "Retail spending fell in March as consumers pull back",
@@ -1426,17 +1451,6 @@
       "is_ticker": false
     },
     {
-      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
-      "description": "Armed assailants have abducted at least 25 students and killed a teacher in north-central Nigeria, according to police",
-      "url": "https://abcnews.com/International/wireStory/gunmen-kill-teacher-kidnap-25-students-north-central-138798254",
-      "published": "Wed, 09 Dec 2026 16:19:33 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
       "description": "North Korea has launched multiple short-range ballistic missiles toward the sea, according to South Korea's military",
       "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
@@ -1449,6 +1463,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 South Korea says North Korea launched an unidentified projectile toward the sea"
+    },
+    {
+      "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
+      "description": "Armed assailants have abducted at least 25 students and killed a teacher in north-central Nigeria, according to police",
+      "url": "https://abcnews.com/International/wireStory/gunmen-kill-teacher-kidnap-25-students-north-central-138798254",
+      "published": "Wed, 09 Dec 2026 16:19:33 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
     },
     {
       "title": "California parents fight hospital over its push for brain death testing for 18-month-old son",
@@ -1527,20 +1552,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 NATO ally digs Cold War-style trenches on Russia's border as fears of war by 2028 mount"
-    },
-    {
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "description": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 19:15:56 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 7,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Batman and Daredevil comic book author Frank Miller dies at 69"
     },
     {
       "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
@@ -1662,6 +1673,17 @@
       "is_ticker": false
     },
     {
+      "title": "Netanyahu set to be ousted as Israeli prime minister",
+      "description": "Benjamin Netanyahu, Israel's longest-serving prime minister, is expected to be replaced when the country's parliament votes to approve Gadi Eisenkot's minority coalition government.",
+      "url": "https://news.sky.com/story/benjamin-netanyahu-set-to-be-ousted-as-prime-minister-in-israeli-parliament-vote-13622182",
+      "published": "Thu, 10 Dec 2026 07:25:00 +0000",
+      "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Israel will have a new prime minister if parliament backs Eisenkot's government",
       "description": "Israel will get a new prime minister if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premier",
       "url": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166",
@@ -1689,6 +1711,17 @@
       "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 23:05:22 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Hezbollah calls for day of protest against the government in Lebanon",
+      "description": "This is a breaking news story.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 10:56:29 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -2002,22 +2035,22 @@
       "ticker_label": "🪖 US, Australia conduct secretive hypersonic missile tests as China expands military might"
     },
     {
-      "title": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
-      "description": "Convicted murderer Jessica Lancini escaped Haren prison in Belgium by swapping clothes with her 15-year-old daughter during a family visit, police said.",
-      "url": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
-      "published": "Mon, 07 Dec 2026 21:53:54 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Big-box stores could help slash emissions and save millions by putting solar panels on roofs. Why aren't more of them doing it?",
       "description": "As the US attempts to wean itself off its heavy reliance on fossil fuels and shift to cleaner energy sources, many experts are eyeing a promising solution: your neighborhood big-box stores and shopping malls.",
       "url": "https://www.cnn.com/2022/03/20/us/solar-power-on-big-box-store-rooftops-climate/index.html",
       "published": "Sun, 20 Mar 2022 07:01:50 GMT",
       "source": "CNN World",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "What to know about Israel's new government",
+      "description": "Israel's parliament is expected to vote Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government is expected to be sworn in Thursday afternoon local time, following the historic elections in October.",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+      "published": "Thu, 10 Dec 2026 04:44:44 -0500",
+      "source": "NPR World News",
       "type": "rss",
       "severity_score": 2,
       "severity_level": "Low",
@@ -2046,10 +2079,10 @@
       "is_ticker": false
     },
     {
-      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "description": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 10:18:59 GMT",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 10:55:51 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2061,6 +2094,17 @@
       "description": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
       "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 09:53:36 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "description": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 10:18:59 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2149,28 +2193,6 @@
       "description": "Joshua will walk first at Cardiff's Principality Stadium and then wait for 'Gypsy King' Fury on Saturday at 01:00 GMT.",
       "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
       "published": "Thu, 10 Dec 2026 06:20:05 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Is Lebanon’s political system reaching breaking point?",
-      "description": "The confrontation over Hezbollah’s weapons is testing a decades-old formula for resolving crises.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 05:24:44 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-      "description": "Traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 05:06:15 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2478,18 +2500,7 @@
       "is_ticker": false
     },
     {
-      "title": "Macron to give 'strategic address' marking anniversary of French military academy",
-      "description": "French President Emmanuel Macron will spell out a long-term vision for France's defence in the age of artificial intelligence and drones on Thursday in a speech at the École de Guerre in central Paris, marking 150 years since the military academy's founding.",
-      "url": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
-      "published": "Thu, 10 Dec 2026 09:22:48 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Live: Russia to bolster Kaliningrad defences, Putin tells year-end news conference",
+      "title": "Live: Russia ready to work with next French president to 'restore' partnership, Putin says",
       "description": "Russian President Vladimir Putin said Thursday that Moscow would bolster its military presence in Kaliningrad, its exclave bordering NATO members Poland and Lithuania, as he kicked off his marathon end-of-year news conference. It comes as US officials confirmed FBI Director Kash Patel had recently made an unannounced trip to Moscow. Follow our live coverage for the latest developments.",
       "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
       "published": "Thu, 10 Dec 2026 06:35:05 GMT",
@@ -2526,17 +2537,6 @@
       "description": "MPs from three parties have joined two major organisations in calling on the British government to translate the promised sanctions against illegal Israeli settlements into \"meaningful action\" against a non-profit organisation accused of promoting activities in such settlements.",
       "url": "https://news.sky.com/story/mps-call-on-uk-government-to-sanction-israeli-non-profit-accused-of-promoting-illegal-settlement-activities-13621957",
       "published": "Wed, 09 Dec 2026 15:43:00 +0000",
-      "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Donald Trump's net worth falls to its lowest level this year",
-      "description": "Donald Trump's net worth has fallen to its lowest level this year following a sell-off in cryptocurrency and a drop in the value of his investments.",
-      "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
-      "published": "Wed, 09 Dec 2026 03:03:00 +0000",
       "source": "Sky News World",
       "type": "rss",
       "severity_score": 1,
@@ -2621,6 +2621,17 @@
       "is_ticker": false
     },
     {
+      "title": "MICHAEL RUIZ: Luigi Mangione lawyers explain his descent from patient to assassin, family pleads for mercy",
+      "description": "Luigi Mangione says he will accept \"whatever sentence\" for the murder of UnitedHealthcare CEO Brian Thompson as his lawyers request just 25 years.",
+      "url": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-lawyers-explain-descent-patient-assassin-family-pleads-mercy",
+      "published": "Thu, 10 Dec 2026 06:00:51 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Illegal immigrant dubbed 'Sticky Bandit' charged in alleged spree of 22 jewelry robberies",
       "description": "DHS says Yosmar Galavis Altuve, an illegal immigrant, stole gold jewelry in Washington, D.C. and fled on a moped before ICE lodged a detainer.",
       "url": "https://www.foxnews.com/us/illegal-immigrant-dubbed-sticky-bandit-charged-22-jewelry-robbery-spree",
@@ -2655,17 +2666,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 DC pipe bomb suspect fights to toss confession as prosecutors play FBI interview"
-    },
-    {
-      "title": "Lesbian bar faces backlash for asking patrons to buy drinks and not just hang out for free amid financial woes",
-      "description": "Ginger's Bar in Park Slope, Brooklyn's oldest lesbian and queer bar, asked patrons to buy drinks on arrival, sparking fierce online backlash.",
-      "url": "https://www.foxnews.com/us/lesbian-bar-faces-backlash-asking-patrons-buy-drinks-not-hang-out-free-amid-financial-woes",
-      "published": "Wed, 09 Dec 2026 01:48:54 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
     },
     {
       "title": "Spain’s right-wing party vows to end new citizenship law after over 600,000 applications are approved",
