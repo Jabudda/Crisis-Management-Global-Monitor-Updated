@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T19:10:34.772943Z",
+  "last_updated": "2026-12-10T19:36:21.905561Z",
   "event_count": 223,
   "events": [
     {
@@ -155,6 +155,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 REPLAY: S. African judge Navi Pillay receives Nobel Peace Prize in Oslo"
+    },
+    {
+      "title": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure",
+      "description": "Nobel Peace Prize winner Navi Pillay says the international legal order established after World War II will endure its current challenges",
+      "url": "https://abcnews.com/International/wireStory/nobel-peace-prize-winner-navi-pillay-international-legal-138788286",
+      "published": "Wed, 09 Dec 2026 10:52:09 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 29,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure"
     },
     {
       "title": "Women's football: Study finds 1 in 5 players unpaid for country",
@@ -553,15 +567,18 @@
       "ticker_label": "🪖 Putin declines to give timeline to end Ukraine war at annual end-of-year news conference"
     },
     {
-      "title": "Hundreds flee critical crossroads as forces intensify attack on gangs",
-      "description": "Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area",
-      "url": "https://abcnews.com/International/wireStory/hundreds-flee-critical-crossroads-haiti-forces-intensify-attack-138794331",
-      "published": "Wed, 09 Dec 2026 14:14:28 -0500",
+      "title": "Storms tear through Paraguay's capital, killing at least 8 and cutting power",
+      "description": "Violent storms fueled by El Niño have killed at least eight people in central Paraguay",
+      "url": "https://abcnews.com/International/wireStory/storms-tear-paraguays-capital-killing-8-cutting-power-138789499",
+      "published": "Wed, 09 Dec 2026 11:25:05 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 17,
       "severity_level": "High",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Storms tear through Paraguay's capital, killing at least 8 and cutting power"
     },
     {
       "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
@@ -773,17 +790,6 @@
       "ticker_label": "🪖 British troops dig trenches on Estonia's border to counter possible Russian attacks"
     },
     {
-      "title": "Injured, aging tiger in India evades hundreds of trackers on sixth day of search",
-      "description": "An escaped tiger has remained out of reach of hundreds of wildlife rescuers and trackers for six days",
-      "url": "https://abcnews.com/International/wireStory/injured-aging-tiger-india-evades-hundreds-trackers-sixth-138810339",
-      "published": "Thu, 10 Dec 2026 05:33:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
       "description": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
@@ -940,6 +946,20 @@
       "severity_score": 13,
       "severity_level": "High",
       "is_ticker": false
+    },
+    {
+      "title": "North Korea turns to crowdfunding for warship construction program",
+      "description": "North Korea’s state media has reported that it's running a smartphone-based donation program to raise various state funds, though it’s supposed to be a tax-free socialist nation",
+      "url": "https://abcnews.com/International/wireStory/north-korea-turns-crowdfunding-warship-construction-program-138781361",
+      "published": "Wed, 09 Dec 2026 07:48:18 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 North Korea turns to crowdfunding for warship construction program"
     },
     {
       "title": "Protesters attempt to block doors to AI summit in NYC",
@@ -1109,11 +1129,36 @@
       "is_ticker": false
     },
     {
+      "title": "UK says Iranian state actors likely carried out July cyberattack",
+      "description": "The U.K. government says Iran likely carried out a cyberattack in July that disrupted a British company",
+      "url": "https://abcnews.com/International/wireStory/uk-iranian-state-actors-carried-july-cyberattack-disrupted-138779010",
+      "published": "Wed, 09 Dec 2026 06:30:21 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 UK says Iranian state actors likely carried out July cyberattack"
+    },
+    {
       "title": "'Perhaps the most polluted place on Earth': Greenpeace Africa on Ghana's Agbogbloshie",
       "description": "Greenpeace Africa is hitting out at UK retailers for contributing to what is perhaps the most polluted place on Earth. Agbogbloshie is a part of the Ghanian capital Accra that has become a huge toxic digital dump – with its pollution levels even compared to Chernobyl. Greenpeace has found products from well-known UK brands like Tesco, Argos and George at Asda among the goods abandoned there. In Perspective, we spoke to the organisation's Africa Head of Investigations, Sam Quashie-Idun.",
       "url": "https://www.france24.com/en/tv-shows/perspective/20261210-perhaps-the-most-polluted-place-on-earth-greenpeace-africa-on-ghana-s-agbogbloshie",
       "published": "Thu, 10 Dec 2026 14:50:19 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
+      "title": "Why Indonesia's treason probe shakes the country's political establishment",
+      "description": "Indonesia’s widening treason investigation has become one of the biggest political crises of President Prabowo Subianto’s administration",
+      "url": "https://abcnews.com/International/wireStory/indonesias-treason-probe-shakes-countrys-political-establishment-138773589",
+      "published": "Wed, 09 Dec 2026 09:30:11 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 10,
       "severity_level": "High",
@@ -1200,37 +1245,18 @@
       "ticker_label": "💥 France hard-left leader faces fresh antisemitism allegations"
     },
     {
-      "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
-      "description": "Canada plans to create a foreign intelligence service to spy on trade, diplomacy and global politics",
-      "url": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
-      "published": "Thu, 10 Dec 2026 11:11:30 -0500",
+      "title": "Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died",
+      "description": "An apparent shooting has occurred at a dental clinic in the western Japanese city of Hiroshima, and two men were found dead",
+      "url": "https://abcnews.com/International/wireStory/japanese-police-investigating-shooting-dental-clinic-hiroshima-2-138775581",
+      "published": "Wed, 09 Dec 2026 02:29:00 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
       "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "How and why fake news sparked deadly unrest in Indonesia’s Papua region",
-      "description": "Thousands have fled their homes after deadly riots swept across Indonesia’s restive Papua region in early December, killing at least 62 people and displacing more than 11,100",
-      "url": "https://abcnews.com/International/wireStory/fake-news-sparked-deadly-unrest-indonesias-papua-region-138808108",
-      "published": "Thu, 10 Dec 2026 02:18:15 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches",
-      "description": "The excitement of young female footballers in Brazil ahead of Friday's Women's World Cup draw adds to the evidence that the sport is growing in Latin America’s powerhouse and could get a massive boost in next year’s tournament",
-      "url": "https://abcnews.com/International/wireStory/brazils-soccer-loving-girls-watch-closely-dream-big-138807979",
-      "published": "Thu, 10 Dec 2026 02:13:56 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Japanese police investigating shooting at a dental clinic in Hiroshima where 2 men died"
     },
     {
       "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
@@ -1305,6 +1331,17 @@
       "is_ticker": false
     },
     {
+      "title": "What’s the impact of renewed violence in Somalia?",
+      "description": "Fighting is centred around Baidoa, where many displaced people have fled.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 19:03:48 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Trump signs new US crime orders after fatal beating of Chinese immigrant",
       "description": "The US president's largely symbolic executive order includes a host of measures aimed at addressing violent offences.",
       "url": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
@@ -1342,20 +1379,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 US inflation eases to 3.7 percent in November, but stays stubbornly high"
-    },
-    {
-      "title": "Putin refuses to give timeline for ending Ukraine war",
-      "description": "Putin refuses to give timeline for ending Ukraine war",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 14:15:32 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Putin refuses to give timeline for ending Ukraine war"
     },
     {
       "title": "Retail spending fell in March as consumers pull back",
@@ -1442,6 +1465,31 @@
       "severity_score": 8,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+      "description": "Russian forces have launched a massive overnight air attack on two regions of Ukraine, according to the Defense Ministry in Moscow",
+      "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+      "published": "Wed, 09 Dec 2026 06:18:57 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
+      "description": "North Korea has launched multiple short-range ballistic missiles toward the sea, according to South Korea's military",
+      "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138778136",
+      "published": "Wed, 09 Dec 2026 05:58:33 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 South Korea says North Korea launched an unidentified projectile toward the sea"
     },
     {
       "title": "Gunmen kill a teacher and kidnap 25 students in north-central Nigeria, police say",
@@ -1627,32 +1675,10 @@
       "is_ticker": false
     },
     {
-      "title": "Britain hits Eritrea with a sweeping visa ban over refused migrant returns",
-      "description": "Britain says it will block Eritreans from visiting the U.K. in its first blanket visa ban against a country",
-      "url": "https://abcnews.com/International/wireStory/britain-hits-eritrea-sweeping-visa-ban-refused-migrant-138811792",
-      "published": "Thu, 10 Dec 2026 07:26:50 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Israel will have a new prime minister if parliament backs Eisenkot's government",
       "description": "Israel will get a new prime minister if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premier",
       "url": "https://abcnews.com/International/wireStory/israel-new-prime-minister-parliament-backs-eisenkots-government-138807166",
       "published": "Thu, 10 Dec 2026 02:14:52 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "China executes former official in rare capital punishment case involving bribery",
-      "description": "China has executed a former official for accepting $325 million in bribes over three decades",
-      "url": "https://abcnews.com/International/wireStory/china-executes-former-official-rare-capital-punishment-case-138797260",
-      "published": "Wed, 09 Dec 2026 16:12:47 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 6,
@@ -1665,6 +1691,17 @@
       "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 23:05:22 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum",
+      "description": "Students and activists call for new referendum to determine Papua's future amid escalating tensions.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 18:48:30 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -1701,17 +1738,6 @@
       "url": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810",
       "published": "Wed, 09 Dec 2026 08:58:00 +0000",
       "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp",
-      "description": "Britain’s competition regulator has launched an investigation into Meta for potentially breaking U.K. competition law by blocking rival AI agents on WhatsApp",
-      "url": "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
-      "published": "Wed, 09 Dec 2026 12:48:33 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -1831,6 +1857,17 @@
       "url": "https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Thu, 10 Dec 2026 08:37:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 4,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
+      "description": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era",
+      "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
+      "published": "Wed, 09 Dec 2026 06:30:18 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 4,
       "severity_level": "Low",
@@ -2041,6 +2078,17 @@
       "is_ticker": false
     },
     {
+      "title": "How an expired surveillance law became a defining fight in US Congress",
+      "description": "US spy chief Jay Clayton is urging Congress to renew Section 702 by year’s end as lawmakers press for reform.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss",
+      "published": "Thu, 10 Dec 2026 19:13:06 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
       "description": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
       "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
@@ -2089,28 +2137,6 @@
       "description": "Two years since Assad’s fall: how the regime weaponised sport over more than half a century of rule.",
       "url": "https://www.aljazeera.com/video/game-theory/2026/12/10/how-assad-weaponised-sport?traffic_source=rss",
       "published": "Thu, 10 Dec 2026 15:28:27 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’",
-      "description": "Andreas Malm, who supports Palestine, calls France's move an infringement of academic freedom.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 14:46:46 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Why has Egypt raised petrol prices by 10 percent again?",
-      "description": "With gas output falling and import bills soaring, analysts say Egypt is caught in a double squeeze.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
-      "published": "Thu, 10 Dec 2026 14:22:42 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2341,10 +2367,10 @@
       "is_ticker": false
     },
     {
-      "title": "Israel: Knesset votes on new Eisenkot coalition government",
-      "description": "Gadi Eisenkot is seeking to become the next prime minister of Israel with a minority government. The former army chief replaces Benjamin Netanyahu, who is out of office for the first time since 2009.",
-      "url": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 10 Dec 2026 18:08:00 GMT",
+      "title": "Why India and Bangladesh walked away from Ganges water sharing pact",
+      "description": "India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight. DW analyzes what went wrong and what comes next.",
+      "url": "https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Thu, 10 Dec 2026 19:13:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 1,
@@ -2352,10 +2378,10 @@
       "is_ticker": false
     },
     {
-      "title": "Why India and Bangladesh walked away from Ganges water sharing pact",
-      "description": "India and Bangladesh's landmark water-sharing treaty is set to expire on December 12 with little chance of an extension and no renewal in sight. DW analyzes what went wrong and what comes next.",
-      "url": "https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 10 Dec 2026 14:10:00 GMT",
+      "title": "Israel: Knesset votes on new Eisenkot coalition government",
+      "description": "Gadi Eisenkot is seeking to become the next prime minister of Israel with a minority government. The former army chief replaces Benjamin Netanyahu, who is out of office for the first time since 2009.",
+      "url": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Thu, 10 Dec 2026 18:08:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 1,
@@ -2517,28 +2543,6 @@
       "is_ticker": false
     },
     {
-      "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
-      "description": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday",
-      "url": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
-      "published": "Thu, 10 Dec 2026 00:24:28 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "What to know as Israel's parliament is set to vote on a new government that would replace Netanyahu",
-      "description": "Israel’s parliament is set to vote on a new government led by Gadi Eisenkot, ending Benjamin Netanyahu’s record run",
-      "url": "https://abcnews.com/International/wireStory/israels-parliament-set-vote-new-government-replace-netanyahu-138809228",
-      "published": "Thu, 10 Dec 2026 02:13:07 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
       "description": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond",
       "url": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
@@ -2550,10 +2554,10 @@
       "is_ticker": false
     },
     {
-      "title": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi",
-      "description": "A senior Canadian official says Prime Minister Mark Carney will skip Indian Prime Minister Narendra Modi’s rally in Toronto, a senior official in Carney’s office said Wednesday",
-      "url": "https://abcnews.com/International/wireStory/canadian-prime-minister-mark-carney-skip-toronto-rally-138797880",
-      "published": "Wed, 09 Dec 2026 16:12:46 -0500",
+      "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
+      "description": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday",
+      "url": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
+      "published": "Thu, 10 Dec 2026 00:24:28 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2561,10 +2565,21 @@
       "is_ticker": false
     },
     {
-      "title": "Putin is set to hold his annual year-end news conference",
-      "description": "Russian President Vladimir Putin is set to hold his year-end news conference and call-in show",
-      "url": "https://abcnews.com/International/wireStory/putin-set-hold-annual-year-end-news-conference-138808106",
-      "published": "Thu, 10 Dec 2026 02:13:13 -0500",
+      "title": "Pope Leo calls his predecessor's divisive text on divorce 'prophetic'",
+      "description": "Pope Leo XIV has embraced Pope Francis’ approach to ministering to Catholic families, calling it “prophetic.”",
+      "url": "https://abcnews.com/International/wireStory/pope-leo-calls-predecessors-divisive-text-divorce-prophetic-138814846",
+      "published": "Thu, 10 Dec 2026 14:16:00 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "System failures delay or cancel more than 100 domestic flights across Japan",
+      "description": "System failures have caused over 100 domestic flight cancellations or delays at airports across Japan, affecting thousands of passengers",
+      "url": "https://abcnews.com/International/wireStory/system-failures-delay-cancel-100-domestic-flights-japan-138782848",
+      "published": "Wed, 09 Dec 2026 09:36:23 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
