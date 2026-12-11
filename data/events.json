@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T16:14:35.058020Z",
+  "last_updated": "2026-12-11T16:39:40.823832Z",
   "event_count": 223,
   "events": [
     {
@@ -29,20 +29,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen"
-    },
-    {
-      "title": "Ukraine: Kyiv car explosion kills several",
-      "description": "Local authorities said at least four people were killed in a car explosion in Kyiv. More deaths were reported in Russian strikes elsewhere in the country.",
-      "url": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 11 Dec 2026 12:55:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 37,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Ukraine: Kyiv car explosion kills several"
     },
     {
       "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
@@ -135,6 +121,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US"
+    },
+    {
+      "title": "Ukraine: Kyiv car explosion kills several",
+      "description": "At least three Ukrainian senior military officers were killed in a car explosion that Ukraine blamed on Russia. More deaths were reported in Russian strikes on buses in Zaporizhzhia.",
+      "url": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 11 Dec 2026 12:55:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 31,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Ukraine: Kyiv car explosion kills several"
     },
     {
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
@@ -569,6 +569,20 @@
       "ticker_label": "🪖 Iran declares another public holiday as authorities fight energy shortages"
     },
     {
+      "title": "Japanese police believe an 85-year-old man killed a dentist then himself with a revolver",
+      "description": "Police in the western Japanese city of Hiroshima are investigating a shooting in which an 85-year-old South Korean man is believed to have killed a dentist then himself with a revolver of unknown origin",
+      "url": "https://abcnews.com/International/wireStory/japanese-police-85-year-man-killed-dentist-revolver-138808769",
+      "published": "Thu, 10 Dec 2026 02:14:36 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "active_shooter",
+      "ticker_emoji": "🚨",
+      "ticker_label": "🚨 Japanese police believe an 85-year-old man killed a dentist then himself with a revolver"
+    },
+    {
       "title": "EXCLUSIVE: Iran’s secret power brokers face ticking clock as uprising threat looms under Trump pressure",
       "description": "An Iran expert warns the Islamic Republic is ramping up repression ahead of the first anniversary of anti-regime protests as Trump's pressure builds.",
       "url": "https://www.foxnews.com/world/exclusive-irans-secret-power-brokers-face-ticking-clock-uprising-threat-looms-trump-pressure",
@@ -626,7 +640,7 @@
     },
     {
       "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-      "description": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
+      "description": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department. Sign up for the Breaking News Australia email Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
       "published": "Fri, 11 Dec 2026 13:08:44 GMT",
       "source": "The Guardian World",
@@ -690,17 +704,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 British troops dig trenches on Estonia's border to counter possible Russian attacks"
-    },
-    {
-      "title": "Injured, aging tiger in India evades hundreds of trackers on sixth day of search",
-      "description": "An escaped tiger has remained out of reach of hundreds of wildlife rescuers and trackers for six days",
-      "url": "https://abcnews.com/International/wireStory/injured-aging-tiger-india-evades-hundreds-trackers-sixth-138810339",
-      "published": "Thu, 10 Dec 2026 05:33:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": false
     },
     {
       "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
@@ -1102,10 +1105,10 @@
       "is_ticker": false
     },
     {
-      "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
-      "description": "Canada plans to create a foreign intelligence service to spy on trade, diplomacy and global politics",
-      "url": "https://abcnews.com/International/wireStory/canada-create-foreign-spy-service-gather-intelligence-trade-138819326",
-      "published": "Thu, 10 Dec 2026 11:11:30 -0500",
+      "title": "How and why fake news sparked deadly unrest in Indonesia’s Papua region",
+      "description": "Thousands have fled their homes after deadly riots swept across Indonesia’s restive Papua region in early December, killing at least 62 people and displacing more than 11,100",
+      "url": "https://abcnews.com/International/wireStory/fake-news-sparked-deadly-unrest-indonesias-papua-region-138808108",
+      "published": "Thu, 10 Dec 2026 02:18:15 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 9,
@@ -1128,17 +1131,6 @@
       "description": "Fox News' \"Antisemitism Exposed\" newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
       "url": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-jews-fight-right-pray-home",
       "published": "Thu, 10 Dec 2026 08:49:10 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Missing socialite’s  ‘very stressed' husband went to ER as lake town hunts for her, friends and neighbors say",
-      "description": "Linda Beall, 70, vanished after a Hot Springs holiday gala, and neighbors say husband Garry Odom went to the ER as sonar and drones search Lake Hamilton.",
-      "url": "https://www.foxnews.com/us/missing-socialite-husband-very-stressed-went-er-lake-town-hunts-friends-neighbors-say",
-      "published": "Wed, 09 Dec 2026 21:31:48 -0500",
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 9,
@@ -1265,20 +1257,6 @@
       "is_ticker": false
     },
     {
-      "title": "Zimbabwe gold mining accidents kill at least 7, with toll expected to rise",
-      "description": "At least seven gold miners have died in two separate mining incidents in Zimbabwe this week, according to authorities and state media",
-      "url": "https://abcnews.com/International/wireStory/zimbabwe-gold-mining-accidents-kill-7-toll-expected-138848470",
-      "published": "Fri, 11 Dec 2026 10:41:37 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Zimbabwe gold mining accidents kill at least 7, with toll expected to rise"
-    },
-    {
       "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
       "description": "A new partial picture of the deaths of Uyghurs in custody in China's far-west Xinjiang region has emerged",
       "url": "https://abcnews.com/International/wireStory/research-group-releases-new-partial-count-deaths-custody-138848125",
@@ -1295,6 +1273,17 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
       "published": "Thu, 10 Dec 2026 12:00:00 +0000",
       "source": "UN News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Luigi Mangione thrown in solitary after alleged attempt to smuggle a flash drive, reports claim",
+      "description": "Luigi Mangione was allegedly moved to a special housing unit at the Brooklyn federal jail after a reported flash drive smuggling attempt, reports say.",
+      "url": "https://www.foxnews.com/us/luigi-mangione-thrown-solitary-alleged-attempt-smuggle-flash-drive-reports-claim",
+      "published": "Fri, 11 Dec 2026 11:23:43 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium",
@@ -1663,6 +1652,17 @@
       "is_ticker": false
     },
     {
+      "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
+      "description": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election",
+      "url": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
+      "published": "Fri, 11 Dec 2026 03:18:35 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
       "description": "Cyclone Kaani has made landfall in the southern atolls of the Maldives, but no significant damage has been reported in the archipelago nation",
       "url": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896",
@@ -1681,17 +1681,6 @@
       "description": "Thai Prime Minister Anutin Charnvirakul has won a no-confidence vote in Parliament",
       "url": "https://abcnews.com/International/wireStory/thai-prime-minister-survives-confidence-vote-after-debate-138840092",
       "published": "Fri, 11 Dec 2026 02:53:16 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Ukraine's Zelenskyy says he's 'afraid' of the presidential election in France",
-      "description": "Volodymyr Zelenskyy has expressed concern about the upcoming French presidential election",
-      "url": "https://abcnews.com/International/wireStory/ukraines-zelenskyy-afraid-presidential-election-france-138838409",
-      "published": "Fri, 11 Dec 2026 03:18:35 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
@@ -1928,6 +1917,17 @@
       "is_ticker": false
     },
     {
+      "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+      "description": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 16:22:34 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
       "description": "Agriculture minister replaces Gibran as authorities probe alleged plot to undermine President Prabowo's administration.",
       "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
@@ -1987,17 +1987,6 @@
       "description": "Born to Moroccan Jewish immigrants, Eisenkot is the first prime minister of North African descent.",
       "url": "https://www.aljazeera.com/news/2026/12/11/rise-of-eisenkot-israels-first-mizrahi-premier-not-an-obama-moment?traffic_source=rss",
       "published": "Fri, 11 Dec 2026 12:07:58 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Sections of huge medieval church are unearthed in Sudan",
-      "description": "Archaeologists in Sudan have uncovered more sections of a vast medieval cathedral in Old Dongola",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/sections-of-huge-medieval-church-are-unearthed-in-sudan?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 11:11:03 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2457,39 +2446,6 @@
       "is_ticker": false
     },
     {
-      "title": "Guggenheim Abu Dhabi opens its doors after a nearly 20-year wait",
-      "description": "The Guggenheim Abu Dhabi has opened to the public after a nearly 20-year wait",
-      "url": "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381",
-      "published": "Fri, 11 Dec 2026 09:26:27 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Pope tells superiors they must never take advantage of vows of obedience to abuse or manipulate",
-      "description": "Pope Leo XIV has told religious superiors they must never exploit vows of obedience to manipulate or abuse members",
-      "url": "https://abcnews.com/International/wireStory/pope-tells-superiors-advantage-vows-obedience-abuse-manipulate-138842206",
-      "published": "Fri, 11 Dec 2026 09:25:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
-      "description": "Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again",
-      "url": "https://abcnews.com/International/wireStory/wildlife-officials-dart-escaped-tiger-india-evades-capture-138841338",
-      "published": "Fri, 11 Dec 2026 09:27:39 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Cambodia Supreme Court affirms defamation conviction with $1.5M damages for top opposition figure",
       "description": "Cambodia’s highest court has affirmed the defamation conviction of Teav Vannol, president of the opposition Candelight Party",
       "url": "https://abcnews.com/International/wireStory/cambodia-supreme-court-affirms-defamation-conviction-15m-damages-138839711",
@@ -2501,10 +2457,10 @@
       "is_ticker": false
     },
     {
-      "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
-      "description": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations of murder and in...",
-      "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
-      "published": "Fri, 11 Dec 2026 00:40:39 -0500",
+      "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
+      "description": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday",
+      "url": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
+      "published": "Thu, 10 Dec 2026 00:24:28 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2523,10 +2479,10 @@
       "is_ticker": false
     },
     {
-      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
-      "description": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
-      "published": "Thu, 10 Dec 2026 14:15:22 -0500",
+      "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+      "description": "Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again",
+      "url": "https://abcnews.com/International/wireStory/wildlife-officials-dart-escaped-tiger-india-evades-capture-138841338",
+      "published": "Fri, 11 Dec 2026 09:27:39 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2538,6 +2494,50 @@
       "description": "Pope Leo XIV has embraced Pope Francis’ approach to ministering to Catholic families, calling it “prophetic.”",
       "url": "https://abcnews.com/International/wireStory/pope-leo-calls-predecessors-divisive-text-divorce-prophetic-138814846",
       "published": "Thu, 10 Dec 2026 14:16:00 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+      "description": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi are expected to announce Saturday that they’ve concluded free trade talks, two years after their countries expelled each other’s top diplomats over allegations of murder and in...",
+      "url": "https://abcnews.com/International/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838411",
+      "published": "Fri, 11 Dec 2026 00:40:39 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Pope tells superiors they must never take advantage of vows of obedience to abuse or manipulate",
+      "description": "Pope Leo XIV has told religious superiors they must never exploit vows of obedience to manipulate or abuse members",
+      "url": "https://abcnews.com/International/wireStory/pope-tells-superiors-advantage-vows-obedience-abuse-manipulate-138842206",
+      "published": "Fri, 11 Dec 2026 09:25:17 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces",
+      "description": "Ukrainian President Volodymyr Zelenskyy says Russia is preparing more destabilization operations in Europe and increasing its military presence in its Kaliningrad exclave",
+      "url": "https://abcnews.com/International/wireStory/zelenskyy-russia-preparing-disruption-europe-boosting-kaliningrad-forces-138819540",
+      "published": "Thu, 10 Dec 2026 14:15:22 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Guggenheim Abu Dhabi opens its doors after a nearly 20-year wait",
+      "description": "The Guggenheim Abu Dhabi has opened to the public after a nearly 20-year wait",
+      "url": "https://abcnews.com/International/wireStory/guggenheim-abu-dhabi-opens-doors-after-20-year-138842381",
+      "published": "Fri, 11 Dec 2026 09:26:27 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
