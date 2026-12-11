@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T19:36:35.311335Z",
+  "last_updated": "2026-12-11T20:12:44.793178Z",
   "event_count": 223,
   "events": [
     {
@@ -314,20 +314,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Fight against Haitian gangs causes hundreds to flee their homes"
-    },
-    {
-      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
-      "description": "Reports from Ukraine say three senior military figures were among four people killed in an explosion that struck Kyiv",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 15:03:03 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 20,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Al Jazeera reports from scene of suspected Kyiv car bomb"
     },
     {
       "title": "Former Pfizer headquarters evacuated for second time this year after basement fire",
@@ -895,7 +881,7 @@
       "ticker_label": "🪖 Myanmar opium poppy cultivation hits a 21-year high during civil war turmoil, according to UN"
     },
     {
-      "title": "FBI uncovers 'kill' list targeting federal judges, members of congress",
+      "title": "FBI uncovers 'kill' list targeting federal judges, members of Congress",
       "description": "Texas prosecutors say a sovereign-citizen-style group drew up a \"KILL LIST\" of roughly 20 public servants as the FBI seized dozens of firearms in Bedford.",
       "url": "https://www.foxnews.com/us/fbi-uncovers-kill-list-targeting-federal-judges-members-congress",
       "published": "Fri, 11 Dec 2026 14:02:42 -0500",
@@ -914,6 +900,17 @@
       "type": "rss",
       "severity_score": 10,
       "severity_level": "High",
+      "is_ticker": false
+    },
+    {
+      "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
+      "description": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 19:34:57 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
       "is_ticker": false
     },
     {
@@ -1116,6 +1113,20 @@
       "severity_score": 8,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+      "description": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 19:44:03 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 US Dems make last-minute push to stop Iran war funding in shutdown standoff"
     },
     {
       "title": "Kushner says ‘considerable’ work left to end Ukraine war",
@@ -1344,6 +1355,17 @@
       "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
       "published": "Wed, 09 Dec 2026 07:10:33 -0500",
       "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "France: PM survives no-confidence votes to pass 2027 budget by decree",
+      "description": "French Prime Minister Sebastien Lecornu has survived two no-confidence votes as he attempts to pass his budget bit by bit using constitutional powers. He appeased the far-right National Rally with pension concessions.",
+      "url": "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 11 Dec 2026 16:52:00 GMT",
+      "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 6,
       "severity_level": "Medium",
@@ -1587,17 +1609,6 @@
       "is_ticker": false
     },
     {
-      "title": "Thai prime minister survives no-confidence vote after debate over abuse of power allegations",
-      "description": "Thai Prime Minister Anutin Charnvirakul has won a no-confidence vote in Parliament",
-      "url": "https://abcnews.com/International/wireStory/thai-prime-minister-survives-confidence-vote-after-debate-138840092",
-      "published": "Fri, 11 Dec 2026 02:53:16 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported",
       "description": "Cyclone Kaani has made landfall in the southern atolls of the Maldives, but no significant damage has been reported in the archipelago nation",
       "url": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896",
@@ -1610,6 +1621,17 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ Cyclone Kaani makes rare landfall in Maldives but no significant damage reported"
+    },
+    {
+      "title": "Thai prime minister survives no-confidence vote after debate over abuse of power allegations",
+      "description": "Thai Prime Minister Anutin Charnvirakul has won a no-confidence vote in Parliament",
+      "url": "https://abcnews.com/International/wireStory/thai-prime-minister-survives-confidence-vote-after-debate-138840092",
+      "published": "Fri, 11 Dec 2026 02:53:16 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 3,
+      "severity_level": "Low",
+      "is_ticker": false
     },
     {
       "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
@@ -1646,6 +1668,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Civilian harm in Ukraine at highest level since early 2022, new report finds"
+    },
+    {
+      "title": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
+      "description": "Manchester City entertain Chelsea in the Premier League on Saturday with both sides hoping to stay in title race.",
+      "url": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 19:49:18 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low",
+      "is_ticker": false
     },
     {
       "title": "Big-box stores could help slash emissions and save millions by putting solar panels on roofs. Why aren't more of them doing it?",
@@ -1805,6 +1838,28 @@
       "is_ticker": false
     },
     {
+      "title": "Tyson Fury vs Anthony Joshua LIVE: Heavyweight boxing bout",
+      "description": "Follow updates with live build-up and analysis ahead of our text commentary stream covering the all-British fight.",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 20:01:36 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
+      "description": "Democrats decry 'corrupt scheme' as White House maintains use of settlement funds 'vetted' and legal.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
+      "published": "Fri, 11 Dec 2026 19:43:48 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
       "description": "UK gov't investigating claims that flaws in immigration systems in six countries let hacker access passport details.",
       "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
@@ -1878,50 +1933,6 @@
       "description": "Foreign Minister Sergey Lavrov argues that trusting the West has not worked for Russians.",
       "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss",
       "published": "Fri, 11 Dec 2026 17:00:00 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
-      "description": "Hezbollah, government rhetoric suggests confrontation may happen as dispute over weapons, disarmament grows.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 16:57:34 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
-      "description": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 16:54:56 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
-      "description": "Gadi Eisenkot becomes Israel’s new prime minister, ending Benjamin Netanyahu’s long grip on power.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 16:22:34 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
-      "description": "Agriculture minister replaces Gibran as authorities probe alleged plot to undermine President Prabowo's administration.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss",
-      "published": "Fri, 11 Dec 2026 15:29:14 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2089,7 +2100,7 @@
       "title": "M 5.2 - 8 km NNW of Minto, Alaska",
       "description": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-      "published": "2026-12-11T19:28:40.315Z",
+      "published": "2026-12-11T19:45:57.619Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2174,17 +2185,6 @@
       "is_ticker": false
     },
     {
-      "title": "French PM survives no-confidence votes to pass 2027 budget by decree",
-      "description": "French PM Sebastien Lecornu has survived two no-confidence votes but faces further challenges over his 2027 budget.",
-      "url": "https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Fri, 11 Dec 2026 16:52:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
       "description": "Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice chancellor and finance minister.",
       "url": "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-xml-mrss",
@@ -2197,7 +2197,7 @@
     },
     {
       "title": "How Indian migration patterns are shaped by gender",
-      "description": "Indian men tend to migrate to Gulf countries, while women tend to choose the West, data analyzed by DW shows. What explains the difference?",
+      "description": "Indian men tend to migrate to Gulf countries, while women often choose the West, data analyzed by DW shows. What explains the difference?",
       "url": "https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 11 Dec 2026 14:26:00 GMT",
       "source": "Deutsche Welle",
@@ -2397,6 +2397,17 @@
       "is_ticker": false
     },
     {
+      "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
+      "description": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday",
+      "url": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
+      "published": "Thu, 10 Dec 2026 00:24:28 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Indonesia's Parliament chooses new VP as president seeks to fend off challenges",
       "description": "Indonesian lawmakers are holding a special session to elect a new vice president",
       "url": "https://abcnews.com/International/wireStory/indonesias-parliament-chooses-new-vp-president-seeks-fend-138833519",
@@ -2412,17 +2423,6 @@
       "description": "Wildlife officials have struck an escaped tiger with a tranquilizer dart, but it has evaded capture again",
       "url": "https://abcnews.com/International/wireStory/wildlife-officials-dart-escaped-tiger-india-evades-capture-138841338",
       "published": "Fri, 11 Dec 2026 09:27:39 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Napoleon’s sword outlived his empire. Now it could fetch millions — but must stay in France",
-      "description": "Napoleon's iconic saber, a gold-decorated sword, is going up for auction in Paris on Thursday",
-      "url": "https://abcnews.com/International/wireStory/napoleons-sword-outlived-empire-now-fetch-millions-stay-138807371",
-      "published": "Thu, 10 Dec 2026 00:24:28 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
