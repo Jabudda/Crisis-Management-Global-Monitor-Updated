@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T07:37:06.772444Z",
+  "last_updated": "2026-12-12T08:15:28.635962Z",
   "event_count": 222,
   "events": [
     {
@@ -249,11 +249,22 @@
       "ticker_label": "🪖 Colombian president says 20 Farc dissidents killed in airstrike on camp"
     },
     {
-      "title": "Blast at Serbian explosives factory leaves many injured",
+      "title": "Hundreds injured after huge blast at Serbian explosives factory",
       "description": "Emergency officials have said there were \"many injured\" and fears of fatalities after a blast at an explosives factory. Hundreds of people sought medical treatment, according to local media.",
-      "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-leaves-many-injured/a-80206839?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/hundreds-injured-after-huge-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 12 Dec 2026 06:40:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 23,
+      "severity_level": "Critical",
+      "is_ticker": false
+    },
+    {
+      "title": "Huge blast at a Serbian explosives factory injures many, forcing evacuations",
+      "description": "A massive explosion at an explosives factory near Serbia's capital has caused multiple injuries and damaged homes",
+      "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
+      "published": "Sat, 12 Dec 2026 02:54:25 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 23,
       "severity_level": "Critical",
@@ -280,20 +291,6 @@
       "severity_score": 22,
       "severity_level": "Critical",
       "is_ticker": false
-    },
-    {
-      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-      "description": "A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 00:12:08 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 22,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "active_shooter",
-      "ticker_emoji": "🚨",
-      "ticker_label": "🚨 Police: Milwaukee shooting a ‘targeted attack on Muslim community’"
     },
     {
       "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
@@ -808,17 +805,6 @@
       "url": "https://news.sky.com/story/australian-bank-and-supermarket-latest-to-be-hit-in-ai-fuelled-cyber-attacks-13621856",
       "published": "Wed, 09 Dec 2026 11:06:00 +0000",
       "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 13,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Huge blast at a Serbian explosives factory injures many, forcing evacuations",
-      "description": "A huge blast at an explosives factory about 50 miles from the Serbian capital has caused multiple injuries and forced evacuations",
-      "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
-      "published": "Sat, 12 Dec 2026 01:45:47 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 13,
       "severity_level": "High",
@@ -1495,6 +1481,17 @@
       "is_ticker": false
     },
     {
+      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "description": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+      "published": "Sat, 12 Dec 2026 07:47:21 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Silicon Valley Bank collapse renews calls to address disparities impacting entrepreneurs of color",
       "description": "When customers at Silicon Valley Bank rushed to withdraw billions of dollars last month, venture capitalist Arlan Hamilton stepped in to help some of the founders of color who panicked about losing access to payroll funds.",
       "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html",
@@ -1970,6 +1967,17 @@
       "is_ticker": false
     },
     {
+      "title": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30",
+      "description": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 23:09:01 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
       "description": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
       "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
@@ -1996,17 +2004,6 @@
       "description": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
       "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 00:57:03 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "President Trump is now an FBI Special Agent. What does that mean?",
-      "description": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
-      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 18:59:39 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2386,17 +2383,6 @@
       "is_ticker": false
     },
     {
-      "title": "Blast at explosives factory causes multiple injuries",
-      "description": "A blast at an explosives factory outside of Belgrade has caused multiple injuries and forced residents to evacuate.",
-      "url": "https://news.sky.com/story/blast-at-explosives-factory-causes-multiple-injuries-13622884",
-      "published": "Sat, 12 Dec 2026 06:08:00 +0000",
-      "source": "Sky News World",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Passport hack has 'implications for British security', Andy Burnham says",
       "description": "The UK government has said it is \"urgently investigating\" claims by a security researcher that he accessed the passport details of several high-profile figures, including the Duke and Duchess of Sussex.",
       "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572",
@@ -2423,6 +2409,17 @@
       "description": "MPs from three parties have joined two major organisations in calling on the British government to translate the promised sanctions against illegal Israeli settlements into \"meaningful action\" against a non-profit organisation accused of promoting activities in such settlements.",
       "url": "https://news.sky.com/story/mps-call-on-uk-government-to-sanction-israeli-non-profit-accused-of-promoting-illegal-settlement-activities-13621957",
       "published": "Wed, 09 Dec 2026 15:43:00 +0000",
+      "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Donald Trump's net worth falls to its lowest level this year",
+      "description": "Donald Trump's net worth has fallen to its lowest level this year following a sell-off in cryptocurrency and a drop in the value of his investments.",
+      "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
+      "published": "Wed, 09 Dec 2026 03:03:00 +0000",
       "source": "Sky News World",
       "type": "rss",
       "severity_score": 1,
