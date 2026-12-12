@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T10:36:04.306120Z",
+  "last_updated": "2026-12-12T11:10:11.550735Z",
   "event_count": 222,
   "events": [
     {
@@ -251,6 +251,17 @@
       "ticker_label": "🪖 Colombian president says 20 Farc dissidents killed in airstrike on camp"
     },
     {
+      "title": "Serbia live: Blasts tear through explosives factory, several killed",
+      "description": "Hundreds injured, more deaths feared after blasts in town home to about 6,000 people.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+      "published": "Sat, 12 Dec 2026 08:35:15 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 23,
+      "severity_level": "Critical",
+      "is_ticker": false
+    },
+    {
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
@@ -366,6 +377,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Colombian president survives suspected assassination attempt as drone strike kills one"
+    },
+    {
+      "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+      "description": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
+      "published": "Sat, 12 Dec 2026 10:42:58 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "active_shooter",
+      "ticker_emoji": "🚨",
+      "ticker_label": "🚨 David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’"
     },
     {
       "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
@@ -495,17 +520,6 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 17,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Serbia live: Blasts tear through Serbia explosives factory, killing several",
-      "description": "Hundreds injured, more deaths feared after blasts in town home to about 6,000 people.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 08:35:15 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 16,
       "severity_level": "High",
       "is_ticker": false
     },
@@ -821,20 +835,6 @@
       "is_ticker": false
     },
     {
-      "title": "North Korea performs ballistic missile tests for 2nd consecutive day",
-      "description": "North Korea has fired several short-range ballistic missiles toward the sea for a second straight day, according to South Korea's military",
-      "url": "https://abcnews.com/International/wireStory/north-korea-performs-ballistic-missile-tests-2nd-consecutive-138809505",
-      "published": "Thu, 10 Dec 2026 04:11:33 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 North Korea performs ballistic missile tests for 2nd consecutive day"
-    },
-    {
       "title": "Marco Rubio accepts Patriot Awards’ top honor and more top headlines",
       "description": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
       "url": "https://www.foxnews.com/us/marco-rubio-accepts-patriot-awards-honor-more-top-headlines",
@@ -985,17 +985,6 @@
       "is_ticker": false
     },
     {
-      "title": "US agents search Shen Yun headquarters in New York",
-      "description": "Federal officers raid the Falun Gong-linked dance group in upstate New York, its lawyer says.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 04:25:13 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "The surreal facades of America's strip clubs",
       "description": "Some people travel the world in search of adventure, while others seek out natural wonders, cultural landmarks or culinary experiences. But French photographer François Prost was looking for something altogether different during his recent road trip across America: strip clubs.",
       "url": "https://www.cnn.com/style/article/francois-prost-gentlemens-club/index.html",
@@ -1087,6 +1076,20 @@
       "ticker_label": "💥 World's oldest person, Ethel Caterham, dies"
     },
     {
+      "title": "Ethel Caterham, the world's oldest person, dies at 117",
+      "description": "British supercentenarian Ethel Caterham, the world’s oldest person, has died at 117",
+      "url": "https://abcnews.com/International/wireStory/ethel-caterham-worlds-oldest-person-dies-117-title-138868417",
+      "published": "Sat, 12 Dec 2026 05:47:11 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Ethel Caterham, the world's oldest person, dies at 117"
+    },
+    {
       "title": "Nigerian authorities confirm major data breach of world leaders' travel documents",
       "description": "The Nigerian government has confirmed a large-scale data breach of its migration database",
       "url": "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373",
@@ -1154,6 +1157,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef"
+    },
+    {
+      "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+      "description": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
+      "published": "Sat, 12 Dec 2026 10:40:43 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "active_shooter",
+      "ticker_emoji": "🚨",
+      "ticker_label": "🚨 Milwaukee mosque shooting: Did right-wing rhetoric drive hate?"
     },
     {
       "title": "Muslim leaders respond to Milwaukee shooting",
@@ -1239,6 +1256,17 @@
       "is_ticker": false
     },
     {
+      "title": "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey",
+      "description": "Punch, an orphaned baby monkey surviving the odds at Tokyo's Ichikawa zoo became a celebrity earlier this year with fans posting under the hashtag #HangInTherePunch. His sudden death sparked scenes of mourning on Saturday as Punch lovers laid flowers and offerings including apples and bananas on tables in front of his enclosure.",
+      "url": "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
+      "published": "Sat, 12 Dec 2026 07:45:29 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
       "description": "A new partial picture of the deaths of Uyghurs in custody in China's far-west Xinjiang region has emerged",
       "url": "https://abcnews.com/International/wireStory/research-group-releases-new-partial-count-deaths-custody-138848125",
@@ -1283,6 +1311,17 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
       "published": "Thu, 10 Dec 2026 12:00:00 +0000",
       "source": "UN News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "From decorated military career to accused murderer: Who is the husband charged in Arkansas socialite's death?",
+      "description": "Garry Odom, 71, faces first-degree murder charges in Linda Beall's death after the couple attended a holiday charity gala in Garland County, Arkansas.",
+      "url": "https://www.foxnews.com/us/decorated-military-career-accused-murderer-husband-charged-arkansas-socialite-death",
+      "published": "Sat, 12 Dec 2026 06:00:09 -0500",
+      "source": "Fox News US",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium",
@@ -1546,6 +1585,20 @@
       "is_ticker": false
     },
     {
+      "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+      "description": "Ukrainian President Volodymyr Zelenskyy said Saturday that he had again invited U.S. President Donald Trump to visit Ukraine",
+      "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666",
+      "published": "Sat, 12 Dec 2026 05:46:00 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set"
+    },
+    {
       "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
       "description": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel Díaz-Canel and Raúl Castro, according to a U.S. official.",
       "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
@@ -1591,17 +1644,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan"
-    },
-    {
-      "title": "Germany shaken as AfD wins post, first for a far-right party since Nazis",
-      "description": "Germany is reacting to a far-right leader becoming a state governor for the first time since the Nazi era",
-      "url": "https://abcnews.com/International/wireStory/germany-shaken-afd-wins-post-state-governor-party-138779194",
-      "published": "Wed, 09 Dec 2026 06:30:18 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low",
-      "is_ticker": false
     },
     {
       "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
@@ -1762,6 +1804,20 @@
       "severity_score": 2,
       "severity_level": "Low",
       "is_ticker": false
+    },
+    {
+      "title": "Tearful fans pray at Japanese zoo after Punch the orphaned monkey dies suddenly",
+      "description": "Dozens of fans gathered at the Ichikawa City Zoological and Botanical Gardens to mourn Punch, a beloved orphaned monkey who died at 16 months old",
+      "url": "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
+      "published": "Sat, 12 Dec 2026 05:45:32 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Tearful fans pray at Japanese zoo after Punch the orphaned monkey dies suddenly"
     },
     {
       "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
@@ -2002,20 +2058,6 @@
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
-    },
-    {
-      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-      "description": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
-      "published": "Sat, 12 Dec 2026 04:48:51 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Why Israel’s closure of UNRWA schools continues despite UN demands"
     },
     {
       "title": "Markets digest bank earnings after recent turmoil",
@@ -2351,17 +2393,6 @@
       "is_ticker": false
     },
     {
-      "title": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
-      "description": "Big shifts are happening in Europe. Spain's parliamentary election clearly confirmed a swing to the right and the far right. Meanwhile, the French far right has signalled it wants to create a \"Europe of nations\" with like-minded political forces in Italy and in Spain. Next year, we might be witnessing a very different Europe, in which the traditional Franco-German \"engine\" of integration has ground to a halt.",
-      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-french-elections-a-sort-of-armageddon-for-the-eu-italy-s-former-pm-enrico-letta",
-      "published": "Fri, 11 Dec 2026 17:22:50 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Passport hack has 'implications for British security', Andy Burnham says",
       "description": "The UK government has said it is \"urgently investigating\" claims by a security researcher that he accessed the passport details of several high-profile figures, including the Duke and Duchess of Sussex.",
       "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572",
@@ -2483,17 +2514,6 @@
       "is_ticker": false
     },
     {
-      "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
-      "description": "Hezbollah supporters have been blocking roads in Lebanon, creating chaos in Beirut and beyond",
-      "url": "https://abcnews.com/International/wireStory/power-struggle-lebanons-government-hezbollah-intensifying-138807378",
-      "published": "Thu, 10 Dec 2026 02:13:28 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
       "description": "Thabisa Msakwiza was just 14 when her childhood was suddenly upended. Pregnant by a fellow student, the Malawian schoolgirl was swiftly forced into marriage – and instead of staying in school as planned, she became a wife and mother.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
@@ -2545,17 +2565,6 @@
       "description": "The Justice Department charged Augusto Borys Reyes Cuenca with training Chinese military pilots and laundering the $23,000 monthly payments.",
       "url": "https://www.foxnews.com/us/dual-us-ecuadorian-citizen-charged-training-chinese-military-pilots",
       "published": "Thu, 10 Dec 2026 14:48:24 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
-      "description": "East Carolina University suspended Kappa Alpha Order after one hazing and 12 aggravated assault allegations, as campus officials investigate the claims.",
-      "url": "https://www.foxnews.com/us/east-carolina-fraternity-suspended-hazing-claim-12-aggravated-assault-allegations",
-      "published": "Thu, 10 Dec 2026 12:04:58 -0500",
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 1,
