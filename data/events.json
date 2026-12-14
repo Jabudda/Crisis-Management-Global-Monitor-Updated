@@ -1,21 +1,7 @@
 {
-  "last_updated": "2026-12-14T17:37:11.156761Z",
+  "last_updated": "2026-12-14T18:14:42.252635Z",
   "event_count": 223,
   "events": [
-    {
-      "title": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
-      "description": "Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from state broadcaster CCTV showed dozens of rescue workers battling snowy, subzero weather in rural areas of Gansu province after the quake, which also shook the Ningxia region. The tremor at 5:13 am (2113 GMT Sunday) brought down buildings and left people trapped, Xinhua reported.",
-      "url": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
-      "published": "Mon, 14 Dec 2026 11:35:44 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 56,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ Earthquake kills at least 62, injures 129 in China's freezing northwest"
-    },
     {
       "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
       "description": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
@@ -252,7 +238,7 @@
       "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
       "description": "Violence has also raised concerns ahead of the January 2027 presidential election.",
       "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 14:11:36 GMT",
+      "published": "Mon, 14 Dec 2026 18:06:30 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 27,
@@ -299,6 +285,20 @@
       "ticker_label": "🌪️ Deadly earthquake jolts northwest China"
     },
     {
+      "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+      "description": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, toppling houses made of stone, killing at least 62 people, and trapping dozens more under the rubble in freezing temperatures",
+      "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
+      "published": "Mon, 14 Dec 2026 07:34:15 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 26,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures"
+    },
+    {
       "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
       "description": "Bloomington police are investigating a deadly shooting at College Mall in Indiana that left a 19-year-old man dead and prompted a massive law enforcement response.",
       "url": "https://www.foxnews.com/us/man-19-killed-mall-shooting-triggered-indiana-university-emergency-alert",
@@ -336,20 +336,6 @@
       "ticker_category": "active_shooter",
       "ticker_emoji": "🚨",
       "ticker_label": "🚨 Australia marks first Bondi attack anniversary as fear and trauma linger for Jews"
-    },
-    {
-      "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
-      "description": "Serbia has increased security at military and defense facilities after explosions at an explosives factory killed 14 people and injured over 1,700",
-      "url": "https://abcnews.com/International/wireStory/serbia-increases-security-military-facilities-deadly-blasts-acting-138883091",
-      "published": "Mon, 14 Dec 2026 01:41:55 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 25,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "mass_casualty",
-      "ticker_emoji": "🚑",
-      "ticker_label": "🚑 Serbia increases security at military facilities following deadly blasts, acting president says"
     },
     {
       "title": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
@@ -431,14 +417,17 @@
     },
     {
       "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-      "description": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government Gunmen killed at least 13 people in a guerrilla-controlled region of south-west Colombia, Abelardo de la Espriella, Colombia’s president, said on Monday, amid a wave of violence challenging his rightwing government. The president, in power since August, is facing retaliation for his hardline stance against armed groups, which are primarily involved in drug trafficking and illegal mining. Continue reading...",
+      "description": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against rightwing president Abelardo de la Espriella’s attempt to clamp down. De la Espriella, in power since August, has launched raids on guerrillas, cartels and groups with paramilitary origins, intensifying the worst wave of violence in a decade. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
       "published": "Mon, 14 Dec 2026 14:34:54 GMT",
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 22,
       "severity_level": "Critical",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Gunmen kill at least 13 people in guerrilla-controlled region of Colombia"
     },
     {
       "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
@@ -467,20 +456,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Retired FBI tactical head warns houses of worship can't 'outsource' security after Milwaukee attack"
-    },
-    {
-      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
-      "description": "Ukrainian President Volodymyr Zelenskyy on Sunday warned Ukraine’s partners against welcoming Russia back onto the international stage while it tries to black out Ukraine in winter",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138883749",
-      "published": "Sun, 13 Dec 2026 07:34:29 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'"
     },
     {
       "title": "Several killed as five-storey building collapses in DR Congo",
@@ -655,7 +630,7 @@
       "is_ticker": false
     },
     {
-      "title": "LIVE: G20 summit kicks off in Florida with some missing leaders",
+      "title": "LIVE: G20 summit kicks off in Florida with some leaders missing",
       "description": "The US president is hosting some of the world's most powerful leaders at his Florida golf resort.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
       "published": "Mon, 14 Dec 2026 13:49:34 +0000",
@@ -688,8 +663,8 @@
       "is_ticker": false
     },
     {
-      "title": "Live: Putin denies Russian 'invasion' of Ukraine in speech to G20",
-      "description": "Putin says by video to G20 that Russia is ready to work with US, Europe on settling war in Ukraine but denies invasion. Global leaders gathered on Monday for two days of talks as part of this year's G20 summit hosted by US President Donald Trump in Miami, Florida. Follow our liveblog for all the latest developments.",
+      "title": "Live: Putin denies Russian 'invasion' of Ukraine in G20 remarks",
+      "description": "Russian President Vladimir Putin on Monday told a G20 summit by video that Russia was ready to work with the US and Europe on settling the war in Ukraine but denied the war was a Russian 'invasion'. Global leaders gathered on Monday for two days of talks as part of this year's G20 summit hosted by US President Donald Trump in Miami, Florida. Follow our liveblog for all the latest developments.",
       "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely",
       "published": "Mon, 14 Dec 2026 16:21:06 GMT",
       "source": "France24",
@@ -699,7 +674,7 @@
       "is_ticker": true,
       "ticker_category": "war",
       "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Live: Putin denies Russian 'invasion' of Ukraine in speech to G20"
+      "ticker_label": "🪖 Live: Putin denies Russian 'invasion' of Ukraine in G20 remarks"
     },
     {
       "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
@@ -714,17 +689,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Family of Chinese chef killed in subway attack arrive in US, Trump confirms"
-    },
-    {
-      "title": "Rescuers capture elusive tiger after frustrating 8-day search in southern India",
-      "description": "Officials have safely captured an escaped tiger in the capital of India’s southern Tamil Nadu state",
-      "url": "https://abcnews.com/International/wireStory/rescuers-capture-elusive-tiger-after-frustrating-8-day-138881509",
-      "published": "Sun, 13 Dec 2026 04:33:54 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High",
-      "is_ticker": false
     },
     {
       "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
@@ -838,17 +802,6 @@
       "ticker_label": "🪖 UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe"
     },
     {
-      "title": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
-      "description": "Saudi Crown Prince Mohammed bin Salman is skipping the G20 summit this week in Miami because of troubles at home",
-      "url": "https://abcnews.com/International/wireStory/saudi-crown-prince-missing-g20-florida-houthi-attacks-138897858",
-      "published": "Mon, 14 Dec 2026 01:58:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Russia likely to escalate attacks on Ukraine, avoid war with NATO: UK intelligence",
       "description": "British intelligence chiefs say Russia doesn’t want war with the West but is likely to escalate its war against Ukraine",
       "url": "https://abcnews.com/International/wireStory/russia-escalate-attacks-ukraine-avoid-war-nato-uk-138898979",
@@ -914,6 +867,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'"
+    },
+    {
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "description": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 17:55:28 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
@@ -1010,17 +974,6 @@
       "is_ticker": false
     },
     {
-      "title": "Nigerian opposition leader Atiku decries alleged attack on campaign",
-      "description": "Atiku Abubakar's ADC party said there was a \"calculated assassination\" attempt prior to the rally in Rivers state, but local police have rejected the claims.",
-      "url": "https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Sun, 13 Dec 2026 17:22:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks",
       "description": "The European Union on Monday announced sanctions on an Iranian military cyber unit over the October hacker attacks on hundreds of mostly French supermarkets, which caused refrigeration systems to overheat. The attacks spoiled food worth millions of euros and caused more than 15 fires.",
       "url": "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
@@ -1055,31 +1008,6 @@
       "severity_score": 12,
       "severity_level": "High",
       "is_ticker": false
-    },
-    {
-      "title": "2 Sierra Leone schools educate deaf and blind students despite limited funding, in photos",
-      "description": "In Sierra Leone’s capital, two schools stand side by side: one for children who are hard of hearing and the other for those who are visually impaired. Both facilities offer education for children and young people who often face discrimination and social exclusion. The Milton Margai School for the Blind opened in 1956 on Wilkinson Road in Freetown with three students and one teacher, while the Sierra Leone Society for the Deaf established the National School for the Deaf in 1965. The two operate despite limited funding and face shortages of adapted learning materials, equipment and specialized staff. The Milton Margai School also provides accommodation for students whose families live far away and others facing difficult circumstances at home. Sports and music give students opportunities to develop their interests, confidence and skills beyond academic lessons. Despite challenges, some of their students have successfully pursued college education. Both institutions have also...",
-      "url": "https://abcnews.com/International/wireStory/2-sierra-leone-schools-educate-deaf-blind-students-138883750",
-      "published": "Sun, 13 Dec 2026 07:52:02 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
-      "description": "The Iran-backed Houthi rebels say nine people, including six children, were killed in airstrikes they blamed on Saudi Arabia",
-      "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
-      "published": "Sun, 13 Dec 2026 05:49:40 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Houthis say Saudi strike killed 6 children, and other Mideast news"
     },
     {
       "title": "These were the best and worst places for air quality in 2021, new report shows",
@@ -1486,7 +1414,7 @@
       "title": "Gunmen kill at least 13 in attack in southwestern Colombia",
       "description": "Gunmen burst into a home in southwestern Colombia, killing at least 13 people, according to President Abelardo de la Espriella",
       "url": "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175",
-      "published": "Mon, 14 Dec 2026 12:28:27 -0500",
+      "published": "Mon, 14 Dec 2026 12:30:22 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -1498,6 +1426,28 @@
       "description": "A Japanese court has sentenced a ringleader of a crime group to death for leading a series of violent robberies",
       "url": "https://abcnews.com/International/wireStory/japanese-court-hands-luffy-robbery-ringleader-death-sentence-138900897",
       "published": "Mon, 14 Dec 2026 08:06:29 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Gunmen kill 2 Pakistani health workers during polio vaccination campaign",
+      "description": "Gunmen have fatally shot two health workers during a door-to-door polio vaccination campaign in northwestern Pakistan",
+      "url": "https://abcnews.com/International/wireStory/gunmen-kill-2-pakistani-health-workers-polio-vaccination-138900405",
+      "published": "Mon, 14 Dec 2026 06:46:19 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
+      "description": "Kuwait came under drone attack early Monday",
+      "url": "https://abcnews.com/International/wireStory/iran-claims-drone-attack-kuwaits-ali-al-salem-138898360",
+      "published": "Mon, 14 Dec 2026 03:50:17 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -1666,6 +1616,17 @@
       "is_ticker": false
     },
     {
+      "title": "France's CNews hit with record €650,000 fines over broadcasting violations",
+      "description": "France’s media regulator Arcom on Monday imposed two record fines totalling €650,000 on CNews over \"incitement to hatred\" and a \"lack of honesty\" in several programmes featuring pro-Russian commentator Xenia Fedorova. The channel was also ordered to read out a statement on air, a rare sanction.",
+      "url": "https://www.france24.com/en/france/20261214-french-regulator-fines-cnews-record-650-000-euros-over-broadcasts",
+      "published": "Mon, 14 Dec 2026 16:39:27 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "New documentary highlights The Gambia's battle over FGM",
       "description": "The makers of a new film about female genital mutilation (FGM) in The Gambia say the practice remains a big part of the culture in the country. FGM has been illegal in The Gambia for over a decade, but the filmmakers say there is a strong movement of rejection of Western cultural influence. The Arté documentary \"Excision en Gambie : la lame et la loi\", or \"The blade and the law\", meets those fighting to stop the practice but also those fighting to keep it alive. We spoke to filmmakers Hélène Lam Trong and Solenn Marcoux in Perspective.",
       "url": "https://www.france24.com/en/tv-shows/perspective/20261214-new-documentary-highlights-the-gambia-s-battle-over-fgm",
@@ -1732,20 +1693,6 @@
       "is_ticker": false
     },
     {
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 09:15:49 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Burnham says he will call out Putin if he joins G20 via video"
-    },
-    {
       "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
       "description": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
       "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
@@ -1793,6 +1740,17 @@
       "url": "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
       "published": "Mon, 14 Dec 2026 12:03:00 GMT",
       "source": "France24",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Milan’s ‘Last Supper’ museum adds tickets and upgrades protections for Leonardo’s famed mural",
+      "description": "Leonardo da Vinci’s “The Last Supper” will receive enhanced protection from environmental threats",
+      "url": "https://abcnews.com/International/wireStory/milans-supper-museum-adds-tickets-upgrades-protections-leonardos-138905174",
+      "published": "Mon, 14 Dec 2026 10:03:56 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -1883,6 +1841,17 @@
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 4,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "UK’s Metropolitan Police arrest senior officers amid corruption probe",
+      "description": "UK media report that those arrested include a senior officer in the force's anti-corruption unit.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss",
+      "published": "Mon, 14 Dec 2026 17:39:50 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 3,
       "severity_level": "Low",
       "is_ticker": false
     },
@@ -2080,7 +2049,7 @@
       "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
       "description": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
       "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 00:28:12 GMT",
+      "published": "Mon, 14 Dec 2026 17:53:53 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2125,17 +2094,6 @@
       "description": "Iran's supreme leader lacks the highest title in Shia Islam, as did his father.",
       "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
       "published": "Mon, 14 Dec 2026 13:44:44 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Israeli activist takes a stand against occupation by refusing army service",
-      "description": "Israeli activist Bar Zvirin said he refused to join the Israeli military due to the ongoing occupation in Palestine.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
-      "published": "Mon, 14 Dec 2026 11:43:37 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2319,6 +2277,20 @@
       "is_ticker": false
     },
     {
+      "title": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
+      "description": "Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum — and make life difficult for German Chancellor Friedrich Merz.",
+      "url": "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Mon, 14 Dec 2026 17:35:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Manuela Schwesig: Can she rebuild Germany's battered SPD?"
+    },
+    {
       "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
       "description": "As the G20 summit starts in Miami, US President Donald Trump said he would like to see peace deals for Iran and Ukraine \"done.\" Russia's Vladimir Putin said Moscow was ready to work with US and Europe. DW has the latest.",
       "url": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
@@ -2457,21 +2429,10 @@
       "ticker_label": "💥 Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'"
     },
     {
-      "title": "British MPs ask home secretary to review Prince Harry’s police protection denial",
-      "description": "British lawmakers are urging Home Secretary Shabana Mahmood to review the decision to deny Prince Harry police protection",
-      "url": "https://abcnews.com/International/wireStory/british-mps-home-secretary-review-prince-harrys-police-138903511",
-      "published": "Mon, 14 Dec 2026 09:26:18 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "France's Greens back Mélenchon in coalition deal for next presidential election",
-      "description": "France's Green party members have approved an electoral deal to support hard-leftist Jean-Luc Mélenchon in next year's presidential election",
-      "url": "https://abcnews.com/International/wireStory/frances-greens-back-mlenchon-coalition-deal-presidential-election-138883277",
-      "published": "Sun, 13 Dec 2026 05:49:43 -0500",
+      "title": "Europe's birds featured on redesigned euro banknotes",
+      "description": "Updated euro banknotes will have birds from across Europe on them but no human faces",
+      "url": "https://abcnews.com/International/wireStory/europes-birds-featured-redesigned-euro-banknotes-beethoven-cervantes-138912554",
+      "published": "Mon, 14 Dec 2026 12:36:39 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2490,10 +2451,43 @@
       "is_ticker": false
     },
     {
+      "title": "British MPs ask home secretary to review Prince Harry’s police protection denial",
+      "description": "British lawmakers are urging Home Secretary Shabana Mahmood to review the decision to deny Prince Harry police protection",
+      "url": "https://abcnews.com/International/wireStory/british-mps-home-secretary-review-prince-harrys-police-138903511",
+      "published": "Mon, 14 Dec 2026 09:26:18 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "BP agrees to sell its North Sea operations for $3.6 billion",
       "description": "Energy giant BP has announced it is ending its oil and gas operations in the North Sea after more than six decades",
       "url": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575",
       "published": "Mon, 14 Dec 2026 06:54:20 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Festive kayakers light up Copenhagen canals for annual St. Lucia parade",
+      "description": "Hundreds of kayakers light up Copenhagen’s canals for an alternative St. Lucia parade, bringing brightness as days shorten and temperatures drop",
+      "url": "https://abcnews.com/International/wireStory/festive-kayakers-light-copenhagen-canals-annual-st-lucia-138899169",
+      "published": "Mon, 14 Dec 2026 05:34:25 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+      "description": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+      "url": "https://abcnews.com/International/wireStory/documents-show-vietnamese-authorities-approved-plans-920-million-138896585",
+      "published": "Mon, 14 Dec 2026 01:42:00 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
