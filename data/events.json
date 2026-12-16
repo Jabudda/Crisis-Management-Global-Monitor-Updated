@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T23:36:32.893955Z",
+  "last_updated": "2026-12-16T00:28:36.957786Z",
   "event_count": 222,
   "events": [
     {
@@ -108,17 +108,6 @@
       "source": "NPR World News",
       "type": "rss",
       "severity_score": 32,
-      "severity_level": "Critical",
-      "is_ticker": false
-    },
-    {
-      "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
-      "description": "A powerful explosion at an underground coal mine in India’s eastern state of West Bengal has killed two people and left at least 53 workers trapped",
-      "url": "https://abcnews.com/International/wireStory/india-coal-mine-explosion-kills-2-people-leaves-138896871",
-      "published": "Tue, 15 Dec 2026 02:09:52 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 28,
       "severity_level": "Critical",
       "is_ticker": false
     },
@@ -232,6 +221,20 @@
       "is_ticker": false
     },
     {
+      "title": "2 men killed, 2 seriously injured in Charleston shopping center shooting",
+      "description": "Two men were killed, and two others were seriously injured in a shooting Tuesday at Ashley Crossing Shopping Center in Charleston, South Carolina, according to police.",
+      "url": "https://www.foxnews.com/us/2-men-killed-2-seriously-injured-charleston-shopping-center-shooting",
+      "published": "Tue, 15 Dec 2026 15:32:37 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 22,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "active_shooter",
+      "ticker_emoji": "🚨",
+      "ticker_label": "🚨 2 men killed, 2 seriously injured in Charleston shopping center shooting"
+    },
+    {
       "title": "Border Patrol agent charged with murder in fatal shooting of Alex Pretti during Minnesota operation",
       "description": "Border Patrol agent Jesus Ochoa faces two counts of second-degree murder and a $1 million bail arrest warrant in the fatal January shooting of Minneapolis nurse Alex Pretti.",
       "url": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation",
@@ -296,6 +299,20 @@
       "ticker_label": "🪖 Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down"
     },
     {
+      "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
+      "description": "The U.N. said at least 297 people were killed and 150 others injured this month as Haitian and foreign forces stepped up their offensive against gangs in Carrefour, a key corridor just west of Haiti’s capital, Port-au-Prince",
+      "url": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099",
+      "published": "Tue, 15 Dec 2026 14:43:25 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 20,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee"
+    },
+    {
       "title": "Child homicide rates in Latin America and Caribbean triple global average",
       "description": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
@@ -343,18 +360,18 @@
       "is_ticker": false
     },
     {
-      "title": "Live: President Trump give press conference to conclude G20 summit",
-      "description": "US President Donald Trump speaks live at the conclusion of the two-day G20 summit of world leaders in Miami. Earlier Tuesday the White House published The Doral Declaration, which made no direct mention of Russia's war on Ukraine, despite the issue dominating the gathering. Follow our liveblog for the latest updates.",
-      "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
-      "published": "Tue, 15 Dec 2026 08:57:31 GMT",
-      "source": "France24",
+      "title": "North Korea to take 'decisive' steps toward bolstering nuclear forces at meeting",
+      "description": "North Korea says it will adopt “decisive” steps toward strengthening its nuclear capability at an upcoming year-end political conference to cope with what it calls growing hostilities by the U.S. and its allies",
+      "url": "https://abcnews.com/International/wireStory/north-korea-decisive-steps-bolstering-nuclear-forces-upcoming-138925631",
+      "published": "Tue, 15 Dec 2026 01:50:19 -0500",
+      "source": "ABC News International",
       "type": "rss",
       "severity_score": 18,
       "severity_level": "High",
       "is_ticker": true,
       "ticker_category": "war",
       "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Live: President Trump give press conference to conclude G20 summit"
+      "ticker_label": "🪖 North Korea to take 'decisive' steps toward bolstering nuclear forces at meeting"
     },
     {
       "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
@@ -580,6 +597,20 @@
       "ticker_label": "🪖 Lech Walesa reflects on Poland's triumph over communism and warns a new generation against its return"
     },
     {
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "description": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 14:46:47 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Israel and EU's top diplomats promise to repair strained relations"
+    },
+    {
       "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
       "description": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake.",
       "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
@@ -598,17 +629,6 @@
       "description": "Newly released surveillance footage shows the moments before a fatal attack on Chinese immigrant chef Jie Cai Liang.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/cctv-footage-of-teen-suspects-on-subway-before-fatal-attack-on-chinese-immi?traffic_source=rss",
       "published": "Tue, 15 Dec 2026 20:53:54 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
-      "description": "Rescuers are struggling to reach at least 50 miners trapped underground in eastern India.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 17:10:22 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 15,
@@ -791,6 +811,20 @@
       "is_ticker": false
     },
     {
+      "title": "People displaced by deadly earthquake in northwest China face freezing temperatures",
+      "description": "Thousands of people displaced by a deadly earthquake in northwestern China are facing freezing temperatures as authorities rush relief supplies to the area",
+      "url": "https://abcnews.com/International/wireStory/people-displaced-deadly-earthquake-northwest-china-face-freezing-138930780",
+      "published": "Tue, 15 Dec 2026 07:50:21 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ People displaced by deadly earthquake in northwest China face freezing temperatures"
+    },
+    {
       "title": "Suspected serial killer tormented ex-wives years before four women's bodies were found: report",
       "description": "Duane Reynolds Sr. allegedly stalked and threatened his ex-wives for years before the remains of four missing women were found at his former property.",
       "url": "https://www.foxnews.com/us/suspected-serial-killer-tormented-ex-wives-years-before-four-women-bodies-found-report",
@@ -886,17 +920,6 @@
       "ticker_label": "🪖 Russia warns Ukraine as details of Christmas and New Year ceasefires released"
     },
     {
-      "title": "Japan's defense chief opens probe into army officer's death after suspected hazing",
-      "description": "Japan's defense minister has announced an investigation into the death of an army lieutenant after unofficial off-base training that may have involved hazing",
-      "url": "https://abcnews.com/International/wireStory/japans-defense-chief-opens-probe-army-officers-death-138909093",
-      "published": "Mon, 14 Dec 2026 11:57:15 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
       "description": "Saudi Arabia says it intercepted and destroyed a missile and three drones fired by Yemen's Iran-backed Houthi rebels toward Riyadh",
       "url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
@@ -909,6 +932,31 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news"
+    },
+    {
+      "title": "Sudanese military drone strikes on a paramilitary camp in Darfur kill at least 160, officials say",
+      "description": "Sudanese officials say that military drone strikes hit a paramilitary camp in Sudan’s western region of Darfur and killed at least 160 fighters",
+      "url": "https://abcnews.com/International/wireStory/sudanese-military-drone-strikes-paramilitary-camp-darfur-kill-138936541",
+      "published": "Tue, 15 Dec 2026 08:38:54 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Sudanese military drone strikes on a paramilitary camp in Darfur kill at least 160, officials say"
+    },
+    {
+      "title": "Japan's defense chief opens probe into army officer's death after suspected hazing",
+      "description": "Japan's defense minister has announced an investigation into the death of an army lieutenant after unofficial off-base training that may have involved hazing",
+      "url": "https://abcnews.com/International/wireStory/japans-defense-chief-opens-probe-army-officers-death-138909093",
+      "published": "Mon, 14 Dec 2026 11:57:15 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
@@ -948,6 +996,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack"
+    },
+    {
+      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+      "description": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 23:24:19 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "These were the best and worst places for air quality in 2021, new report shows",
@@ -1009,6 +1068,20 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
+    },
+    {
+      "title": "Live: Trump says he is not 'corrupt' at G20 summit press conference",
+      "description": "The G20 organized by Donald Trump ended with the publication of a declaration, signed by almost all member countries, which does not mention the war in Ukraine. The American president defended himself in a press conference as not being \"corrupt\", in response to a question about the concerns of American voters. Follow our liveblog for the latest updates.",
+      "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+      "published": "Tue, 15 Dec 2026 08:57:31 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Live: Trump says he is not 'corrupt' at G20 summit press conference"
     },
     {
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
@@ -1152,6 +1225,17 @@
       "ticker_label": "🪖 US star Dionne Warwick, 86, announces retirement from performing"
     },
     {
+      "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+      "description": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 23:22:31 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Russia and Ukraine free 1,000 prisoners of war",
       "description": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
@@ -1189,20 +1273,6 @@
       "severity_score": 8,
       "severity_level": "Medium",
       "is_ticker": false
-    },
-    {
-      "title": "Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney",
-      "description": "Former Manchester United forward Wayne Rooney brands the current football squad 'an absolute embarrassment'.",
-      "url": "https://www.aljazeera.com/sports/2026/12/15/fernandes-rashford-not-good-enough-to-be-at-man-united-says-rooney?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 17:29:35 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney"
     },
     {
       "title": "Retail spending fell in March as consumers pull back",
@@ -1305,17 +1375,6 @@
       "ticker_label": "🪖 Russia and Ukraine say major prisoner swap is underway, exchanging 500 from each side"
     },
     {
-      "title": "Gunmen kill at least 13 in attack in southwestern Colombia",
-      "description": "Gunmen burst into a home in southwestern Colombia, killing at least 13 people, according to President Abelardo de la Espriella",
-      "url": "https://abcnews.com/International/wireStory/gunmen-kill-13-attack-southwestern-colombia-138912175",
-      "published": "Mon, 14 Dec 2026 12:30:22 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
       "description": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics",
       "url": "https://abcnews.com/International/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931969",
@@ -1339,6 +1398,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Security Council LIVE: Syria’s fragile progress"
+    },
+    {
+      "title": "Florida halal butcher shop owner arrested upon return to US amid animal cruelty investigation",
+      "description": "Mohammad Razzaq, owner of a Florida halal butcher shop, was arrested upon arriving in the United States as officials pursue animal cruelty charges.",
+      "url": "https://www.foxnews.com/us/florida-halal-butcher-shop-owner-arrested-return-us-amid-animal-cruelty-investigation",
+      "published": "Tue, 15 Dec 2026 18:38:34 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
     },
     {
       "title": "Texas deputy tumbles onto highway as immigration stop erupts into chaos beneath overpass",
@@ -1413,6 +1483,20 @@
       "ticker_label": "🪖 Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers"
     },
     {
+      "title": "Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of ‘failed nation’",
+      "description": "Colombian President Abelardo de la Espriella cut ties with Cuba and Nicaragua, giving diplomats 24 hours to leave as he denounces \"tyrants\".",
+      "url": "https://www.foxnews.com/world/colombia-expels-cuban-nicaraguan-diplomats-deadline-trump-warns-failed-nation",
+      "published": "Tue, 15 Dec 2026 19:11:30 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of ‘failed nation’"
+    },
+    {
       "title": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
       "description": "Volodymyr Zelenskyy says he would step down and skip future elections if Vladimir Putin ends the Ukraine war and Kyiv gets security guarantees.",
       "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
@@ -1466,6 +1550,17 @@
       "ticker_label": "🪖 Haiti’s population 'held hostage' by gangs, despite armed intervention"
     },
     {
+      "title": "Colombia's president expels Cuban diplomats as tensions between both countries escalate",
+      "description": "Colombian President Abelardo de la Espriella says Cuba’s ambassador and aides must leave the country by 6 p.m. local time",
+      "url": "https://abcnews.com/International/wireStory/colombias-president-expels-cuban-diplomats-tensions-countries-escalate-138949943",
+      "published": "Tue, 15 Dec 2026 14:41:56 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 7,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
       "description": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
@@ -1473,17 +1568,6 @@
       "source": "UN News",
       "type": "rss",
       "severity_score": 7,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Diplomacy and Trump branding collide at G20 summit",
-      "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 21:38:18 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 6,
       "severity_level": "Medium",
       "is_ticker": false
     },
@@ -1612,6 +1696,28 @@
       "is_ticker": false
     },
     {
+      "title": "Protesters target British company with links to Israeli arms firm",
+      "description": "Activists smashed windows and sprayed paint on TT Electronics’ office protesting the company’s links with Elbit Systems.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 23:38:09 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "EU seeks ban on AI use to discipline, fire employees",
+      "description": "Bloc is also proposing workers' right to 'disconnect' from jobs across the EU.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+      "published": "Tue, 15 Dec 2026 23:29:56 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "US House Democrats lay out plan to renew Epstein investigation next year",
       "description": "The 'roadmap' outlines how Congress might obtain and release roughly 2.5 million pages of unreleased Epstein files.",
       "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year?traffic_source=rss",
@@ -1725,17 +1831,6 @@
       "is_ticker": false
     },
     {
-      "title": "Multiple people shot near Charleston shopping center, police say",
-      "description": "Multiple people were shot Tuesday afternoon at Ashley Crossing Shopping Center in Charleston, South Carolina, according to police and local reports.",
-      "url": "https://www.foxnews.com/us/multiple-people-shot-near-charleston-shopping-center-police-say",
-      "published": "Tue, 15 Dec 2026 15:32:37 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Look of the Week: Blackpink headline Coachella in Korean hanboks",
       "description": "Bringing the second day of this year's Coachella to a close, K-Pop girl group Blackpink made history Saturday night when they became the first Asian act to ever headline the festival. To a crowd of, reportedly, over 125,000 people, Jennie, Jisoo, Lisa and Rosé used the ground-breaking moment to pay homage to Korean heritage by arriving onstage in hanboks: a traditional type of dress.",
       "url": "https://www.cnn.com/style/article/blackpink-coachella-2023-hanboks-lotw/index.html",
@@ -1773,17 +1868,6 @@
       "description": "Venezuela has started releasing some prisoners after acting President Delcy Rodríguez issued pardons for over 1,000 people charged with or convicted of political acts",
       "url": "https://abcnews.com/International/wireStory/venezuelas-delcy-rodrguez-announces-pardons-1000-people-138926506",
       "published": "Tue, 15 Dec 2026 01:18:14 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
-      "description": "Japan’s business optimism is growing, according to a closely watched quarterly survey by the Bank of Japan called “tankan.”",
-      "url": "https://abcnews.com/International/wireStory/bank-japan-finds-tankan-report-businesses-optimistic-economy-138895198",
-      "published": "Mon, 14 Dec 2026 05:42:13 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
@@ -1885,6 +1969,17 @@
       "is_ticker": false
     },
     {
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "description": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 18:02:43 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
       "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
       "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
@@ -1925,17 +2020,6 @@
       "description": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
       "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 17:42:03 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "'Some of them I do not like': Trump on G20 leaders",
-      "description": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 07:42:28 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2038,28 +2122,6 @@
       "description": "US President Donald Trump says a long-delayed deal to sell Turkiye F-35 and F-16 fighter jets is ‘all set to go’.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
       "published": "Tue, 15 Dec 2026 18:28:23 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "France proposes social media ban for children",
-      "description": "Macron welcomes a European Commission decision allowing Paris to move ahead with restrictions for under-15s.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 17:25:50 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "French MP decries inaction over babies dying from cold in Gaza",
-      "description": "French MP Marianne Maximi has demanded the immediate entry of aid into Gaza, as two infants die from hypothermia.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/french-mp-decries-inaction-over-babies-dying-from-cold-in-gaza?traffic_source=rss",
-      "published": "Tue, 15 Dec 2026 17:17:38 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2232,7 +2294,7 @@
       "is_ticker": false
     },
     {
-      "title": "Trump puts himself at the center of G20 in Miami",
+      "title": "Takeaways from the Trump-hosted G20 summit",
       "description": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
       "published": "Tue, 15 Dec 2026 12:01:00 -0500",
@@ -2252,6 +2314,20 @@
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
+    },
+    {
+      "title": "Trump questions Zelenskyy's interest in peace deal with Russia",
+      "description": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+      "url": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Tue, 15 Dec 2026 23:41:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Trump questions Zelenskyy's interest in peace deal with Russia"
     },
     {
       "title": "Germany: Success of AfD puts democracy to the test",
@@ -2351,20 +2427,6 @@
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
-    },
-    {
-      "title": "Russia and Ukraine stage largest prisoner exchange",
-      "description": "Russia and Ukraine are holding their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.",
-      "url": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Tue, 15 Dec 2026 09:32:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Russia and Ukraine stage largest prisoner exchange"
     },
     {
       "title": "Frozen dreams: Walt Disney myths and the science of cryonics",
@@ -2486,17 +2548,6 @@
       "ticker_label": "💥 Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'"
     },
     {
-      "title": "British MPs ask home secretary to review Prince Harry’s police protection denial",
-      "description": "British lawmakers are urging Home Secretary Shabana Mahmood to review the decision to deny Prince Harry police protection",
-      "url": "https://abcnews.com/International/wireStory/british-mps-home-secretary-review-prince-harrys-police-138903511",
-      "published": "Mon, 14 Dec 2026 09:26:18 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "King Charles will invite Chinese premier to royal castle in Scotland, Burnham says",
       "description": "British Prime Minister Andy Burnham has announced that King Charles III will invite Chinese Premier Li Qiang to Balmoral Castle in January",
       "url": "https://abcnews.com/International/wireStory/king-charles-invite-chinese-premier-royal-castle-scotland-138945025",
@@ -2508,10 +2559,10 @@
       "is_ticker": false
     },
     {
-      "title": "Colombia seeks to extradite suspects to US over alleged plot to kill president",
-      "description": "Colombia's government plans to extradite at least four suspects to the U.S. over an alleged assassination attempt on President Abelardo de la Espriella",
-      "url": "https://abcnews.com/International/wireStory/colombia-seeks-extradite-suspects-us-alleged-plot-kill-138907055",
-      "published": "Mon, 14 Dec 2026 11:02:29 -0500",
+      "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
+      "description": "European Commission President Ursula von der Leyen plans to visit Serbia later this week",
+      "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
+      "published": "Tue, 15 Dec 2026 05:59:52 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2519,10 +2570,10 @@
       "is_ticker": false
     },
     {
-      "title": "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94",
-      "description": "Raoni Metuktire, the Amazonian leader known for resisting encroachment on Indigenous lands and fighting deforestation, has passed away in Brazil at an estimated age of 94, according to the Raoni Institute",
-      "url": "https://abcnews.com/International/wireStory/amazon-leader-raoni-metuktire-fierce-defender-indigenous-lands-138914575",
-      "published": "Mon, 14 Dec 2026 13:37:30 -0500",
+      "title": "British MPs ask home secretary to review Prince Harry’s police protection denial",
+      "description": "British lawmakers are urging Home Secretary Shabana Mahmood to review the decision to deny Prince Harry police protection",
+      "url": "https://abcnews.com/International/wireStory/british-mps-home-secretary-review-prince-harrys-police-138903511",
+      "published": "Mon, 14 Dec 2026 09:26:18 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2530,21 +2581,10 @@
       "is_ticker": false
     },
     {
-      "title": "Europe's birds featured on redesigned euro banknotes",
-      "description": "Updated euro banknotes will have birds from across Europe on them but no human faces",
-      "url": "https://abcnews.com/International/wireStory/europes-birds-featured-redesigned-euro-banknotes-beethoven-cervantes-138912554",
-      "published": "Mon, 14 Dec 2026 12:36:39 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "BP agrees to sell its North Sea operations for $3.6 billion",
-      "description": "Energy giant BP has announced it is ending its oil and gas operations in the North Sea after more than six decades",
-      "url": "https://abcnews.com/International/wireStory/bp-agrees-sell-north-sea-operations-36-billion-138900575",
-      "published": "Mon, 14 Dec 2026 06:54:20 -0500",
+      "title": "France's Greens back Mélenchon in coalition deal for next presidential election",
+      "description": "France's Green party members have approved an electoral deal to support hard-leftist Jean-Luc Mélenchon in next year's presidential election",
+      "url": "https://abcnews.com/International/wireStory/frances-greens-back-mlenchon-coalition-deal-presidential-election-138883277",
+      "published": "Sun, 13 Dec 2026 05:49:43 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2567,17 +2607,6 @@
       "description": "Lindsay Clancy's attorney seeks Patrick Clancy's phone records and questions whether Duxbury police canvassed for video before her second murder trial.",
       "url": "https://www.foxnews.com/us/michael-ruiz-lindsay-clancy-sets-sights-ex-husbands-phone-questions-early-police-work",
       "published": "Tue, 15 Dec 2026 12:29:23 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
-      "description": "Merriam-Webster names \"agency\" its 2026 word of the year as AI agents raise questions about human control, with \"prompt\" and \"alignment\" also surging.",
-      "url": "https://www.foxnews.com/us/merriam-webster-crowns-agency-word-year-ai-stirs-fears-over-whos-control",
-      "published": "Mon, 14 Dec 2026 20:30:31 -0500",
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 1,
@@ -2666,20 +2695,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Texas teen and sister found shot and buried under concrete in Mexico after vanishing on ATV ride: officials"
-    },
-    {
-      "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
-      "description": "Benjamin Netanyahu vowed to fight his way back to power as thousands rallied in Tel Aviv against Israel's new government just two days after his ouster.",
-      "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
-      "published": "Sat, 12 Dec 2026 18:47:36 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'"
     }
   ],
   "ticker_config": {
