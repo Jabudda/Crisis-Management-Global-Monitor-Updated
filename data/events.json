@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T14:35:52.993897Z",
+  "last_updated": "2026-12-16T15:09:20.856750Z",
   "event_count": 222,
   "events": [
     {
@@ -15,20 +15,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures"
-    },
-    {
-      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-      "description": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-      "published": "Fri, 11 Dec 2026 12:00:00 +0000",
-      "source": "UN News",
-      "type": "rss",
-      "severity_score": 50,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack"
     },
     {
       "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
@@ -124,6 +110,20 @@
       "ticker_category": "mass_casualty",
       "ticker_emoji": "🚑",
       "ticker_label": "🚑 Death toll in India coal mine blast rises to 18 as hopes of survivors fade"
+    },
+    {
+      "title": "Ukraine: War and cold forced nearly 4 million to flee",
+      "description": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+      "published": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "source": "UN News",
+      "type": "rss",
+      "severity_score": 26,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Ukraine: War and cold forced nearly 4 million to flee"
     },
     {
       "title": "Florida sheriff says no charges in death of newly elected commissioner’s son killed while camping",
@@ -316,20 +316,6 @@
       "is_ticker": false
     },
     {
-      "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
-      "description": "The U.N. said at least 297 people were killed and 150 others injured this month as Haitian and foreign forces stepped up their offensive against gangs in Carrefour, a key corridor just west of Haiti’s capital, Port-au-Prince",
-      "url": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099",
-      "published": "Tue, 15 Dec 2026 14:43:25 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 20,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee"
-    },
-    {
       "title": "Child homicide rates in Latin America and Caribbean triple global average",
       "description": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
@@ -375,6 +361,20 @@
       "severity_score": 18,
       "severity_level": "High",
       "is_ticker": false
+    },
+    {
+      "title": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
+      "description": "French President Emmanuel Macron on Wednesday hit back at Donald Trump after his American counterpart suggested at the G20 President Volodymyr Zelensky did not want a deal to end the war with Russia, saying \"if there is a country that wants peace, it is Ukraine\". \"But Ukraine, like all of us Europeans, wants a just and lasting peace that is not a capitulation and a violation of national sovereignty meaning insecurity for all Europeans in the long term,\" Macron added after meeting Zelensky in Paris. \"Whoever respects Europeans cannot call for capitulation.\"",
+      "url": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
+      "published": "Wed, 16 Dec 2026 14:26:50 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting"
     },
     {
       "title": "North Korea to take 'decisive' steps toward bolstering nuclear forces at meeting",
@@ -847,17 +847,6 @@
       "ticker_label": "💥 Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds"
     },
     {
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-      "description": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 06:09:13 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
       "description": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
       "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
@@ -884,20 +873,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ Indigenous protesters storm Indian state parliament"
-    },
-    {
-      "title": "Mapping the growing threats facing mosques across the US",
-      "description": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
-      "published": "Wed, 16 Dec 2026 08:56:33 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "active_shooter",
-      "ticker_emoji": "🚨",
-      "ticker_label": "🚨 Mapping the growing threats facing mosques across the US"
     },
     {
       "title": "France battles disinformation ahead of elections",
@@ -976,6 +951,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack"
+    },
+    {
+      "title": "France's National Rally rejects appeal not to attend Auschwitz survivor tribute",
+      "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 14:21:56 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "These were the best and worst places for air quality in 2021, new report shows",
@@ -1062,6 +1048,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Russian strikes Kyiv as Zelensky seeks air defence deal in Paris"
+    },
+    {
+      "title": "Israeli military 'inadvertently' strikes UN facility in Syria",
+      "description": "An Israeli artillery shell has \"inadvertently\" struck a UN facility during an operation in Syria, the country's military has said.",
+      "url": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
+      "published": "Tue, 08 Dec 2026 16:54:00 +0000",
+      "source": "Sky News World",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Israeli military 'inadvertently' strikes UN facility in Syria"
     },
     {
       "title": "Why have sanctions failed to make Iran and Russia back down?",
@@ -1155,6 +1155,17 @@
       "is_ticker": false
     },
     {
+      "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
+      "description": "Germany's AfD pushes tougher migration policies as Austrian state introduces new integration rules and Portugal backs efforts to expand voluntary returns amid a wider European policy shift.",
+      "url": "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules",
+      "published": "Wed, 16 Dec 2026 09:49:20 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
@@ -1206,28 +1217,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 UK accuses Russia of cyberattack on energy: Are they on the rise?"
-    },
-    {
-      "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-      "description": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
-      "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-      "published": "Wed, 16 Dec 2026 09:26:09 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
-      "description": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
-      "published": "Wed, 16 Dec 2026 09:11:53 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "Retail spending fell in March as consumers pull back",
@@ -1629,17 +1618,6 @@
       "is_ticker": false
     },
     {
-      "title": "Olympic champion Khelif beats France's Hemat to win first fight as a pro",
-      "description": "Imane Khelif ⁠made a successful ​comeback to the ring on Tuesday, beating France's Elsa Hemat in Paris in her first bout since winning the ​welterweight Olympic title in the French capital two years ago amid a gender eligibility dispute. The 27-year-old Algerian secured a technical knockout victory over Hemat in the sixth and final two-minute round in front of a raucous crowd ​of around ‌1,200 people in her professional debut.",
-      "url": "https://www.france24.com/en/video/20261216-olympic-champion-khelif-beats-france-s-hemat-to-win-first-fight-as-a-pro",
-      "published": "Wed, 16 Dec 2026 11:13:00 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Former Catalan leader returns to Spain after years in exile",
       "description": "Carles Puigdemont, Catalonia's former separatist leader, has returned to Spain after nine years in exile and has renewed calls for the region to break away from the country.",
       "url": "https://news.sky.com/story/former-catalan-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile-in-belgium-13623285",
@@ -1667,6 +1645,17 @@
       "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 11:21:45 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "description": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+      "published": "Wed, 16 Dec 2026 14:25:59 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -1780,17 +1769,6 @@
       "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
       "published": "Wed, 16 Dec 2026 08:58:16 -0500",
       "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Facebook, Instagram and WhatsApp outages reported as 'high disruptions' hit Meta",
-      "description": "Thousands of users of Instagram, Facebook and WhatsApp have been hit by outages as Meta experienced \"high disruptions\".",
-      "url": "https://news.sky.com/story/facebook-instagram-and-whatsapp-outages-reported-as-high-disruptions-hit-meta-13622012",
-      "published": "Wed, 09 Dec 2026 17:27:00 +0000",
-      "source": "Sky News World",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low",
@@ -1957,10 +1935,10 @@
       "is_ticker": false
     },
     {
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 19:32:53 GMT",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 14:08:06 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1968,10 +1946,10 @@
       "is_ticker": false
     },
     {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "description": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 14:08:06 GMT",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "description": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 19:32:53 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2006,6 +1984,39 @@
       "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 02:42:29 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Why has Australia sold half of its gold reserves?",
+      "description": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+      "published": "Wed, 16 Dec 2026 14:34:41 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
+      "description": "Analysts say spending public funds in Trump's private venues 'creates undue influence opportunities'.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
+      "published": "Wed, 16 Dec 2026 14:34:16 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Erdogan says political will growing for Turkiye rejoining F-35 programme",
+      "description": "This is a breaking news story.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+      "published": "Wed, 16 Dec 2026 14:16:44 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
@@ -2093,17 +2104,6 @@
       "description": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
       "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
       "published": "Wed, 16 Dec 2026 09:44:09 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-      "description": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-      "published": "Wed, 16 Dec 2026 08:17:07 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2525,6 +2525,17 @@
       "is_ticker": false
     },
     {
+      "title": "Brazil’s Supreme Court upholds law that could reduce prison time for former President Bolsonaro",
+      "description": "Brazil’s Supreme Court has upheld a law that could significantly reduce the prison sentence handed to former President Jair Bolsonaro for his role in an attempted coup",
+      "url": "https://abcnews.com/International/wireStory/brazils-supreme-court-upholds-law-reduce-prison-time-138973995",
+      "published": "Wed, 16 Dec 2026 09:44:55 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "EU Commission president to visit Serbia after deadly explosives factory blast",
       "description": "European Commission President Ursula von der Leyen plans to visit Serbia later this week",
       "url": "https://abcnews.com/International/wireStory/eu-commission-president-visit-serbia-after-deadly-explosives-138933767",
@@ -2666,20 +2677,6 @@
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
-    },
-    {
-      "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
-      "description": "British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely.",
-      "url": "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
-      "published": "Sun, 13 Dec 2026 21:56:14 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom"
     }
   ],
   "ticker_config": {
