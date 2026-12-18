@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T09:36:04.634319Z",
+  "last_updated": "2026-12-18T10:09:51.096537Z",
   "event_count": 221,
   "events": [
     {
@@ -77,6 +77,17 @@
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 27,
+      "severity_level": "Critical",
+      "is_ticker": false
+    },
+    {
+      "title": "Factory blasts come as third major disaster in 4 years in Serbia",
+      "description": "Serbia faces another tragedy with massive explosions at a factory near its capital",
+      "url": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
+      "published": "Fri, 18 Dec 2026 02:19:10 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 26,
       "severity_level": "Critical",
       "is_ticker": false
     },
@@ -182,6 +193,20 @@
       "severity_score": 23,
       "severity_level": "Critical",
       "is_ticker": false
+    },
+    {
+      "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+      "description": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satellite network and expand the use of artificial intellig...",
+      "url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+      "published": "Fri, 18 Dec 2026 02:29:04 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 23,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine"
     },
     {
       "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -340,6 +365,17 @@
       "ticker_label": "🪖 Cyber attacks could cut off entire cities, warns Canadian PM"
     },
     {
+      "title": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare",
+      "description": "Canadian Prime Minister Mark Carney says that cyberattacks could temporarily cut off cities as AI threats grow, explaining why his government urged Canadians this week to keep emergency cash, paper maps and printed records on hand",
+      "url": "https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452",
+      "published": "Thu, 17 Dec 2026 15:08:07 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "How Italy managed $208 billion in pandemic recovery funds, by the numbers",
       "description": "Italy has received the largest share of special European Union funds for pandemic recovery",
       "url": "https://abcnews.com/International/wireStory/italy-managed-208-billion-pandemic-recovery-funds-numbers-139028944",
@@ -360,6 +396,20 @@
       "severity_score": 18,
       "severity_level": "High",
       "is_ticker": false
+    },
+    {
+      "title": "India mine blast exposes safety lapses as death toll climbs",
+      "description": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+      "published": "Fri, 18 Dec 2026 09:45:03 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 18,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 India mine blast exposes safety lapses as death toll climbs"
     },
     {
       "title": "Death toll from India coal mine explosion rises to 42",
@@ -491,7 +541,7 @@
     },
     {
       "title": "Comics to the rescue: The antidote for a post-literate world?",
-      "description": "For our last show of 2026, we return to one of the recurring themes of this year: how our long-simmering screen addictions came to a head with AI, blowing up our politics, our relationship with fellow human beings and even the way we tell stories.",
+      "description": "For our last show of 2026, we return to one of the recurring themes of this year: how our long-simmering screen addictions came to a head with AI, blowing up our politics, our relationship with our fellow human beings and even the way we tell stories.",
       "url": "https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world",
       "published": "Thu, 17 Dec 2026 19:45:28 GMT",
       "source": "France24",
@@ -607,6 +657,20 @@
       "ticker_label": "🪖 Lutnick grilled in US Senate over Nvidia scandal"
     },
     {
+      "title": "Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+      "description": "A major independent inquiry into antisemitism in Australia says in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that might have kept them the deadly 2025 shooting at a Hanukkah celebr...",
+      "url": "https://abcnews.com/International/wireStory/australian-inquiry-antisemitism-finds-intelligence-failures-bondi-hanukkah-139022931",
+      "published": "Thu, 17 Dec 2026 20:40:22 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "active_shooter",
+      "ticker_emoji": "🚨",
+      "ticker_label": "🚨 Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting"
+    },
+    {
       "title": "Police in Haiti tout victories against gangs as human rights concerns escalate",
       "description": "Haiti’s National Police says it is pushing to retain control of communities where gangs have been ousted following recent attacks that the U.N. says have forced more than 30,000 people to flee",
       "url": "https://abcnews.com/International/wireStory/police-haiti-tout-victories-gangs-human-rights-concerns-139018852",
@@ -655,17 +719,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Iran's push into Africa triggers stark US sanctions warning to 3 nations"
-    },
-    {
-      "title": "Beyond the journey: Why migrants matter for MENA’s development",
-      "description": "On International Migrants Day, we must recognise migrants’ contributions to development.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
-      "published": "Fri, 18 Dec 2026 06:04:55 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 14,
-      "severity_level": "High",
-      "is_ticker": false
     },
     {
       "title": "They bought an abandoned 'ghost house' in the Japanese countryside",
@@ -746,6 +799,17 @@
       "ticker_label": "🪖 ‘Demonic activity is alive and well’: the exorcists of the Caribbean"
     },
     {
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "description": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "published": "Wed, 16 Dec 2026 07:21:39 -0500",
+      "source": "NPR World News",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
       "description": "In a bad-tempered Senate hearing, Howard Lutnick denied he was \"soft\" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.",
       "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-xml-mrss",
@@ -824,8 +888,8 @@
       "ticker_label": "🪖 Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
     },
     {
-      "title": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
-      "description": "Journalists are attacked while covering the pro-Netanyahu, antigovernment demonstrations.",
+      "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+      "description": "The former PM bears responsibility for 'rampant' post-election violence, says the new government.",
       "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
       "published": "Fri, 18 Dec 2026 09:12:12 +0000",
       "source": "Al Jazeera",
@@ -869,20 +933,6 @@
       "severity_score": 12,
       "severity_level": "High",
       "is_ticker": false
-    },
-    {
-      "title": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why",
-      "description": "Ukraine and its allies are working on a new missile defense system called Freyja to counter Russian attacks",
-      "url": "https://abcnews.com/International/wireStory/europe-speed-building-alternative-us-made-patriot-batteries-138999802",
-      "published": "Thu, 17 Dec 2026 09:18:31 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Europe is speed-building an alternative to US-made Patriot batteries. Here's why"
     },
     {
       "title": "Friend of Florida commissioner’s son relives fatal camping trip as lack of charges stirs controversy",
@@ -996,6 +1046,20 @@
       "is_ticker": false
     },
     {
+      "title": "Holy Land’s top Catholic leader visits flooded camps in Gaza",
+      "description": "Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, has visited Gaza for Christmas",
+      "url": "https://abcnews.com/International/wireStory/holy-lands-top-catholic-leader-visits-flooded-camps-139011680",
+      "published": "Thu, 17 Dec 2026 12:30:08 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Holy Land’s top Catholic leader visits flooded camps in Gaza"
+    },
+    {
       "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
       "description": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
@@ -1054,17 +1118,6 @@
       "is_ticker": false
     },
     {
-      "title": "Chef Jose Andres on needs in Gaza after a rare trip",
-      "description": "Chef Jose Andres makes rare trip into Gaza to visit World Central Kitchen facilities feeding thousands.",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/chef-jose-andres-on-needs-in-gaza-after-a-rare-trip",
-      "published": "Fri, 18 Dec 2026 04:11:00 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Germany news: States weigh legal grounds for AfD ban",
       "description": "Germany's federal states are set to vote on a review of grounds for banning the far-right AfD. Meanwhile, lawmakers have approved compulsory training for military reservists. Follow DW for the latest.",
       "url": "https://www.dw.com/en/germany-news-states-weigh-legal-grounds-for-afd-ban/live-80260581?maca=en-rss-en-all-1573-xml-mrss",
@@ -1115,7 +1168,7 @@
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 05:44:39 GMT",
+      "published": "Fri, 18 Dec 2026 09:47:36 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 8,
@@ -1281,17 +1334,6 @@
       "ticker_label": "🪖 PM strikes agreement to list Kazakh and Uzbek firms worth up to £65bn on UK stock market"
     },
     {
-      "title": "Police make arrests over death of Japan military officer linked to hazing",
-      "description": "Japanese police have arrested one former member and four service members of Japan’s military in connection with the death of an army lieutenant in an unsanctioned off-base training that may have involved hazing",
-      "url": "https://abcnews.com/International/wireStory/police-arrest-former-serving-members-japans-military-officers-138995570",
-      "published": "Thu, 17 Dec 2026 03:11:52 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
       "description": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
@@ -1436,6 +1478,17 @@
       "ticker_label": "✈️ Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB"
     },
     {
+      "title": "In the country that renamed Christmas, what place is left for the Church?",
+      "description": "In Uruguay, the Church retains a social role, even as its influence over public life and personal choices has waned.",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
+      "published": "Fri, 18 Dec 2026 09:34:04 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Silicon Valley Bank collapse renews calls to address disparities impacting entrepreneurs of color",
       "description": "When customers at Silicon Valley Bank rushed to withdraw billions of dollars last month, venture capitalist Arlan Hamilton stepped in to help some of the founders of color who panicked about losing access to payroll funds.",
       "url": "https://www.cnn.com/2023/04/13/business/silicon-valley-bank-entrepreneurs-of-color-reaj/index.html",
@@ -1532,17 +1585,6 @@
       "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
       "published": "Thu, 17 Dec 2026 22:24:15 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Prosecutors search offices of Spain's Vox party as part of fraud investigation",
-      "description": "European public prosecutors are searching the headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud involving the European Union budget",
-      "url": "https://abcnews.com/International/wireStory/european-prosecutors-search-offices-spains-vox-party-part-138998522",
-      "published": "Thu, 17 Dec 2026 06:23:37 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -2054,17 +2096,6 @@
       "is_ticker": false
     },
     {
-      "title": "Can AI Break the Locks Protecting Your Data?",
-      "description": "AI labs say they've found weaknesses in some of the cryptography that protects the internet.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
-      "published": "Fri, 18 Dec 2026 05:57:59 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Markets digest bank earnings after recent turmoil",
       "description": "No description available.",
       "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
@@ -2318,8 +2349,8 @@
       "is_ticker": false
     },
     {
-      "title": "US Congress override veto of Epstein bill",
-      "description": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files. In a surprise move, Trump vetoed the legislation just before midnight last night, arguing that the continued focus on the late sex offender was dangerous and a waste of time. But Democrats and members of his own party overwhelmingly disagreed. The House voted 415 to five to override his veto, while the Senate voted 98 to one. France 24's Monte Francis speaks to Frédérique Sandretto, Professor of American Civilisation at Sciences Po.",
+      "title": "US Congress overrides veto of Epstein bill",
+      "description": "It's a stunning rebuke of President Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override Trump's veto of a bill requiring the release of the remaining Epstein files.",
       "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
       "published": "Thu, 17 Dec 2026 21:59:01 GMT",
       "source": "France24",
@@ -2395,32 +2426,10 @@
       "is_ticker": false
     },
     {
-      "title": "Vote by Philippine senators to oust or acquit VP Duterte will have impact",
-      "description": "The Philippine Senate has expelled Vice President Sara Duterte, banning her from public office for life",
-      "url": "https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226",
-      "published": "Thu, 17 Dec 2026 09:42:15 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-      "description": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
-      "url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
-      "published": "Thu, 17 Dec 2026 15:52:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
-      "description": "European Union digital regulators hit TikTok with a record 1.9 billion euro ($2 billion) fine on Thursday for addictive design features such as infinite scroll and autoplay that they say are harmful to users of the video-sharing platform, including man...",
-      "url": "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375",
-      "published": "Thu, 17 Dec 2026 09:42:21 -0500",
+      "title": "Le Pen's possible path to power in France includes tough choices for her personally. Here's why",
+      "description": "Marine Le Pen faces a dilemma in her ongoing embezzlement case that could affect her presidential bid",
+      "url": "https://abcnews.com/International/wireStory/le-pens-path-power-france-includes-tough-choices-139030161",
+      "published": "Fri, 18 Dec 2026 02:16:40 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2439,43 +2448,10 @@
       "is_ticker": false
     },
     {
-      "title": "Hungarian lawmakers question jailed Orbán-era central bank chief over alleged fraud",
-      "description": "A parliamentary committee in Hungary is questioning former Central Bank governor György Matolcsy from a jail in Budapest",
-      "url": "https://abcnews.com/International/wireStory/hungarian-lawmakers-question-jailed-orbn-era-central-bank-139011933",
-      "published": "Thu, 17 Dec 2026 12:30:03 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Rwanda eyes January deal to take migrants rejected by 5 EU countries",
-      "description": "Rwanda could sign an agreement in January to take migrants ordered to leave five European Union countries",
-      "url": "https://abcnews.com/International/wireStory/rwanda-eyes-january-deal-migrants-rejected-5-eu-139007290",
-      "published": "Thu, 17 Dec 2026 12:51:39 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "A rattling ball and constant shouts help guide players in a soccer game adapted for the blind",
-      "description": "Egypt's Alexandria University hosted a soccer tournament this week using a ball fitted with noisemakers",
-      "url": "https://abcnews.com/International/wireStory/rattling-ball-constant-shouts-guide-players-soccer-game-138997102",
-      "published": "Thu, 17 Dec 2026 02:36:41 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
-      "description": "European Union leaders are showing strong support for Ukrainian President Volodymyr Zelenskyy",
-      "url": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864",
-      "published": "Thu, 17 Dec 2026 09:42:26 -0500",
+      "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
+      "description": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
+      "url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
+      "published": "Thu, 17 Dec 2026 15:52:17 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2505,6 +2481,28 @@
       "is_ticker": false
     },
     {
+      "title": "Hungarian lawmakers question jailed Orbán-era central bank chief over alleged fraud",
+      "description": "A parliamentary committee in Hungary is questioning former Central Bank governor György Matolcsy from a jail in Budapest",
+      "url": "https://abcnews.com/International/wireStory/hungarian-lawmakers-question-jailed-orbn-era-central-bank-139011933",
+      "published": "Thu, 17 Dec 2026 12:30:03 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Rwanda eyes January deal to take migrants rejected by 5 EU countries",
+      "description": "Rwanda could sign an agreement in January to take migrants ordered to leave five European Union countries",
+      "url": "https://abcnews.com/International/wireStory/rwanda-eyes-january-deal-migrants-rejected-5-eu-139007290",
+      "published": "Thu, 17 Dec 2026 12:51:39 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
       "description": "French President Emmanuel Macron has paid tribute to Holocaust survivor Ginette Kolinka, who died last week at 101",
       "url": "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692",
@@ -2517,6 +2515,17 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism"
+    },
+    {
+      "title": "European Central Bank raises rates by a quarter point to contain inflation",
+      "description": "The European Central Bank raised its benchmark interest rate by a quarter percentage point Thursday",
+      "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
+      "published": "Thu, 17 Dec 2026 10:22:25 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
     },
     {
       "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
