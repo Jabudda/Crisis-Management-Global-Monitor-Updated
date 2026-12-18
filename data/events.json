@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:35:19.159768Z",
+  "last_updated": "2026-12-18T11:08:53.368263Z",
   "event_count": 221,
   "events": [
     {
@@ -91,6 +91,17 @@
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 27,
+      "severity_level": "Critical",
+      "is_ticker": false
+    },
+    {
+      "title": "Factory blasts come as third major disaster in 4 years in Serbia",
+      "description": "Serbia faces another tragedy with massive explosions at a factory near its capital",
+      "url": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
+      "published": "Fri, 18 Dec 2026 02:19:10 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 26,
       "severity_level": "Critical",
       "is_ticker": false
     },
@@ -198,6 +209,20 @@
       "is_ticker": false
     },
     {
+      "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+      "description": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satellite network and expand the use of artificial intellig...",
+      "url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+      "published": "Fri, 18 Dec 2026 02:29:04 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 23,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine"
+    },
+    {
       "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
       "description": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
@@ -235,20 +260,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ Mudslide in Peruvian Andes causes death and destruction"
-    },
-    {
-      "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
-      "description": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misrepresented Donald Trump’s position after he met with Chinese leader Xi Jinping in Miami. “Beijing, as usual, is deliberately distorting the facts in an attempt to mislead the international community regarding US policy toward Taiwan,” Taiwan’s foreign ministry said on Wednesday. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-      "published": "Thu, 17 Dec 2026 04:40:14 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims"
     },
     {
       "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
@@ -340,17 +351,6 @@
       "ticker_label": "🪖 ECB raises interest rates again amid Iran war energy inflation"
     },
     {
-      "title": "Israel vows to protect media after attacks in right-wing protests",
-      "description": "Israel's new government vowed Friday to protect journalists in the country after right-wing protesters harassed media in the latest demonstrations, in which an ally of ousted prime minister Benjamin Netanyahu also reported an injury.",
-      "url": "https://www.france24.com/en/live-news/20261218-israel-vows-to-protect-media-after-attacks-in-right-wing-protests",
-      "published": "Fri, 18 Dec 2026 10:11:35 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Cyber attacks could cut off entire cities, warns Canadian PM",
       "description": "Cyber attacks could temporarily cut off cities as artificial intelligence threats grow, Canadian Prime Minister Mark Carney has warned.",
       "url": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
@@ -363,6 +363,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Cyber attacks could cut off entire cities, warns Canadian PM"
+    },
+    {
+      "title": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare",
+      "description": "Canadian Prime Minister Mark Carney says that cyberattacks could temporarily cut off cities as AI threats grow, explaining why his government urged Canadians this week to keep emergency cash, paper maps and printed records on hand",
+      "url": "https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452",
+      "published": "Thu, 17 Dec 2026 15:08:07 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "How Italy managed $208 billion in pandemic recovery funds, by the numbers",
@@ -419,17 +430,6 @@
       "description": "The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year.",
       "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 18 Dec 2026 04:09:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 18,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
-      "description": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
-      "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 17 Dec 2026 14:28:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
       "severity_score": 18,
@@ -502,20 +502,6 @@
       "severity_score": 16,
       "severity_level": "High",
       "is_ticker": false
-    },
-    {
-      "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
-      "description": "Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
-      "published": "Fri, 18 Dec 2026 06:07:13 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 16,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups"
     },
     {
       "title": "Comics to the rescue: The antidote for a post-literate world?",
@@ -596,6 +582,20 @@
       "ticker_label": "🪖 World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship"
     },
     {
+      "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
+      "description": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+      "published": "Fri, 18 Dec 2026 10:32:27 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 ‘I want my brother back’: Families of missing Indian coal miners despair"
+    },
+    {
       "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
       "description": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
@@ -647,6 +647,20 @@
       "ticker_category": "active_shooter",
       "ticker_emoji": "🚨",
       "ticker_label": "🚨 Bondi inquiry finds no intelligence failure before deadly attack on Jewish event"
+    },
+    {
+      "title": "Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+      "description": "A major independent inquiry into antisemitism in Australia says in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that might have kept them the deadly 2025 shooting at a Hanukkah celebr...",
+      "url": "https://abcnews.com/International/wireStory/australian-inquiry-antisemitism-finds-intelligence-failures-bondi-hanukkah-139022931",
+      "published": "Thu, 17 Dec 2026 20:40:22 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "active_shooter",
+      "ticker_emoji": "🚨",
+      "ticker_label": "🚨 Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting"
     },
     {
       "title": "Police in Haiti tout victories against gangs as human rights concerns escalate",
@@ -715,6 +729,17 @@
       "url": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Thu, 17 Dec 2026 15:24:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
+      "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
+      "description": "Israel’s new government on Friday vowed to protect journalists after several of them reported being attacked while covering right-wing protests called for by ousted prime minister Benjamin Netanyahu.",
+      "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
+      "published": "Fri, 18 Dec 2026 10:11:35 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 14,
       "severity_level": "High",
@@ -855,20 +880,6 @@
       "is_ticker": false
     },
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "description": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 09:30:56 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
-    },
-    {
       "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
       "description": "The former PM bears responsibility for 'rampant' post-election violence, says the new government.",
       "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
@@ -894,11 +905,36 @@
       "ticker_label": "🪖 US military strike on boat in the Caribbean kills three people"
     },
     {
+      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "description": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request. What Kennedy – then a leader of an anti-vaccine advocacy group – proposed doing there would not have helped the Samoan people, the scientists said. Instead, some of them told the Guardian, they believe he took advantage of a vaccination crisis to try to manufacture scientific-seeming evidence to support a false narrative: that vaccines are not very safe. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+      "published": "Fri, 18 Dec 2026 11:00:06 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it"
+    },
+    {
       "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
       "description": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email , free app or daily news podcast Adelaide University is investigating more than 300 files concerning the anti-abortion activist Joanna Howe, with the seven misconduct letters sent to her by the university called a “form of harassment” by her lawyer. Howe launched legal action in the federal court against her employer in October, alleging the university breached the Fair Work Act multiple times and threatened her academic freedom, which the university denies. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
       "published": "Fri, 18 Dec 2026 06:58:38 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
+      "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+      "description": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "published": "Fri, 18 Dec 2026 06:00:00 -0500",
+      "source": "NPR World News",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High",
@@ -914,20 +950,6 @@
       "severity_score": 12,
       "severity_level": "High",
       "is_ticker": false
-    },
-    {
-      "title": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why",
-      "description": "Ukraine and its allies are working on a new missile defense system called Freyja to counter Russian attacks",
-      "url": "https://abcnews.com/International/wireStory/europe-speed-building-alternative-us-made-patriot-batteries-138999802",
-      "published": "Thu, 17 Dec 2026 09:18:31 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Europe is speed-building an alternative to US-made Patriot batteries. Here's why"
     },
     {
       "title": "Friend of Florida commissioner’s son relives fatal camping trip as lack of charges stirs controversy",
@@ -1041,6 +1063,20 @@
       "is_ticker": false
     },
     {
+      "title": "Holy Land’s top Catholic leader visits flooded camps in Gaza",
+      "description": "Cardinal Pierbattista Pizzaballa, the Latin Patriarch of Jerusalem, has visited Gaza for Christmas",
+      "url": "https://abcnews.com/International/wireStory/holy-lands-top-catholic-leader-visits-flooded-camps-139011680",
+      "published": "Thu, 17 Dec 2026 12:30:08 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Holy Land’s top Catholic leader visits flooded camps in Gaza"
+    },
+    {
       "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
       "description": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from office and disqualify her from running to become the country’s next leader. After a drama-filled ​23-week trial, 15 of 20 senators present at the verdict voted against Duterte, whom prosecutors accused of having clear discrepancies in her financial records and asset declarations. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
@@ -1149,7 +1185,7 @@
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 09:47:36 GMT",
+      "published": "Fri, 18 Dec 2026 10:44:25 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 8,
@@ -1229,17 +1265,6 @@
       "is_ticker": false
     },
     {
-      "title": "India's energy security faces major test amid Middle East conflict",
-      "description": "India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.",
-      "url": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 17 Dec 2026 14:27:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
       "description": "Ukrainian President Volodymyr Zelensky said on Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with US President Donald Trump. The US leader questioned Zelensky's commitment to a deal, prompting the Ukrainian leader to accuse Washington of siding with Moscow.",
       "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
@@ -1301,17 +1326,6 @@
       "is_ticker": false
     },
     {
-      "title": "Police make arrests over death of Japan military officer linked to hazing",
-      "description": "Japanese police have arrested one former member and four service members of Japan’s military in connection with the death of an army lieutenant in an unsanctioned off-base training that may have involved hazing",
-      "url": "https://abcnews.com/International/wireStory/police-arrest-former-serving-members-japans-military-officers-138995570",
-      "published": "Thu, 17 Dec 2026 03:11:52 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
       "description": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
@@ -1357,17 +1371,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Amazon warns it will move delivery operations if Mamdani-backed bill becomes law and more top headlines"
-    },
-    {
-      "title": "Beloved California ER nurse, 28, killed by suspected drunken driver during Hawaii family visit: police",
-      "description": "ER nurse Lillyan Upp, 28, was killed last week on Maui's Haleakala Highway, when a suspected drunken driver veered into oncoming traffic, police said.",
-      "url": "https://www.foxnews.com/us/beloved-california-er-nurse-28-killed-suspected-drunken-driver-hawaii-family-visit-police",
-      "published": "Wed, 16 Dec 2026 19:35:10 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
@@ -1418,6 +1421,20 @@
       "severity_score": 7,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+      "description": "The Kerch Bridge is a key supply road between Russia and the peninsula, which it illegally annexed in 2014.",
+      "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 18 Dec 2026 10:39:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 7,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia"
     },
     {
       "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
@@ -1500,6 +1517,17 @@
       "is_ticker": false
     },
     {
+      "title": "UK PM Burnham says half-size senate to replace House of Lords",
+      "description": "After a rare public statement from the office of King Charles III, Burnham said he would work closely with Buckingham Palace and other political parties to see through the changes.",
+      "url": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 18 Dec 2026 10:53:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Germany: Former transport minister sentenced for deceiving parliament",
       "description": "Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.",
       "url": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-xml-mrss",
@@ -1533,6 +1561,31 @@
       "is_ticker": false
     },
     {
+      "title": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing",
+      "description": "Luigi Mangione faces federal sentencing in New York over stalking charges in the Brian Thompson killing, with prosecutors seeking life in prison.",
+      "url": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing",
+      "published": "Fri, 18 Dec 2026 06:00:03 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 10:55:10 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
+    },
+    {
       "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
       "description": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
       "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
@@ -1542,6 +1595,34 @@
       "severity_score": 5,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "description": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+      "published": "Fri, 18 Dec 2026 10:35:35 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 How long can US hold out in Hormuz as Iran pushes back against blockade?"
+    },
+    {
+      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+      "description": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+      "published": "Fri, 18 Dec 2026 10:34:43 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Ukraine strikes key bridge that connects Russia with Crimea"
     },
     {
       "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
@@ -1580,15 +1661,18 @@
       "is_ticker": false
     },
     {
-      "title": "Prosecutors search offices of Spain's Vox party as part of fraud investigation",
-      "description": "European public prosecutors are searching the headquarters of Spain’s far-right Vox party as part of an investigation into possible fraud involving the European Union budget",
-      "url": "https://abcnews.com/International/wireStory/european-prosecutors-search-offices-spains-vox-party-part-138998522",
-      "published": "Thu, 17 Dec 2026 06:23:37 -0500",
+      "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
+      "description": "At least 14 migrants have died after their inflatable dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said Friday",
+      "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
+      "published": "Fri, 18 Dec 2026 06:06:51 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa"
     },
     {
       "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
@@ -1732,17 +1816,6 @@
       "is_ticker": false
     },
     {
-      "title": "Everton crush Fleetwood Town’s League Cup dream to reach semifinals",
-      "description": "Everton will face Man City in the last four as they seek to end a trophy drought stretching back more than 30 years.",
-      "url": "https://www.aljazeera.com/sports/2026/12/18/everton-league-cup-fleetwood-town-semifinals-barry-tarkowski?traffic_source=rss",
-      "published": "Fri, 18 Dec 2026 06:21:35 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Look of the Week: Blackpink headline Coachella in Korean hanboks",
       "description": "Bringing the second day of this year's Coachella to a close, K-Pop girl group Blackpink made history Saturday night when they became the first Asian act to ever headline the festival. To a crowd of, reportedly, over 125,000 people, Jennie, Jisoo, Lisa and Rosé used the ground-breaking moment to pay homage to Korean heritage by arriving onstage in hanboks: a traditional type of dress.",
       "url": "https://www.cnn.com/style/article/blackpink-coachella-2023-hanboks-lotw/index.html",
@@ -1759,17 +1832,6 @@
       "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html",
       "published": "Tue, 11 Apr 2023 07:10:28 GMT",
       "source": "CNN World",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-      "description": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-      "published": "Wed, 16 Dec 2026 08:58:16 -0500",
-      "source": "NPR World News",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low",
@@ -2053,17 +2115,6 @@
       "description": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims.",
       "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
       "published": "Fri, 18 Dec 2026 07:20:47 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Former Kosovo PM released after supporters violently confront police",
-      "description": "Former Kosovo prime minister Ramush Haradinaj has been released after he slapped a ruling party lawmaker in the face.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
-      "published": "Fri, 18 Dec 2026 06:38:02 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2401,32 +2452,10 @@
       "is_ticker": false
     },
     {
-      "title": "Vote by Philippine senators to oust or acquit VP Duterte will have impact",
-      "description": "The Philippine Senate has expelled Vice President Sara Duterte, banning her from public office for life",
-      "url": "https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226",
-      "published": "Thu, 17 Dec 2026 09:42:15 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-      "description": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
-      "url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
-      "published": "Thu, 17 Dec 2026 15:52:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
-      "description": "European Union digital regulators hit TikTok with a record 1.9 billion euro ($2 billion) fine on Thursday for addictive design features such as infinite scroll and autoplay that they say are harmful to users of the video-sharing platform, including man...",
-      "url": "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375",
-      "published": "Thu, 17 Dec 2026 09:42:21 -0500",
+      "title": "Le Pen's possible path to power in France includes tough choices for her personally. Here's why",
+      "description": "Marine Le Pen faces a dilemma in her ongoing embezzlement case that could affect her presidential bid",
+      "url": "https://abcnews.com/International/wireStory/le-pens-path-power-france-includes-tough-choices-139030161",
+      "published": "Fri, 18 Dec 2026 02:16:40 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2445,43 +2474,10 @@
       "is_ticker": false
     },
     {
-      "title": "A rattling ball and constant shouts help guide players in a soccer game adapted for the blind",
-      "description": "Egypt's Alexandria University hosted a soccer tournament this week using a ball fitted with noisemakers",
-      "url": "https://abcnews.com/International/wireStory/rattling-ball-constant-shouts-guide-players-soccer-game-138997102",
-      "published": "Thu, 17 Dec 2026 02:36:41 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
-      "description": "European Union leaders are showing strong support for Ukrainian President Volodymyr Zelenskyy",
-      "url": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864",
-      "published": "Thu, 17 Dec 2026 09:42:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Hungarian lawmakers question jailed Orbán-era central bank chief over alleged fraud",
-      "description": "A parliamentary committee in Hungary is questioning former Central Bank governor György Matolcsy from a jail in Budapest",
-      "url": "https://abcnews.com/International/wireStory/hungarian-lawmakers-question-jailed-orbn-era-central-bank-139011933",
-      "published": "Thu, 17 Dec 2026 12:30:03 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Rwanda eyes January deal to take migrants rejected by 5 EU countries",
-      "description": "Rwanda could sign an agreement in January to take migrants ordered to leave five European Union countries",
-      "url": "https://abcnews.com/International/wireStory/rwanda-eyes-january-deal-migrants-rejected-5-eu-139007290",
-      "published": "Thu, 17 Dec 2026 12:51:39 -0500",
+      "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
+      "description": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
+      "url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
+      "published": "Thu, 17 Dec 2026 15:52:17 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2504,6 +2500,28 @@
       "description": "A trial in Paris is spotlighting the business dealings of French billionaire Vincent Bolloré, who faces charges related to allegedly corrupting leaders in Togo and Guinea",
       "url": "https://abcnews.com/International/wireStory/paris-trial-targets-french-businessman-alleged-africa-campaign-139013481",
       "published": "Thu, 17 Dec 2026 13:02:17 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Hungarian lawmakers question jailed Orbán-era central bank chief over alleged fraud",
+      "description": "A parliamentary committee in Hungary is questioning former Central Bank governor György Matolcsy from a jail in Budapest",
+      "url": "https://abcnews.com/International/wireStory/hungarian-lawmakers-question-jailed-orbn-era-central-bank-139011933",
+      "published": "Thu, 17 Dec 2026 12:30:03 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Rwanda eyes January deal to take migrants rejected by 5 EU countries",
+      "description": "Rwanda could sign an agreement in January to take migrants ordered to leave five European Union countries",
+      "url": "https://abcnews.com/International/wireStory/rwanda-eyes-january-deal-migrants-rejected-5-eu-139007290",
+      "published": "Thu, 17 Dec 2026 12:51:39 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
