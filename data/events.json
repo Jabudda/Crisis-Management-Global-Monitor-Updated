@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T08:11:53.618476Z",
+  "last_updated": "2026-12-19T08:35:15.502349Z",
   "event_count": 222,
   "events": [
     {
@@ -138,6 +138,20 @@
       "severity_score": 29,
       "severity_level": "Critical",
       "is_ticker": false
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 28,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 US says thousands of Somali refugees could be deported"
     },
     {
       "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
@@ -307,18 +321,18 @@
       "ticker_label": "🪖 Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang"
     },
     {
-      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-      "description": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-      "published": "Sat, 19 Dec 2026 01:08:07 +0000",
-      "source": "Al Jazeera",
+      "title": "In Ukraine, raving to survive the war",
+      "description": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians are using the dance floor to try to forget the war that seems to be dragging ​on forever, even if it is only for a few hours.",
+      "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+      "published": "Sat, 19 Dec 2026 08:33:13 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 22,
       "severity_level": "Critical",
       "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ Death toll from mudslide in Peruvian Andes rises to 21"
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 In Ukraine, raving to survive the war"
     },
     {
       "title": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
@@ -344,20 +358,6 @@
       "severity_score": 21,
       "severity_level": "Critical",
       "is_ticker": false
-    },
-    {
-      "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
-      "description": "This year's Sakharov Prize, the EU's top human rights accolade, was awarded to the International Criminal Court and its officials. With their decision to honour the court, members of the European Parliament sent a clear message to the Trump administration: the EU stands by the ICC's mission, and applauds the court's rejection of bullying and sanctions ordered by the White House. We spoke to one of the ICC's judges, Nicolas Guillou, who was in Strasbourg to receive the prize, and talked about how the both the ICC and the EU can become less vulnerable to US pressure in the future.",
-      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
-      "published": "Fri, 18 Dec 2026 14:54:18 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 'We need a shield for our operations in the EU': International Criminal Court judge Guillou"
     },
     {
       "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
@@ -1122,6 +1122,20 @@
       "ticker_label": "🪖 Watch: Why is the US population growing at its lowest rate in history?"
     },
     {
+      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+      "description": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
+      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+      "published": "Sat, 19 Dec 2026 08:11:10 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Amid the rubble, Gaza’s ‘red gold’ strawberries grow again"
+    },
+    {
       "title": "UN extends peacekeeping mission in DR Congo for a year",
       "description": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
       "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
@@ -1276,20 +1290,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Israel approves new West Bank settler plans - but orders illegal homes evacuation"
-    },
-    {
-      "title": "South Korea says North Korea has launched an unidentified projectile toward the sea",
-      "description": "The South Korean military says North Korea has launched a ballistic missile toward the sea",
-      "url": "https://abcnews.com/International/wireStory/south-korea-north-korea-launched-unidentified-projectile-sea-138966204",
-      "published": "Wed, 16 Dec 2026 06:06:22 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 South Korea says North Korea has launched an unidentified projectile toward the sea"
     },
     {
       "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
@@ -1540,6 +1540,20 @@
       "is_ticker": false
     },
     {
+      "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+      "description": "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow – to amplify the discontent over poor school conditions and the cost of living.",
+      "url": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+      "published": "Sat, 19 Dec 2026 08:32:07 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests"
+    },
+    {
       "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
       "description": "At least 14 migrants have died after their inflatable dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said Friday",
       "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
@@ -1590,17 +1604,6 @@
       "ticker_label": "💥 Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers"
     },
     {
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 15:51:58 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Not only is Lake Powell's water level plummeting because of drought, its total capacity is shrinking, too",
       "description": "Lake Powell, the second-largest human-made reservoir in the US, has lost nearly 7% of its potential storage capacity since 1963, when Glen Canyon Dam was built, a new report shows.",
       "url": "https://www.cnn.com/2022/03/21/us/lake-powell-capacity-shrinking-drought-climate/index.html",
@@ -1642,17 +1645,6 @@
       "url": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 18 Dec 2026 11:19:00 GMT",
       "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 4,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Click smart, stay safe! How the EU is protecting consumers",
-      "description": "The holiday season is upon us, and many of us are scrambling to satisfy weird and wonderful gift requests for our loved ones. It is a time to be especially vigilant about scams. Indeed, online fraud schemes represent the fastest-growing area of organised crime, according to Europol.",
-      "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-click-smart-stay-safe-how-the-eu-is-protecting-consumers",
-      "published": "Fri, 18 Dec 2026 14:19:57 GMT",
-      "source": "France24",
       "type": "rss",
       "severity_score": 4,
       "severity_level": "Low",
@@ -1802,6 +1794,17 @@
       "is_ticker": false
     },
     {
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 08:04:25 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
@@ -1817,17 +1820,6 @@
       "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
       "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 19:57:35 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 12:49:23 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -2480,6 +2472,20 @@
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
+    },
+    {
+      "title": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
+      "description": "Ukrainian President Volodymyr Zelenskyy has arrived in Paris for talks on European support for a new missile-defense system for Ukraine",
+      "url": "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032",
+      "published": "Wed, 16 Dec 2026 08:38:20 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Zelenskyy seeks European backing to build a new missile defense system for Ukraine"
     },
     {
       "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
