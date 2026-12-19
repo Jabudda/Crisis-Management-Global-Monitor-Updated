@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:34:58.154011Z",
+  "last_updated": "2026-12-19T13:08:51.070643Z",
   "event_count": 222,
   "events": [
     {
@@ -296,17 +296,6 @@
       "ticker_label": "🚑 At least 15 people drown after boat capsizes off Italy's Lampedusa"
     },
     {
-      "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
-      "description": "France was braced for a fresh wave of protests on Saturday, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on October 17. Follow our liveblog for all the latest developments on the protests in France.",
-      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
-      "published": "Sat, 19 Dec 2026 07:29:50 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 21,
-      "severity_level": "Critical",
-      "is_ticker": false
-    },
-    {
       "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
       "description": "Britain's government vows to eradicate antisemitism in its National Health Service as Jewish patients report hiding their identity and medical staff describe abuse.",
       "url": "https://www.foxnews.com/world/nazi-salute-death-threats-abuse-fuel-antisemitism-concerns-uks-national-health-service",
@@ -505,6 +494,17 @@
       "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
       "published": "Sat, 19 Dec 2026 11:55:53 +0000",
       "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
+      "title": "Live: New protests get under way across France amid fears of a repeat of October unrest",
+      "description": "Some 70,000 police officers were deployed across France on Saturday as authorities and shop owners braced for a new wave of protests that some organisers hope will become a “new October 17”, in reference to the unrest that led to widespread violence and looting two months ago. Follow our liveblog for all the latest developments on the protests in France.",
+      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+      "published": "Sat, 19 Dec 2026 07:29:50 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 16,
       "severity_level": "High",
@@ -886,6 +886,17 @@
       "is_ticker": false
     },
     {
+      "title": "When the lights go out: How Finland trains its citizens to survive days without power",
+      "description": "On Russia's doorstep, Finland's comprehensive security model prepares every home and business for a crisis, offering a blueprint as U.S. networks face rising digital threats.",
+      "url": "https://www.foxnews.com/world/lights-go-out-finland-trains-citizens-survive-days-without-power",
+      "published": "Sat, 19 Dec 2026 08:00:17 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
       "description": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
       "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
@@ -975,7 +986,7 @@
       "is_ticker": false
     },
     {
-      "title": "'Our activist friend got 10 more years in jail and now he's scared we'll forget him'",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 23:01:59 GMT",
@@ -983,7 +994,10 @@
       "type": "rss",
       "severity_score": 10,
       "severity_level": "High",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him"
     },
     {
       "title": "Missing hacker’s plane found in Canada as he reportedly escapes to Russia after judge’s mistake",
@@ -1053,7 +1067,7 @@
     },
     {
       "title": "France braces for fresh cost-of-living protests before Christmas",
-      "description": "Shopkeepers from Paris to Marseille boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after October's riots and looting.",
+      "description": "Businesses from Paris to Marseille have boarded up windows ahead of fresh cost-of-living protests. French businesses are already struggling with a decline in foreign visitors after scattered riots and looting in October.",
       "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 19 Dec 2026 12:16:00 GMT",
       "source": "Deutsche Welle",
@@ -1102,17 +1116,6 @@
       "ticker_label": "🪖 Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit"
     },
     {
-      "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
-      "description": "Germany's AfD pushes tougher migration policies as Austrian state introduces new integration rules and Portugal backs efforts to expand voluntary returns amid a wider European policy shift.",
-      "url": "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules",
-      "published": "Wed, 16 Dec 2026 09:49:20 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Watch: Why is the US population growing at its lowest rate in history?",
       "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
       "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
@@ -1150,17 +1153,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Amid the rubble, Gaza’s ‘red gold’ strawberries grow again"
-    },
-    {
-      "title": "UN extends peacekeeping mission in DR Congo for a year",
-      "description": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
-      "published": "Sat, 19 Dec 2026 07:17:08 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "Retail spending fell in March as consumers pull back",
@@ -1554,6 +1546,17 @@
       "ticker_label": "💥 'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests"
     },
     {
+      "title": "France deploys 70,000 police, imposes restrictions ahead of cost of living protests",
+      "description": "Authorities have deployed 70,000 police officers across France in response to calls for new protests over the cost of living and other grievances",
+      "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+      "published": "Sat, 19 Dec 2026 07:50:28 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
       "description": "At least 14 migrants have died after their inflatable dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said Friday",
       "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
@@ -1754,7 +1757,7 @@
     },
     {
       "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
-      "description": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persists.",
+      "description": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
       "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 19 Dec 2026 12:34:00 GMT",
       "source": "Deutsche Welle",
@@ -1764,9 +1767,9 @@
       "is_ticker": false
     },
     {
-      "title": "China 'Dune' premiere canceled amid rumored costume furore",
+      "title": "China 'Dune' premiere canceled amid rumored costume furor",
       "description": "The Chinese premiere of the new \"Dune\" movie has been canceled, according to the film's Weibo account. This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama.",
-      "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 19 Dec 2026 08:53:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
@@ -1866,7 +1869,7 @@
       "title": "Dune apologises for costume designer's comments after China premiere cancelled",
       "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 11:55:10 GMT",
+      "published": "Sat, 19 Dec 2026 12:37:58 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 1,
@@ -1945,6 +1948,17 @@
       "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:28:59 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+      "description": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+      "published": "Sat, 19 Dec 2026 12:35:33 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
@@ -2169,7 +2183,7 @@
       "title": "M 7.1 - East of Hokkaido, Japan",
       "description": "PAGER - YELLOW ShakeMap - VII DYFI? - VII Time 2026-12-18 12:54:45 UTC 2026-12-18 12:54:45 UTC at epicenter Location 44.026°N 147.609°E Depth 79.74 km (49.55 mi)",
       "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-      "published": "2026-12-19T02:49:55.406Z",
+      "published": "2026-12-19T13:03:05.145Z",
       "source": "USGS Earthquakes",
       "type": "rss",
       "severity_score": 1,
@@ -2484,17 +2498,6 @@
       "description": "Taiwan's air force says it has received three more F-16V fighter jets from the U.S. with another three expected soon",
       "url": "https://abcnews.com/International/wireStory/taiwan-receives-3-delayed-us-fighter-jets-139028076",
       "published": "Fri, 18 Dec 2026 02:36:08 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-      "description": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
-      "url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
-      "published": "Thu, 17 Dec 2026 15:52:17 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
