@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T05:09:33.419813Z",
+  "last_updated": "2026-12-20T05:35:38.495774Z",
   "event_count": 223,
   "events": [
     {
@@ -255,20 +255,6 @@
       "severity_score": 23,
       "severity_level": "Critical",
       "is_ticker": false
-    },
-    {
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "description": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
-      "published": "Sun, 20 Dec 2026 00:00:26 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 23,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes"
     },
     {
       "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
@@ -689,6 +675,20 @@
       "ticker_label": "🪖 Cuban president warns of ‘Hell on Earth’ if US invades"
     },
     {
+      "title": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
+      "description": "Rubio's comments come as Iran warns of a 'greater risk' to US troops if fighting resumes.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 00:00:26 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%"
+    },
+    {
       "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
       "description": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but for hackers. It could just be the start. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
@@ -857,6 +857,17 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Bhutan certified malaria-free by WHO"
+    },
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 05:26:43 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 13,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -1092,6 +1103,17 @@
       "is_ticker": false
     },
     {
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:16:54 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
       "description": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
@@ -1222,6 +1244,17 @@
       "ticker_label": "🪖 Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit"
     },
     {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 04:15:07 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Watch: Why is the US population growing at its lowest rate in history?",
       "description": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
       "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
@@ -1314,7 +1347,7 @@
       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
       "description": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "published": "Sun, 20 Dec 2026 00:29:45 GMT",
+      "published": "Sun, 20 Dec 2026 05:14:36 GMT",
       "source": "The Guardian World",
       "type": "rss",
       "severity_score": 8,
@@ -2044,28 +2077,6 @@
       "ticker_label": "🪖 Sydney to host William's environmental Earthshot Prize in 2027"
     },
     {
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:12:39 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "description": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 01:13:58 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
       "description": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
@@ -2099,11 +2110,11 @@
       "is_ticker": false
     },
     {
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 01:51:07 GMT",
-      "source": "BBC News",
+      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+      "description": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+      "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
+      "published": "Sun, 20 Dec 2026 05:17:46 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
@@ -2147,17 +2158,6 @@
       "description": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
       "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
       "published": "Sat, 19 Dec 2026 23:11:19 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "description": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "published": "Sat, 19 Dec 2026 22:11:36 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
