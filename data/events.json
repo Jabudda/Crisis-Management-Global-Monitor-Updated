@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T20:10:05.800553Z",
+  "last_updated": "2026-12-22T20:35:45.116237Z",
   "event_count": 242,
   "events": [
     {
@@ -138,6 +138,20 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning"
+    },
+    {
+      "title": "Can the war in Sudan widen into a regional conflict?",
+      "description": "Fighting spreads across the country causing more deaths and displacement.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "published": "Tue, 22 Dec 2026 19:40:30 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 30,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Can the war in Sudan widen into a regional conflict?"
     },
     {
       "title": "Israeli attacks kill five Palestinians across Gaza",
@@ -349,20 +363,6 @@
       "ticker_label": "🚨 Buffalo supermarket mass killer found guilty on all 27 federal counts, now faces death penalty"
     },
     {
-      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "description": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-      "published": "Tue, 22 Dec 2026 15:06:08 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 US approves $12bn ballistic warning system sale to Saudi Arabia"
-    },
-    {
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "description": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Continue reading...",
       "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
@@ -399,15 +399,18 @@
       "is_ticker": false
     },
     {
-      "title": "Grieving families receive bodies of miners killed in India blast",
-      "description": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
-      "published": "Tue, 22 Dec 2026 14:58:17 +0000",
+      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "description": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+      "published": "Tue, 22 Dec 2026 19:57:51 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 18,
       "severity_level": "High",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ At least 23 killed after a landslide in Peru sweeps vehicles into a river"
     },
     {
       "title": "Storm Diane batters Spain with 20-metre waves",
@@ -458,17 +461,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 The world's weirdest race: Run until only one remains"
-    },
-    {
-      "title": "Ex-husband of Joanne Young guilty of drugging, raping wife",
-      "description": "For 13 years, British man Philip Young subjected his wife to what prosecutors described as a “prolonged campaign of sexual violence”. He secretly drugged her with sedatives to render her unconscious, then invited other men to rape or sexually assault her without her knowledge. On Monday, the 50-year-old was sentenced to life in prison, with the judge describing him as a “chemical rapist”. His wife, Joanne Young, waived her right to anonymity so that her husband could also be publicly named – just as French rape survivor Gisèle Pelicot did in a similar case that shocked the world. Eliza Herbert reports.",
-      "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife",
-      "published": "Tue, 22 Dec 2026 09:30:46 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 18,
-      "severity_level": "High",
-      "is_ticker": false
     },
     {
       "title": "Australia's department for national security hit by cyber attack",
@@ -580,17 +572,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 US passes bill to ban prediction market bets on death and war"
-    },
-    {
-      "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-      "description": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email , free app or daily news podcast The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security agencies reveal cyber-attacks in Australia have surged by more than 70% compared with 2025. The latest reported cybersecurity breach, which affected Queensland Health’s third-party licensing and regulatory compliance platform, Maple, occurred between 7 and 10 December, the department said in a statement on Tuesday. Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-      "published": "Tue, 22 Dec 2026 07:12:12 GMT",
-      "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": false
     },
     {
       "title": "Yemen Emergency - UNHCR External Update #10 - 22 December 2026",
@@ -890,20 +871,6 @@
       "is_ticker": false
     },
     {
-      "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
-      "description": "Rail traffic on the bridge linking Russia to the annexed Crimean Peninsula has resumed after Ukrainian drone and rocket strikes damaged it",
-      "url": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
-      "published": "Mon, 21 Dec 2026 08:38:17 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says"
-    },
-    {
       "title": "Judge rips into father who received max sentence for burning 3-year-old: 'You will die in prison'",
       "description": "Joshua Bennett Dornellas got life plus 155 years in Georgia for kidnapping his son and setting the truck on fire with the boy trapped inside.",
       "url": "https://www.foxnews.com/us/judge-rips-father-who-received-max-sentence-burning-3-year-old-you-die-prison",
@@ -1137,17 +1104,6 @@
       "is_ticker": false
     },
     {
-      "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-      "description": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
-      "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-      "published": "Tue, 22 Dec 2026 14:54:23 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "The surreal facades of America's strip clubs",
       "description": "Some people travel the world in search of adventure, while others seek out natural wonders, cultural landmarks or culinary experiences. But French photographer François Prost was looking for something altogether different during his recent road trip across America: strip clubs.",
       "url": "https://www.cnn.com/style/article/francois-prost-gentlemens-club/index.html",
@@ -1157,6 +1113,20 @@
       "severity_score": 9,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+      "description": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after heatwave temperatures and dangerous conditions caused bushfires across the south-east of Australia. A bushfire burning north-east of Launceston was downgraded on Wednesday, as were grass fires burning near Ballarat in western Victoria and in South Australia’s Riverland. Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "published": "Tue, 22 Dec 2026 19:59:35 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus"
     },
     {
       "title": "EU pushes back against new US export controls on AI chips",
@@ -1193,20 +1163,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 India news: New orders bar foreigners from joining protests"
-    },
-    {
-      "title": "Renowned Egyptian singer Mohamed Mounir dies at 72",
-      "description": "Egyptian singer Mohamed Mounir, known for his distinctive voice and influence in the Arab world, has died at 72",
-      "url": "https://abcnews.com/International/wireStory/renowned-egyptian-singer-mohamed-mounir-dies-72-139086032",
-      "published": "Mon, 21 Dec 2026 08:38:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Renowned Egyptian singer Mohamed Mounir dies at 72"
     },
     {
       "title": "As super El Niño peaks, impact will last through 2027",
@@ -1453,6 +1409,17 @@
       "is_ticker": false
     },
     {
+      "title": "Thai court sentences 2 men to death for murders of Russian siblings and 3 Thais",
+      "description": "A court in Thailand has sentenced two men to death for the murders of a Russian brother and sister and three members of a Thai family",
+      "url": "https://abcnews.com/International/wireStory/thai-court-sentences-2-men-death-murders-russian-139125619",
+      "published": "Tue, 22 Dec 2026 14:00:03 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
       "description": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Belgrade on Dec. 12 has risen to 20",
       "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800",
@@ -1465,20 +1432,6 @@
       "ticker_category": "mass_casualty",
       "ticker_emoji": "🚑",
       "ticker_label": "🚑 Death toll from Serbia's explosives factory blasts climbs to 20"
-    },
-    {
-      "title": "Key partner in Malaysia Anwar's govt pulls support, ministers to resign in major blow",
-      "description": "Malaysian Prime Minister Anwar Ibrahim says his government retains a comfortable parliamentary majority despite a key partner's withdrawal",
-      "url": "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
-      "published": "Mon, 21 Dec 2026 07:10:14 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Key partner in Malaysia Anwar's govt pulls support, ministers to resign in major blow"
     },
     {
       "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
@@ -1593,6 +1546,20 @@
       "severity_score": 7,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 What we know about Ukraine's new ballistic missile"
     },
     {
       "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
@@ -1813,17 +1780,6 @@
       "is_ticker": false
     },
     {
-      "title": "Chilean police use water cannons against river pollution protesters",
-      "description": "Chilean police use water cannons against river pollution protesters",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-      "published": "Tue, 22 Dec 2026 14:46:32 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
       "description": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
@@ -1896,10 +1852,10 @@
       "is_ticker": false
     },
     {
-      "title": "Parts of South Sudan face imminent threat of famine as peace deal falters",
-      "description": "Famine is expected to occur in parts of South Sudan between now and the end of March, a U",
-      "url": "https://abcnews.com/International/wireStory/parts-south-sudan-face-imminent-threat-famine-peace-139093251",
-      "published": "Mon, 21 Dec 2026 10:22:53 -0500",
+      "title": "Serbia detains Belgrade mayor on suspicion of failing to disclose all his assets",
+      "description": "Authorities have detained the mayor of Belgrade, Serbia, amid ongoing corruption investigations",
+      "url": "https://abcnews.com/International/wireStory/serbia-detains-belgrade-mayor-suspicion-failing-disclose-assets-139117478",
+      "published": "Tue, 22 Dec 2026 08:35:03 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 5,
@@ -1919,6 +1875,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile"
+    },
+    {
+      "title": "Parts of South Sudan face imminent threat of famine as peace deal falters",
+      "description": "Famine is expected to occur in parts of South Sudan between now and the end of March, a U",
+      "url": "https://abcnews.com/International/wireStory/parts-south-sudan-face-imminent-threat-famine-peace-139093251",
+      "published": "Mon, 21 Dec 2026 10:22:53 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
     },
     {
       "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
@@ -2120,17 +2087,6 @@
       "is_ticker": false
     },
     {
-      "title": "New archeological discovery in Egypt",
-      "description": "It's a discovery that will thrill anyone fascinated by ancient Egypt. Authorities say they have uncovered a burial site belonging to the family of one of history's most famous pharaohs, Ramses II. Inside are the sarcophagi of one of his sons and one of his queens. Our colleagues at France Télévisions and Charlotte Lam report.",
-      "url": "https://www.france24.com/en/new-archeological-discovery-in-egypt",
-      "published": "Tue, 22 Dec 2026 09:33:07 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Masked gunmen invade former Trump prosecutor’s home in wealthy suburb, flee after realizing he’s armed: report",
       "description": "Masked gunmen broke into the New Jersey home of ex-U.S. Attorney Craig Carpenito before his dog's barking and his being armed drove them off, per a report.",
       "url": "https://www.foxnews.com/us/masked-gunmen-invade-former-trump-prosecutors-home-wealthy-suburb-flee-after-realizing-hes-armed-report",
@@ -2208,15 +2164,29 @@
       "is_ticker": false
     },
     {
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "description": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 06:24:40 GMT",
-      "source": "BBC News",
+      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "description": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "published": "Tue, 22 Dec 2026 20:01:27 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
+    },
+    {
+      "title": "Jerusalem Daily: French FM visits Gaza crossing",
+      "description": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "published": "Tue, 22 Dec 2026 19:39:23 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Jerusalem Daily: French FM visits Gaza crossing"
     },
     {
       "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
@@ -2431,7 +2401,7 @@
       "is_ticker": false
     },
     {
-      "title": "Nearly one in 10 recently bought properties selling at a loss as house price downturn hits",
+      "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
       "description": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email , free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter recorded a loss, as Australia’s largest housing downturn in 40 years puts the squeeze on new homeowners looking to sell. Of the properties bought within the past two years and sold during that quarter, 9.9% ended up in the red, nearly double the rate of the previous three-month period, data released by Cotality showed. Continue reading...",
       "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
       "published": "Tue, 22 Dec 2026 13:01:03 GMT",
@@ -2516,6 +2486,28 @@
       "url": "https://www.dw.com/en/many-times-many-ways-how-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Tue, 22 Dec 2026 09:17:00 GMT",
       "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+      "description": "No description available.",
+      "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+      "published": "Tue, 22 Dec 2026 20:17:52 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "SpaceX completes historic Starship double-catch in major breakthrough",
+      "description": "SpaceX on Tuesday safely landed the upper stage of its massive Starship rocket back at its launchpad in a historic double \"catch\" after the booster already successfully touched down.",
+      "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+      "published": "Tue, 22 Dec 2026 17:51:34 GMT",
+      "source": "France24",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
@@ -2632,6 +2624,20 @@
       "is_ticker": false
     },
     {
+      "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+      "description": "A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children",
+      "url": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392",
+      "published": "Tue, 22 Dec 2026 14:01:34 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Landslide kills at least 23 in Peru as El Niño brings heavy rains"
+    },
+    {
       "title": "Thousands cheer as sun rises over Stonehenge, marks return of longer daylight hours",
       "description": "Thousands of people have flocked to Stonehenge to watch the sunrise and celebrate the end of the longest night of the year",
       "url": "https://abcnews.com/International/wireStory/thousands-cheer-sun-rises-stonehenge-marks-return-longer-139119165",
@@ -2643,10 +2649,10 @@
       "is_ticker": false
     },
     {
-      "title": "Pope Leo XIV meets with F1 champion Kimi Antonelli at the Vatican",
-      "description": "Pope Leo XIV has met with Formula 1 champion Kimi Antonelli to congratulate him on his recent success",
-      "url": "https://abcnews.com/International/wireStory/pope-leo-xiv-lover-things-automotive-meets-f1-139092074",
-      "published": "Mon, 21 Dec 2026 09:45:25 -0500",
+      "title": "Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great",
+      "description": "Archaeologists in northern Greece have uncovered a stunning mid-fourth-century B.C. mosaic at the site where Aristotle is believed to have taught Alexander the Great",
+      "url": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099",
+      "published": "Tue, 22 Dec 2026 09:26:27 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2654,10 +2660,10 @@
       "is_ticker": false
     },
     {
-      "title": "Homicides in Jamaica on pace to fall below 500 for 1st time since 1989",
-      "description": "Jamaica is seeing a significant drop in its homicide rate, potentially falling below 500 for the first time since 1989",
-      "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
-      "published": "Mon, 21 Dec 2026 18:37:59 -0500",
+      "title": "Dumplings and ancient traditions mark the winter solstice in northern China",
+      "description": "Shi Xiangdong's restaurant in Beijing expects to sell at least 10,000 dumplings on Tuesday",
+      "url": "https://abcnews.com/International/wireStory/dumplings-ancient-traditions-mark-winter-solstice-northern-china-139116627",
+      "published": "Tue, 22 Dec 2026 09:40:58 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2676,10 +2682,10 @@
       "is_ticker": false
     },
     {
-      "title": "Former Serbian prime minister and others arrested for alleged corruption",
-      "description": "Serbian authorities have arrested former Prime Minister Milos Vucevic and eight others on suspicion of corruption",
-      "url": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245",
-      "published": "Mon, 21 Dec 2026 07:18:20 -0500",
+      "title": "Homicides in Jamaica on pace to fall below 500 for 1st time since 1989",
+      "description": "Jamaica is seeing a significant drop in its homicide rate, potentially falling below 500 for the first time since 1989",
+      "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
+      "published": "Mon, 21 Dec 2026 18:37:59 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2687,10 +2693,10 @@
       "is_ticker": false
     },
     {
-      "title": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
-      "description": "Pope Leo XIV has told cardinals, bishops and priests they must do more to help abuse survivors heal",
-      "url": "https://abcnews.com/International/wireStory/pope-leo-xiv-presses-vatican-show-humility-act-139085801",
-      "published": "Mon, 21 Dec 2026 08:38:20 -0500",
+      "title": "Pope Leo XIV meets with F1 champion Kimi Antonelli at the Vatican",
+      "description": "Pope Leo XIV has met with Formula 1 champion Kimi Antonelli to congratulate him on his recent success",
+      "url": "https://abcnews.com/International/wireStory/pope-leo-xiv-lover-things-automotive-meets-f1-139092074",
+      "published": "Mon, 21 Dec 2026 09:45:25 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2698,10 +2704,10 @@
       "is_ticker": false
     },
     {
-      "title": "Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great",
-      "description": "Archaeologists in northern Greece have uncovered a stunning mid-fourth-century B.C. mosaic at the site where Aristotle is believed to have taught Alexander the Great",
-      "url": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099",
-      "published": "Tue, 22 Dec 2026 09:26:27 -0500",
+      "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+      "description": "Archaeologists in Egypt have unveiled a burial shaft containing artifacts and funerary furnishings at the ancient necropolis of Saqqara, south of Cairo",
+      "url": "https://abcnews.com/International/wireStory/archaeologists-egypt-discover-burial-shaft-linked-son-king-139091601",
+      "published": "Mon, 21 Dec 2026 09:23:40 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
