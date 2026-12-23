@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T23:09:09.130836Z",
+  "last_updated": "2026-12-23T23:35:32.523693Z",
   "event_count": 242,
   "events": [
     {
@@ -466,15 +466,18 @@
       "ticker_label": "🌪️ After the heatwave came the storms: Sydney battered by damaging winds and heavy rain"
     },
     {
-      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "description": "North Korean leader Kim Jong Un has called for expansion of his country’s nuclear forces and vows to resist outside attempts to undermine what he calls its strategic position as a nuclear weapons state",
-      "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
-      "published": "Tue, 22 Dec 2026 02:45:04 -0500",
+      "title": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
+      "description": "Pakistan has carried out airstrikes in eastern Afghanistan, causing multiple casualties in the latest cross-border fighting",
+      "url": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
+      "published": "Wed, 23 Dec 2026 08:06:14 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan"
     },
     {
       "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
@@ -707,6 +710,17 @@
       "ticker_label": "🪖 Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'"
     },
     {
+      "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
+      "description": "Brazilian police said they are making searches in 15 addresses in eight states to dismantle an alleged network plotting attacks in capital Brasilia ahead of the Jan. 5 inauguration of President Luiz Inácio Lula da Silva",
+      "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
+      "published": "Wed, 23 Dec 2026 13:13:21 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 16,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
       "description": "Mike Waltz says Trump has never said a negative word about him, dismissing Signalgate as \"a bunch of hullabaloo\" ahead of his return to the White House.",
       "url": "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium",
@@ -766,6 +780,20 @@
       "severity_score": 15,
       "severity_level": "High",
       "is_ticker": false
+    },
+    {
+      "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+      "description": "Thailand's foreign minister has met with Russia's ambassador to seek help tracing more than three dozen Thai nationals reportedly recruited or deceived into fighting for Russia in Ukraine",
+      "url": "https://abcnews.com/International/wireStory/thailand-seeks-russias-tracing-39-thais-reportedly-lured-139144759",
+      "published": "Wed, 23 Dec 2026 08:54:29 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war"
     },
     {
       "title": "German authorities thwart a potential arson attack on a drone component manufacturer",
@@ -834,17 +862,6 @@
       "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
       "published": "Tue, 22 Dec 2026 05:00:56 GMT",
       "source": "The Guardian World",
-      "type": "rss",
-      "severity_score": 14,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Mykonos celebrates the enduring legacy of Petros the Pelican",
-      "description": "For about 70 years, Petros the Pelican and his namesakes have been the beloved mascots of Mykonos as the Greek island transformed from a quiet fishing port into an international tourist destination",
-      "url": "https://abcnews.com/International/wireStory/mykonos-celebrates-enduring-legacy-petros-pelican-famous-resident-139113313",
-      "published": "Tue, 22 Dec 2026 01:19:13 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 14,
       "severity_level": "High",
@@ -1265,6 +1282,17 @@
       "is_ticker": false
     },
     {
+      "title": "Man bursts into flames after federal wildlife officer deploys stun gun at gas pump",
+      "description": "Body camera video shows a wildlife officer deploy an electronic control device at a Mohave Valley gas station, sparking a fire that burned Clarence Coyl.",
+      "url": "https://www.foxnews.com/us/man-bursts-flames-after-federal-wildlife-officer-deploys-stun-gun-gas-pump",
+      "published": "Wed, 23 Dec 2026 18:25:11 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
       "description": "U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia.",
       "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
@@ -1310,17 +1338,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Russian strikes kill at least 20 across Ukraine before Christmas ceasefire"
-    },
-    {
-      "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-      "description": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-      "published": "Wed, 23 Dec 2026 19:01:05 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "The surreal facades of America's strip clubs",
@@ -1561,18 +1578,32 @@
       "ticker_label": "🪖 Clint Eastwood: Oscar-winning director and actor dies at 96"
     },
     {
-      "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
-      "description": "Serbian authorities say that the death toll from a series of huge blasts at an explosives factory outside Belgrade on Dec. 12 has risen to 20",
-      "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800",
-      "published": "Tue, 22 Dec 2026 05:46:18 -0500",
+      "title": "French government moves presidential election up 1 week after candidates complain",
+      "description": "France’s government has decided to move next year’s presidential election dates forward by a week",
+      "url": "https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820",
+      "published": "Wed, 23 Dec 2026 13:13:16 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
       "severity_level": "Medium",
       "is_ticker": true,
-      "ticker_category": "mass_casualty",
-      "ticker_emoji": "🚑",
-      "ticker_label": "🚑 Death toll from Serbia's explosives factory blasts climbs to 20"
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 French government moves presidential election up 1 week after candidates complain"
+    },
+    {
+      "title": "Greek court orders prime minister's former aide detained in latest twist of spyware scandal",
+      "description": "A Greek court has ordered the detention of a former aide to Prime Minister Kyriakos Mitsotakis for refusing to answer questions in a wiretapping scandal trial",
+      "url": "https://abcnews.com/International/wireStory/greek-court-orders-prime-ministers-former-aide-detained-139146844",
+      "published": "Wed, 23 Dec 2026 10:49:53 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Greek court orders prime minister's former aide detained in latest twist of spyware scandal"
     },
     {
       "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
@@ -1818,17 +1849,6 @@
       "is_ticker": false
     },
     {
-      "title": "Alleged Chinese scam compound leader Su Yuanmiao extradited to US to face federal charges",
-      "description": "Su Yuanmiao was extradited from Japan to the U.S. to face charges over Burma crypto fraud compounds that allegedly trafficked thousands, prosecutors say.",
-      "url": "https://www.foxnews.com/us/alleged-chinese-scam-compound-leader-su-yuanmiao-extradited-us-face-federal-charges",
-      "published": "Tue, 22 Dec 2026 16:41:18 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 6,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Eisenkot in Catch-22 on use of force, beholden to Arab minority to stay in power, pro-Israel leader says",
       "description": "Zionist Organization of America national president Morton Klein says Israeli Prime Minister Gadi Eisenkot's reliance on Arab parties ties his hands on Iran ahead of his meeting with President Donald Trump.",
       "url": "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
@@ -1982,20 +2002,6 @@
       "severity_score": 5,
       "severity_level": "Medium",
       "is_ticker": false
-    },
-    {
-      "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-      "description": "Ukrainian President Volodymyr Zelenskyy says that Ukraine has successfully used its homemade FP-7 ballistic missile to hit a Russian military target",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
-      "published": "Tue, 22 Dec 2026 09:40:56 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile"
     },
     {
       "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
@@ -2230,6 +2236,20 @@
       "is_ticker": false
     },
     {
+      "title": "Bomb kills a marine and wounds a second outside a southern Philippines church",
+      "description": "An improvised bomb has exploded outside a Catholic church in a southern Philippine city",
+      "url": "https://abcnews.com/International/wireStory/bomb-kills-marine-wounds-southern-philippines-church-139140648",
+      "published": "Wed, 23 Dec 2026 02:38:51 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Bomb kills a marine and wounds a second outside a southern Philippines church"
+    },
+    {
       "title": "NYPD Christmas tree and menorah abruptly removed from office, then replaced: ‘A mistake’",
       "description": "The NYPD says a Christmas tree and menorah removed from a New York City transit command days before Christmas were a mistake and have been restored.",
       "url": "https://www.foxnews.com/us/nypd-christmas-tree-menorah-abruptly-removed-office-replaced-a-mistake",
@@ -2279,6 +2299,17 @@
       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 22:17:03 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
+      "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "description": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+      "published": "Wed, 23 Dec 2026 23:08:24 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
@@ -2615,43 +2646,10 @@
       "is_ticker": false
     },
     {
-      "title": "Thousands cheer as sun rises over Stonehenge, marks return of longer daylight hours",
-      "description": "Thousands of people have flocked to Stonehenge to watch the sunrise and celebrate the end of the longest night of the year",
-      "url": "https://abcnews.com/International/wireStory/thousands-cheer-sun-rises-stonehenge-marks-return-longer-139119165",
-      "published": "Tue, 22 Dec 2026 09:26:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Philippine Congress swiftly confirms Sotto as new VP after expelling Duterte",
-      "description": "The Philippine Senate and House of Representatives have confirmed President Ferdinand Marcos Jr.’s vice presidential nominee",
-      "url": "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263",
-      "published": "Wed, 23 Dec 2026 02:54:20 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Guinea-Bissau's transitional president pardons officers convicted of 2022 coup attempt",
       "description": "Transitional president of Guinea-Bissau on Wednesday has pardoned seven military officers convicted for 2022 coup attempt, according to a decree seen by the Associated Press",
       "url": "https://abcnews.com/International/wireStory/guinea-bissaus-transitional-president-pardons-officers-convicted-2022-139156177",
       "published": "Wed, 23 Dec 2026 17:56:53 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
-      "description": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries",
-      "url": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632",
-      "published": "Tue, 22 Dec 2026 04:46:14 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2670,10 +2668,10 @@
       "is_ticker": false
     },
     {
-      "title": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands",
-      "description": "Ecuador’s armed forces have intercepted a large cocaine shipment off the Galapagos Islands, arresting 13 suspects and seizing a fishing boat",
-      "url": "https://abcnews.com/International/wireStory/ecuadors-military-seizes-fishing-boat-2-tons-cocaine-139131278",
-      "published": "Tue, 22 Dec 2026 18:21:00 -0500",
+      "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
+      "description": "Police say at least nine suspected illegal miners were found dead with gunshot wounds near Johannesburg",
+      "url": "https://abcnews.com/International/wireStory/south-african-police-9-suspected-illegal-miners-shot-139144601",
+      "published": "Wed, 23 Dec 2026 08:46:17 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2692,10 +2690,10 @@
       "is_ticker": false
     },
     {
-      "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
-      "description": "Police say at least nine suspected illegal miners were found dead with gunshot wounds near Johannesburg",
-      "url": "https://abcnews.com/International/wireStory/south-african-police-9-suspected-illegal-miners-shot-139144601",
-      "published": "Wed, 23 Dec 2026 08:46:17 -0500",
+      "title": "Philippine Congress swiftly confirms Sotto as new VP after expelling Duterte",
+      "description": "The Philippine Senate and House of Representatives have confirmed President Ferdinand Marcos Jr.’s vice presidential nominee",
+      "url": "https://abcnews.com/International/wireStory/philippine-congress-swiftly-confirms-sotto-new-vice-president-139141263",
+      "published": "Wed, 23 Dec 2026 02:54:20 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2703,15 +2701,29 @@
       "is_ticker": false
     },
     {
-      "title": "Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great",
-      "description": "Archaeologists in northern Greece have uncovered a stunning mid-fourth-century B.C. mosaic at the site where Aristotle is believed to have taught Alexander the Great",
-      "url": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099",
-      "published": "Tue, 22 Dec 2026 09:26:27 -0500",
+      "title": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands",
+      "description": "Ecuador’s armed forces have intercepted a large cocaine shipment off the Galapagos Islands, arresting 13 suspects and seizing a fishing boat",
+      "url": "https://abcnews.com/International/wireStory/ecuadors-military-seizes-fishing-boat-2-tons-cocaine-139131278",
+      "published": "Tue, 22 Dec 2026 18:21:00 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
+    },
+    {
+      "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+      "description": "A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children",
+      "url": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392",
+      "published": "Wed, 23 Dec 2026 02:38:19 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Landslide kills at least 23 in Peru as El Niño brings heavy rains"
     },
     {
       "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
