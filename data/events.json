@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T15:35:22.951404Z",
+  "last_updated": "2026-12-25T16:10:48.390839Z",
   "event_count": 241,
   "events": [
     {
@@ -485,17 +485,6 @@
       "ticker_label": "🚨 Panama police arrest 6 suspects in ‘execution’ of 2 American women on cacao farm"
     },
     {
-      "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
-      "description": "U.S. intelligence reportedly linked Russia to a deadly explosion at Serbia's Prva Iskra TNT factory that killed up to 20 people in December.",
-      "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
-      "published": "Tue, 22 Dec 2026 16:35:53 -0500",
-      "source": "Fox News World",
-      "type": "rss",
-      "severity_score": 20,
-      "severity_level": "Critical",
-      "is_ticker": false
-    },
-    {
       "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
       "description": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
       "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
@@ -642,20 +631,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
-    },
-    {
-      "title": "Wretched weather in US sparks holiday travel chaos",
-      "description": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday, after heavy rain, snow and winds caused flight disruptions across the country. About 239,000 customers, mainly on the East Coast, had lost power as of 05:20 EST (10:00 GMT), according to Poweroutage.us.",
-      "url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
-      "published": "Fri, 25 Dec 2026 10:09:40 GMT",
-      "source": "France24",
-      "type": "rss",
-      "severity_score": 17,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ Wretched weather in US sparks holiday travel chaos"
     },
     {
       "title": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
@@ -997,6 +972,17 @@
       "ticker_label": "🪖 Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides"
     },
     {
+      "title": "Mykonos celebrates the enduring legacy of Petros the Pelican",
+      "description": "For about 70 years, Petros the Pelican and his namesakes have been the beloved mascots of Mykonos as the Greek island transformed from a quiet fishing port into an international tourist destination",
+      "url": "https://abcnews.com/International/wireStory/mykonos-celebrates-enduring-legacy-petros-pelican-famous-resident-139113313",
+      "published": "Tue, 22 Dec 2026 01:19:13 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Delta plane slides off runway in snowy Minneapolis-St Paul",
       "description": "A Delta Air Lines plane carrying 190 passengers slid off the runway on Thursday amid snowy conditions at Minneapolis-Saint Paul International Airport.",
       "url": "https://www.foxnews.com/us/delta-plane-slides-off-runway-snowy-minneapolis-st-paul",
@@ -1114,6 +1100,20 @@
       "severity_score": 13,
       "severity_level": "High",
       "is_ticker": false
+    },
+    {
+      "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
+      "description": "A powerful winter storm threatened to disrupt holiday celebrations in the United States after heavy rain, snow and winds caused more than 700 flight cancellations so far on Friday. Some 239,000 households lost power on Christmas Day, mainly on the East Coast.",
+      "url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
+      "published": "Fri, 25 Dec 2026 10:09:40 GMT",
+      "source": "France24",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos"
     },
     {
       "title": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
@@ -1472,7 +1472,7 @@
     },
     {
       "title": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
-      "description": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women that inspired the world.",
+      "description": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women who inspired the world.",
       "url": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
       "published": "Fri, 25 Dec 2026 12:50:00 GMT",
       "source": "France24",
@@ -1516,6 +1516,20 @@
       "severity_score": 9,
       "severity_level": "Medium",
       "is_ticker": false
+    },
+    {
+      "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+      "description": "Volodymyr Zelenskyy says Russia used drones, artillery and firearms along the line of contact as the U.S.-brokered Christmas ceasefire appeared to unravel.",
+      "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+      "published": "Fri, 25 Dec 2026 10:27:46 -0500",
+      "source": "Fox News World",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire"
     },
     {
       "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
@@ -1649,6 +1663,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Trump refuses to rule out military action against Cuba"
+    },
+    {
+      "title": "Japan defense minister admits communication failures as army death scandal widens",
+      "description": "Japan's defense minister has acknowledged failures in communication over a widening army scandal",
+      "url": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
+      "published": "Fri, 25 Dec 2026 10:48:26 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
     },
     {
       "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
@@ -1862,9 +1887,9 @@
     },
     {
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "description": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "description": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others are cancelled so far.",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 13:26:26 GMT",
+      "published": "Fri, 25 Dec 2026 16:07:43 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 5,
@@ -2023,20 +2048,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it"
-    },
-    {
-      "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-      "description": "Ukrainian President Volodymyr Zelenskyy says that Ukraine has successfully used its homemade FP-7 ballistic missile to hit a Russian military target",
-      "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
-      "published": "Tue, 22 Dec 2026 09:40:56 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile"
     },
     {
       "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
@@ -2584,6 +2595,17 @@
       "is_ticker": false
     },
     {
+      "title": "Steinmeier: German democracy 'stronger than some believe'",
+      "description": "In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is \"stronger\" than some might think.",
+      "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 25 Dec 2026 15:42:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Finland downed suspected Russian cruise missile, Stubb says",
       "description": "The Finnish president said the incident didn't seem to be deliberate. NATO's chief said the alliance would continue strengthening its defenses on its eastern flank.",
       "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-xml-mrss",
@@ -2610,17 +2632,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Georgia's surrogacy industry is booming, but at what cost?"
-    },
-    {
-      "title": "Many times, many ways: How cosmopolitan Berlin says 'Merry Christmas'",
-      "description": "Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen languages. One church has to find time for 37 Christmas baptisms and a concert.",
-      "url": "https://www.dw.com/en/many-times-many-ways-how-cosmopolitan-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 24 Dec 2026 18:17:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
     },
     {
       "title": "Why are Iran's top universities slipping in the rankings?",
@@ -2759,17 +2770,6 @@
       "ticker_category": "terrorism",
       "ticker_emoji": "💥",
       "ticker_label": "💥 Bomb kills 10 people at a funeral gathering in northwestern Pakistan"
-    },
-    {
-      "title": "Thousands cheer as sun rises over Stonehenge, marks return of longer daylight hours",
-      "description": "Thousands of people have flocked to Stonehenge to watch the sunrise and celebrate the end of the longest night of the year",
-      "url": "https://abcnews.com/International/wireStory/thousands-cheer-sun-rises-stonehenge-marks-return-longer-139119165",
-      "published": "Tue, 22 Dec 2026 09:26:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
     },
     {
       "title": "Philippine Congress swiftly confirms Sotto as new VP after expelling Duterte",
