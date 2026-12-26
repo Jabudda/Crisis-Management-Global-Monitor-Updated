@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T11:35:23.235582Z",
+  "last_updated": "2026-12-26T12:12:40.267146Z",
   "event_count": 241,
   "events": [
     {
@@ -396,15 +396,29 @@
       "ticker_label": "🌪️ At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
     },
     {
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "description": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 05:23:39 GMT",
+      "published": "Sat, 26 Dec 2026 12:10:29 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 22,
       "severity_level": "Critical",
       "is_ticker": false
+    },
+    {
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "description": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 11:35:49 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 22,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Ebola death toll surpasses 7,000 in DR Congo"
     },
     {
       "title": "At least 14 people killed in retirement home fire in southern Brazil",
@@ -533,7 +547,7 @@
     },
     {
       "title": "Fire at retirement home in Brazil leaves several dead",
-      "description": "At least 13 people were killed and others injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.",
+      "description": "At least 14 people were killed and several others were injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.",
       "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 26 Dec 2026 08:00:00 GMT",
       "source": "Deutsche Welle",
@@ -652,9 +666,9 @@
       "ticker_label": "💥 Singapore police fatally shoot bus driver after expressway rampage injures 21 people"
     },
     {
-      "title": "Congo: Ebola outbreak death toll tops 7,000",
+      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
       "description": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
-      "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Sat, 26 Dec 2026 10:48:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
@@ -663,7 +677,7 @@
       "is_ticker": true,
       "ticker_category": "mass_casualty",
       "ticker_emoji": "🚑",
-      "ticker_label": "🚑 Congo: Ebola outbreak death toll tops 7,000"
+      "ticker_label": "🚑 DR Congo: Ebola outbreak death toll tops 7,000"
     },
     {
       "title": "US warship spotted off Cuban coast",
@@ -925,6 +939,17 @@
       "is_ticker": false
     },
     {
+      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+      "description": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 11:50:13 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 14,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
       "description": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
@@ -944,17 +969,6 @@
       "url": "https://www.cnn.com/travel/article/couple-turned-abandoned-japanese-home-into-guest-house/index.html",
       "published": "Mon, 10 Apr 2023 12:22:59 GMT",
       "source": "CNN World",
-      "type": "rss",
-      "severity_score": 14,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-      "description": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”. Continue reading...",
-      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "published": "Tue, 22 Dec 2026 05:00:56 GMT",
-      "source": "The Guardian World",
       "type": "rss",
       "severity_score": 14,
       "severity_level": "High",
@@ -1138,25 +1152,22 @@
       "is_ticker": false
     },
     {
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "description": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "published": "Sat, 26 Dec 2026 05:16:38 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 12,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 US warship spotted near Cuba as military tensions escalate"
-    },
-    {
       "title": "China hopes boosting childcare will address looming demographic crisis",
       "description": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on. The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthrate, though such institutions are still fairly rare. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
       "published": "Sat, 26 Dec 2026 10:00:18 GMT",
       "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "description": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "published": "Sat, 26 Dec 2026 06:32:03 -0500",
+      "source": "NPR World News",
       "type": "rss",
       "severity_score": 12,
       "severity_level": "High",
@@ -1267,6 +1278,20 @@
       "severity_score": 11,
       "severity_level": "High",
       "is_ticker": false
+    },
+    {
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "description": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "published": "Sat, 26 Dec 2026 12:00:22 GMT",
+      "source": "The Guardian World",
+      "type": "rss",
+      "severity_score": 11,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "terrorism",
+      "ticker_emoji": "💥",
+      "ticker_label": "💥 Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election"
     },
     {
       "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
@@ -1760,6 +1785,17 @@
       "ticker_label": "🪖 Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN"
     },
     {
+      "title": "Bigfoot researchers split over federal files that leave trail of questions in hunt for answers",
+      "description": "Matt Moneymaker says the U.S. Forest Service's three Bigfoot files reveal how little the government has documented, from Oregon tracks to Montana reports.",
+      "url": "https://www.foxnews.com/us/bigfoot-researchers-split-federal-files-leave-trail-questions-hunt-answers",
+      "published": "Sat, 26 Dec 2026 07:00:31 -0500",
+      "source": "Fox News US",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
       "description": "Police say a Virginia doctor was shot and beaten with a small sledgehammer outside Reston Hospital before fighting back and tackling his alleged attacker.",
       "url": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
@@ -2003,6 +2039,17 @@
       "is_ticker": false
     },
     {
+      "title": "India’s women Gen Z protesters fighting for change",
+      "description": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
+      "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+      "published": "Sat, 26 Dec 2026 11:30:00 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
       "description": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
       "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
@@ -2238,17 +2285,6 @@
       "is_ticker": false
     },
     {
-      "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-      "description": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-      "published": "Thu, 24 Dec 2026 04:46:32 -0500",
-      "source": "NPR World News",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
       "description": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
       "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
@@ -2443,28 +2479,6 @@
       "description": "The Lebanese political system could once again be in a period of transition, analysts say.",
       "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
       "published": "Sat, 26 Dec 2026 06:09:11 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-      "description": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-      "published": "Sat, 26 Dec 2026 05:47:52 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
-      "description": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-      "published": "Sat, 26 Dec 2026 05:32:04 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2884,17 +2898,6 @@
       "description": "Alex Baber says Bill McReynolds, the Ramseys' \"Santa Claus,\" initially intrigued him as a suspect in JonBenét Ramsey's murder, but DNA ruled him out.",
       "url": "https://www.foxnews.com/us/michael-ruiz-jonbenet-ramsey-santa-bill-interesting-suspect-investigator-says",
       "published": "Fri, 25 Dec 2026 06:00:15 -0500",
-      "source": "Fox News US",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Luigi Mangione made bizarre stop at private airport after CEO assassination, former NYPD official reveals",
-      "description": "Former NYPD Chief John Chell says Luigi Mangione took a cab to a private airport with no plane ticket while fleeing after killing Brian Thompson.",
-      "url": "https://www.foxnews.com/us/luigi-mangione-bizarre-stop-private-airport-ceo-assassination-former-nypd-official-reveals",
-      "published": "Thu, 24 Dec 2026 06:00:29 -0500",
       "source": "Fox News US",
       "type": "rss",
       "severity_score": 1,
