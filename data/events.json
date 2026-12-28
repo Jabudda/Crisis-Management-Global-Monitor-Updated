@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T22:10:02.445008Z",
+  "last_updated": "2026-12-28T22:37:08.672901Z",
   "event_count": 240,
   "events": [
     {
@@ -113,20 +113,6 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks"
-    },
-    {
-      "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
-      "description": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern",
-      "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
-      "published": "Sun, 27 Dec 2026 17:58:14 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 38,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region"
     },
     {
       "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
@@ -495,6 +481,20 @@
       "ticker_label": "🪖 UN envoy urges stronger protection for children caught in armed conflict"
     },
     {
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "description": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "published": "Mon, 28 Dec 2026 21:59:32 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 22,
+      "severity_level": "Critical",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 75,000 Palestinians killed in Israel’s genocidal war on Gaza"
+    },
+    {
       "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
       "description": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
       "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
@@ -712,6 +712,20 @@
       "is_ticker": false
     },
     {
+      "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+      "description": "Russian attacks across Ukraine have killed 10 people",
+      "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
+      "published": "Sun, 27 Dec 2026 10:38:25 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 Drone that crashed in southeastern Poland was likely Russian, Polish minister says"
+    },
+    {
       "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
       "description": "There have been 7,066 deaths since the outbreak was declared in May.",
       "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
@@ -801,10 +815,10 @@
       "is_ticker": false
     },
     {
-      "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
-      "description": "Gunmen have killed at least 18 people in Nigeria's northwestern Zamfara state",
-      "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484",
-      "published": "Mon, 28 Dec 2026 15:40:28 -0500",
+      "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+      "description": "Gunmen have killed at least eight people, including four security force members, at a market in Mozambique's Cabo Delgado province",
+      "url": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
+      "published": "Mon, 28 Dec 2026 10:54:21 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 18,
@@ -812,10 +826,10 @@
       "is_ticker": false
     },
     {
-      "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-      "description": "Gunmen have killed at least eight people, including four security force members, at a market in Mozambique's Cabo Delgado province",
-      "url": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
-      "published": "Mon, 28 Dec 2026 10:54:21 -0500",
+      "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
+      "description": "Gunmen have killed at least 18 people in Nigeria's northwestern Zamfara state",
+      "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484",
+      "published": "Mon, 28 Dec 2026 15:40:28 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 18,
@@ -968,17 +982,6 @@
       "ticker_label": "🪖 A happy memory turned into an obituary: The wedding photos of Gaza"
     },
     {
-      "title": "US Congress reacts to Trump’s military attack on Cuba",
-      "description": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
-      "published": "Mon, 28 Dec 2026 16:39:37 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "US-Cuba: A history of tensions between two neighbours",
       "description": "Cuba-US diplomatic relations have been marked by tension and animosity for much of the past three-quarters of a century. The two neighbours are separated by just 90 miles (around 145 kilometres) at their closest point, but have never officially been at war with one another. Their relationship, however, has repeatedly brought them close to conflict. Solange Mougin looks back at decades of tensions between Washington and Havana.",
       "url": "https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours",
@@ -1021,17 +1024,6 @@
       "ticker_label": "🪖 US-Cuba: Marco Rubio's relationship with the island"
     },
     {
-      "title": "What to know about how new US chip export curbs would impact China and the world",
-      "description": "The U.S. is poised to introduce sweeping controls on exports of computer chips, drawing protests from Beijing and raising concerns across Europe and Asia",
-      "url": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
-      "published": "Mon, 28 Dec 2026 11:18:27 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "Japan executes 2 death row inmates including 2016 care home killer",
       "description": "Japan has executed two death row inmates, including Satoshi Uematsu, who killed 19 disabled people in 2016",
       "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
@@ -1044,6 +1036,17 @@
       "ticker_category": "mass_casualty",
       "ticker_emoji": "🚑",
       "ticker_label": "🚑 Japan executes 2 death row inmates including 2016 care home killer"
+    },
+    {
+      "title": "What to know about how new US chip export curbs would impact China and the world",
+      "description": "The U.S. is poised to introduce sweeping controls on exports of computer chips, drawing protests from Beijing and raising concerns across Europe and Asia",
+      "url": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
+      "published": "Mon, 28 Dec 2026 11:18:27 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": false
     },
     {
       "title": "Woman traveling home for Christmas killed by police officer in mysterious encounter as family left outraged",
@@ -1151,10 +1154,10 @@
       "is_ticker": false
     },
     {
-      "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-      "description": "A stampede in Yaoundé, Cameroon, ahead of a concert by French rapper Tiakola has left at least 21 people dead",
-      "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
-      "published": "Mon, 28 Dec 2026 08:44:45 -0500",
+      "title": "Fire in a town in Japan's Hokkaido leaves at least two dead",
+      "description": "Authorities say a fire broke out in a town on Japan’s northern main island of Hokkaido, leaving two people dead and three missing",
+      "url": "https://abcnews.com/International/wireStory/fire-town-japans-hokkaido-leaves-dead-missing-139192447",
+      "published": "Sun, 27 Dec 2026 01:26:33 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 13,
@@ -1657,6 +1660,20 @@
       "is_ticker": false
     },
     {
+      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+      "description": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+      "published": "Mon, 28 Dec 2026 21:57:04 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Five key takeaways from Donald Trump’s speech about the US strikes in Cuba"
+    },
+    {
       "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
       "description": "Ousted prime minister seeks to return despite facing death sentence at home.",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
@@ -2036,6 +2053,17 @@
       "ticker_label": "🪖 Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland"
     },
     {
+      "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+      "description": "The student movement in Serbia has declared victory for its candidate Radomir Saicic in the country's presidential election",
+      "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
+      "published": "Mon, 28 Dec 2026 03:26:14 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
@@ -2165,6 +2193,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 🔴 Follow live: Trump holds press conference after US military strikes on Havana"
+    },
+    {
+      "title": "Helicopter crash on a Nepal mountain kills all 4 aboard",
+      "description": "A helicopter has crashed on a mountain in Nepal, killing all four people on board",
+      "url": "https://abcnews.com/International/wireStory/helicopter-crash-nepal-mountain-kills-4-aboard-139193193",
+      "published": "Sun, 27 Dec 2026 10:38:19 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
     },
     {
       "title": "Trump launches ‘precision strike’ in Cuba and more top headlines",
@@ -2473,17 +2512,6 @@
       "is_ticker": false
     },
     {
-      "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-      "description": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
-      "published": "Mon, 28 Dec 2026 16:45:53 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Markets digest bank earnings after recent turmoil",
       "description": "No description available.",
       "url": "https://www.cnn.com/business/live-news/stock-market-bank-earnings/index.html",
@@ -2785,21 +2813,10 @@
       "ticker_label": "🪖 Putin confirms Russian missile crossed into Finland, calls it 'unintentional'"
     },
     {
-      "title": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election",
-      "description": "Thailand’s Supreme Court has suspended 25 sitting senators over alleged rigging in the 2024 Senate election",
-      "url": "https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072",
-      "published": "Mon, 28 Dec 2026 11:26:24 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Japan’s education minister resigns over fundraising scandal",
-      "description": "Japan’s education minister has resigned after months of scrutiny over a political fundraising scandal",
-      "url": "https://abcnews.com/International/wireStory/japans-education-minister-resigns-fundraising-scandal-blow-takaichi-139207294",
-      "published": "Mon, 28 Dec 2026 09:50:30 -0500",
+      "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+      "description": "The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir",
+      "url": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720",
+      "published": "Sun, 27 Dec 2026 10:30:30 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2818,32 +2835,21 @@
       "is_ticker": false
     },
     {
+      "title": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election",
+      "description": "Thailand’s Supreme Court has suspended 25 sitting senators over alleged rigging in the 2024 Senate election",
+      "url": "https://abcnews.com/International/wireStory/thailands-supreme-court-suspends-25-senators-alleged-vote-139214072",
+      "published": "Mon, 28 Dec 2026 11:26:24 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
       "description": "U.S.-Cuba relations have been complex since the 1950s",
       "url": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
       "published": "Mon, 28 Dec 2026 13:17:48 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Marzipan pigs are a New Year's tradition in Germany, bringing good luck for 2027",
-      "description": "Across Germany as New Year’s Eve approaches, marzipan pigs will be exchanged between friends and family to bring luck in 2027",
-      "url": "https://abcnews.com/International/wireStory/marzipan-pigs-new-years-tradition-germany-bringing-good-139204460",
-      "published": "Mon, 28 Dec 2026 03:44:20 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
-      "description": "The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir",
-      "url": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720",
-      "published": "Sun, 27 Dec 2026 10:30:30 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
