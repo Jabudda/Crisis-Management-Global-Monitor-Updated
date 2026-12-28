@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T02:15:25.665829Z",
+  "last_updated": "2026-12-28T02:36:52.726651Z",
   "event_count": 240,
   "events": [
     {
@@ -393,17 +393,6 @@
       "ticker_label": "🪖 US lawmakers warn against military action in Cuba as fears of attack grow"
     },
     {
-      "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-      "description": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-      "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
-      "published": "Fri, 25 Dec 2026 07:14:08 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 22,
-      "severity_level": "Critical",
-      "is_ticker": false
-    },
-    {
       "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
       "description": "Boko Haram has killed 56 Chadian soldiers and wounded 145 others in a deadly attack",
       "url": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
@@ -497,6 +486,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
+    },
+    {
+      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "description": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+      "published": "Mon, 28 Dec 2026 01:52:16 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 20,
+      "severity_level": "Critical",
+      "is_ticker": false
     },
     {
       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
@@ -630,6 +630,17 @@
       "ticker_label": "🚑 Voting underway in Serbia"
     },
     {
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "description": "There have been 7,066 deaths since the outbreak was declared in May.",
+      "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+      "published": "Sun, 27 Dec 2026 13:42:18 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
       "description": "Russian attacks across Ukraine have killed 10 people",
       "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
@@ -644,15 +655,18 @@
       "ticker_label": "🚑 Drone that crashed in southeastern Poland was likely Russian, Polish minister says"
     },
     {
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "description": "There have been 7,066 deaths since the outbreak was declared in May.",
-      "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
-      "published": "Sun, 27 Dec 2026 13:42:18 -0500",
+      "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+      "description": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities",
+      "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+      "published": "Sat, 26 Dec 2026 07:11:00 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach"
     },
     {
       "title": "War-torn Sudan launches polio vaccine drive in 12 states",
@@ -833,17 +847,6 @@
       "is_ticker": false
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 15:19:58 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 15,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
       "description": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
       "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
@@ -958,11 +961,11 @@
       "is_ticker": false
     },
     {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 21:55:31 GMT",
-      "source": "BBC News",
+      "title": "Three explosions in Beirut’s southern suburbs",
+      "description": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+      "published": "Mon, 28 Dec 2026 02:16:37 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 13,
       "severity_level": "High",
@@ -1199,6 +1202,20 @@
       "ticker_label": "🚑 Fire in a Brazilian retirement home kills 14 people"
     },
     {
+      "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+      "description": "Congo's Ebola outbreak has claimed over 7,000 lives",
+      "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+      "published": "Sat, 26 Dec 2026 07:10:38 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 Death toll in Congo's Ebola outbreak surpasses 7,000 people"
+    },
+    {
       "title": "Yemen: Women forced into roadside births amid funding cuts",
       "description": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
@@ -1377,6 +1394,20 @@
       "ticker_label": "🪖 UK city council tells Christmas markets not to be too Christian: report"
     },
     {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 23:05:52 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 10,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+    },
+    {
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
       "description": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time. Continue reading...",
       "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
@@ -1436,6 +1467,17 @@
       "ticker_category": "war",
       "ticker_emoji": "🪖",
       "ticker_label": "🪖 Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns"
+    },
+    {
+      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+      "description": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "published": "Mon, 28 Dec 2026 02:04:35 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": false
     },
     {
       "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
@@ -1527,6 +1569,20 @@
       "ticker_label": "🪖 Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire"
     },
     {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 22:57:46 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 8,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Trump says he will not sign bill that puts tight limits on AI chip exports"
+    },
+    {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
@@ -1538,10 +1594,10 @@
       "is_ticker": false
     },
     {
-      "title": "Third Christmas stampede in Nigeria kills 12",
-      "description": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-      "published": "Mon, 28 Dec 2026 01:29:16 +0000",
+      "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+      "description": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+      "published": "Mon, 28 Dec 2026 02:00:39 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
@@ -1549,10 +1605,10 @@
       "is_ticker": false
     },
     {
-      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "description": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "published": "Sun, 27 Dec 2026 18:04:36 +0000",
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "description": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+      "published": "Mon, 28 Dec 2026 01:29:16 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 8,
@@ -1668,17 +1724,6 @@
       "is_ticker": false
     },
     {
-      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-      "description": "Pakistan has stopped Al Jazeera from operating its office in the country, citing regulatory issues",
-      "url": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
-      "published": "Fri, 25 Dec 2026 16:23:31 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
       "description": "At least 20 women have been killed in a stampede in Bauchi, Nigeria, during a food distribution event",
       "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
@@ -1690,10 +1735,10 @@
       "is_ticker": false
     },
     {
-      "title": "Japan defense minister admits communication failures as army death scandal widens",
-      "description": "Japan's defense minister has acknowledged failures in communication over a widening army scandal",
-      "url": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
-      "published": "Fri, 25 Dec 2026 10:48:26 -0500",
+      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+      "description": "Pakistan has stopped Al Jazeera from operating its office in the country, citing regulatory issues",
+      "url": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
+      "published": "Fri, 25 Dec 2026 16:23:31 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -1903,6 +1948,17 @@
       "is_ticker": false
     },
     {
+      "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
+      "description": "Scarlet-clad riders on horseback have pursued packs of hounds at scores of Boxing Day fox hunts across the U.K. Participants say the centuries-old sport is a cherished countryside tradition and an economic lifeline for rural communities",
+      "url": "https://abcnews.com/International/wireStory/fox-hunts-contentious-post-christmas-tradition-britain-139187838",
+      "published": "Sat, 26 Dec 2026 11:50:29 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
@@ -1979,17 +2035,6 @@
       "description": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
       "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
       "published": "Sun, 27 Dec 2026 20:45:19 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
-      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-      "description": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-      "published": "Sun, 27 Dec 2026 18:46:51 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
@@ -2182,6 +2227,17 @@
       "is_ticker": false
     },
     {
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "description": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 01:13:42 GMT",
+      "source": "BBC News",
+      "type": "rss",
+      "severity_score": 2,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "Big-box stores could help slash emissions and save millions by putting solar panels on roofs. Why aren't more of them doing it?",
       "description": "As the US attempts to wean itself off its heavy reliance on fossil fuels and shift to cleaner energy sources, many experts are eyeing a promising solution: your neighborhood big-box stores and shopping malls.",
       "url": "https://www.cnn.com/2022/03/20/us/solar-power-on-big-box-store-rooftops-climate/index.html",
@@ -2284,20 +2340,6 @@
       "is_ticker": false
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 20:45:16 GMT",
-      "source": "BBC News",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "terrorism",
-      "ticker_emoji": "💥",
-      "ticker_label": "💥 Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
-    },
-    {
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
@@ -2379,28 +2421,6 @@
       "description": "He has pledged to end their activities within six months.",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
       "published": "Sun, 27 Dec 2026 19:53:49 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "description": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "published": "Sun, 27 Dec 2026 19:20:39 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-      "description": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-      "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-      "published": "Sun, 27 Dec 2026 19:04:23 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
@@ -2741,10 +2761,10 @@
       "is_ticker": false
     },
     {
-      "title": "Polls close in Serbia's presidential election as students remove parts of Vucic's power structure",
-      "description": "Polls closed in Serbia's early presidential election, a vote seen as important for the student movement that recently toppled Aleksandar Vucic's government after 14 years",
-      "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
-      "published": "Sun, 27 Dec 2026 14:14:14 -0500",
+      "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+      "description": "The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir",
+      "url": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720",
+      "published": "Sun, 27 Dec 2026 10:30:30 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2752,10 +2772,10 @@
       "is_ticker": false
     },
     {
-      "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
-      "description": "The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir",
-      "url": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720",
-      "published": "Sun, 27 Dec 2026 10:30:30 -0500",
+      "title": "Polls close in Serbia's presidential election as students remove parts of Vucic's power structure",
+      "description": "Polls closed in Serbia's early presidential election, a vote seen as important for the student movement that recently toppled Aleksandar Vucic's government after 14 years",
+      "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
+      "published": "Sun, 27 Dec 2026 14:14:14 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2772,20 +2792,6 @@
       "severity_score": 1,
       "severity_level": "Low",
       "is_ticker": false
-    },
-    {
-      "title": "Finnish president says downed object was likely a Russian cruise missile",
-      "description": "Finnish President Alexander Stubb says the object shot down in Finland’s airspace is “highly likely” a Russian cruise missile carrying explosives",
-      "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
-      "published": "Fri, 25 Dec 2026 07:12:56 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Finnish president says downed object was likely a Russian cruise missile"
     },
     {
       "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
