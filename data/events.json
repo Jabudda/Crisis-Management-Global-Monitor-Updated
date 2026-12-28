@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T06:50:35.362686Z",
+  "last_updated": "2026-12-28T07:13:10.541262Z",
   "event_count": 240,
   "events": [
     {
@@ -476,17 +476,6 @@
       "ticker_label": "🪖 US lawmakers warn against military action in Cuba as fears of attack grow"
     },
     {
-      "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-      "description": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-      "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
-      "published": "Fri, 25 Dec 2026 07:14:08 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 22,
-      "severity_level": "Critical",
-      "is_ticker": false
-    },
-    {
       "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
       "description": "Boko Haram has killed 56 Chadian soldiers and wounded 145 others in a deadly attack",
       "url": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
@@ -710,6 +699,17 @@
       "ticker_label": "🚑 Voting underway in Serbia"
     },
     {
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "description": "There have been 7,066 deaths since the outbreak was declared in May.",
+      "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+      "published": "Sun, 27 Dec 2026 13:42:18 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 19,
+      "severity_level": "High",
+      "is_ticker": false
+    },
+    {
       "title": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
       "description": "Russian attacks across Ukraine have killed 10 people",
       "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
@@ -724,15 +724,18 @@
       "ticker_label": "🚑 Drone that crashed in southeastern Poland was likely Russian, Polish minister says"
     },
     {
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "description": "There have been 7,066 deaths since the outbreak was declared in May.",
-      "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
-      "published": "Sun, 27 Dec 2026 13:42:18 -0500",
+      "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+      "description": "Russian missile strikes on Kyiv have killed one person and wounded over a dozen, according to Ukrainian authorities",
+      "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+      "published": "Sat, 26 Dec 2026 07:11:00 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High",
-      "is_ticker": false
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach"
     },
     {
       "title": "War-torn Sudan launches polio vaccine drive in 12 states",
@@ -1198,17 +1201,6 @@
       "is_ticker": false
     },
     {
-      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-      "description": "A stampede in southern Nigeria has killed at least 19 people",
-      "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
-      "published": "Fri, 25 Dec 2026 11:11:06 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 13,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
       "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
       "description": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
@@ -1329,6 +1321,34 @@
       "severity_score": 12,
       "severity_level": "High",
       "is_ticker": false
+    },
+    {
+      "title": "Fire in a Brazilian retirement home kills 14 people",
+      "description": "A fire in a retirement home in southern Brazil has killed 14 people",
+      "url": "https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393",
+      "published": "Sat, 26 Dec 2026 12:02:36 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 Fire in a Brazilian retirement home kills 14 people"
+    },
+    {
+      "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+      "description": "Congo's Ebola outbreak has claimed over 7,000 lives",
+      "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+      "published": "Sat, 26 Dec 2026 07:10:38 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 12,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "mass_casualty",
+      "ticker_emoji": "🚑",
+      "ticker_label": "🚑 Death toll in Congo's Ebola outbreak surpasses 7,000 people"
     },
     {
       "title": "Yemen: Women forced into roadside births amid funding cuts",
@@ -1648,7 +1668,7 @@
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 04:52:41 GMT",
+      "published": "Mon, 28 Dec 2026 07:07:03 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 8,
@@ -1797,17 +1817,6 @@
       "is_ticker": false
     },
     {
-      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-      "description": "Pakistan has stopped Al Jazeera from operating its office in the country, citing regulatory issues",
-      "url": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
-      "published": "Fri, 25 Dec 2026 16:23:31 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 8,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
       "description": "At least 20 women have been killed in a stampede in Bauchi, Nigeria, during a food distribution event",
       "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
@@ -1819,10 +1828,10 @@
       "is_ticker": false
     },
     {
-      "title": "Japan defense minister admits communication failures as army death scandal widens",
-      "description": "Japan's defense minister has acknowledged failures in communication over a widening army scandal",
-      "url": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
-      "published": "Fri, 25 Dec 2026 10:48:26 -0500",
+      "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+      "description": "Pakistan has stopped Al Jazeera from operating its office in the country, citing regulatory issues",
+      "url": "https://abcnews.com/International/wireStory/pakistan-closes-al-jazeeras-islamabad-bureau-regulatory-issues-139181776",
+      "published": "Fri, 25 Dec 2026 16:23:31 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 8,
@@ -2043,6 +2052,17 @@
       "is_ticker": false
     },
     {
+      "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
+      "description": "Scarlet-clad riders on horseback have pursued packs of hounds at scores of Boxing Day fox hunts across the U.K. Participants say the centuries-old sport is a cherished countryside tradition and an economic lifeline for rural communities",
+      "url": "https://abcnews.com/International/wireStory/fox-hunts-contentious-post-christmas-tradition-britain-139187838",
+      "published": "Sat, 26 Dec 2026 11:50:29 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 6,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "description": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
@@ -2087,6 +2107,17 @@
       "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 07:58:57 GMT",
       "source": "BBC News",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
+      "title": "2026 was the year of protest; 2027 can be the year of solutions",
+      "description": "Governments can and must go beyond taxing the rich and investing in social services.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+      "published": "Mon, 28 Dec 2026 06:52:20 +0000",
+      "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 5,
       "severity_level": "Medium",
@@ -2255,17 +2286,6 @@
       "url": "https://www.cnn.com/style/article/playboy-the-conversation/index.html",
       "published": "Tue, 11 Apr 2023 07:10:28 GMT",
       "source": "CNN World",
-      "type": "rss",
-      "severity_score": 3,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-      "description": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
-      "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
-      "published": "Fri, 25 Dec 2026 16:23:10 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 3,
       "severity_level": "Low",
@@ -2444,17 +2464,6 @@
       "description": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
       "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
       "published": "Mon, 28 Dec 2026 00:09:28 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
-      "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
-      "description": "Dr Hussam Abu Safia enters his third year in Israeli detention without charge or trial.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
-      "published": "Sun, 27 Dec 2026 22:41:07 +0000",
       "source": "Al Jazeera",
       "type": "rss",
       "severity_score": 1,
