@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T16:10:10.102964Z",
+  "last_updated": "2027-01-01T16:35:22.994327Z",
   "event_count": 240,
   "events": [
     {
@@ -155,20 +155,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing"
-    },
-    {
-      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-      "description": "Search and rescue teams continue looking for 13 missing residents, official says.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 11:50:58 +0000",
-      "source": "Al Jazeera",
-      "type": "rss",
-      "severity_score": 35,
-      "severity_level": "Critical",
-      "is_ticker": true,
-      "ticker_category": "natural_disaster",
-      "ticker_emoji": "🌪️",
-      "ticker_label": "🌪️ At least 4 killed in flash flooding on Indonesia’s Sulawesi"
     },
     {
       "title": "Powerful storm batters California",
@@ -497,9 +483,9 @@
       "is_ticker": false
     },
     {
-      "title": "India news: Race to find 34 people missing under snow in Kashmir",
+      "title": "India news: Race to find dozens missing under snow in Kashmir",
       "description": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
-      "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-xml-mrss",
+      "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-xml-mrss",
       "published": "Fri, 1 Jan 2027 05:22:00 GMT",
       "source": "Deutsche Welle",
       "type": "rss",
@@ -662,7 +648,7 @@
     },
     {
       "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
-      "description": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before Havana airstrike, a letter to Congress has said.",
+      "description": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.",
       "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
       "published": "Fri, 01 Jan 2027 14:15:00 +0000",
       "source": "Sky News World",
@@ -744,17 +730,6 @@
       "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
       "published": "Fri, 01 Jan 2027 06:29:22 GMT",
       "source": "France24",
-      "type": "rss",
-      "severity_score": 19,
-      "severity_level": "High",
-      "is_ticker": false
-    },
-    {
-      "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
-      "description": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
-      "url": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268",
-      "published": "Thu, 31 Dec 2026 08:06:14 -0500",
-      "source": "ABC News International",
       "type": "rss",
       "severity_score": 19,
       "severity_level": "High",
@@ -1051,6 +1026,20 @@
       "ticker_label": "🪖 Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave"
     },
     {
+      "title": "Home security footage captures US strike on Cuba",
+      "description": "Security cameras at a gym captured the explosions in Havana Bay",
+      "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
+      "published": "Thu, 31 Dec 2026 13:46:23 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 15,
+      "severity_level": "High",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 Home security footage captures US strike on Cuba"
+    },
+    {
       "title": "Hungarian police to probe possible racist motive in fatal shooting of Roma girl",
       "description": "Prime Minister Péter Magyar says police will investigate potential racist motives behind the fatal shooting of a nine-year-old Roma girl in Hungary",
       "url": "https://abcnews.com/International/wireStory/hungarian-police-probe-racist-motive-fatal-shooting-9-139285524",
@@ -1065,10 +1054,10 @@
       "ticker_label": "🚨 Hungarian police to probe possible racist motive in fatal shooting of Roma girl"
     },
     {
-      "title": "Home security footage captures US strike on Cuba",
-      "description": "Security cameras at a gym captured the explosions in Havana Bay",
-      "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
-      "published": "Thu, 31 Dec 2026 13:46:23 -0500",
+      "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+      "description": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap, according to Russian state news agencies",
+      "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+      "published": "Wed, 30 Dec 2026 08:30:27 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 15,
@@ -1076,7 +1065,7 @@
       "is_ticker": true,
       "ticker_category": "war",
       "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Home security footage captures US strike on Cuba"
+      "ticker_label": "🪖 Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire"
     },
     {
       "title": "Afghanistan faces deepening humanitarian crisis in 2027",
@@ -1138,20 +1127,6 @@
       "severity_score": 14,
       "severity_level": "High",
       "is_ticker": false
-    },
-    {
-      "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
-      "description": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
-      "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 31 Dec 2026 10:23:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 14,
-      "severity_level": "High",
-      "is_ticker": true,
-      "ticker_category": "war",
-      "ticker_emoji": "🪖",
-      "ticker_label": "🪖 Iran 'loaded, locked' against any renewed US strikes: foreign minister"
     },
     {
       "title": "Six civilians killed in Ukraine truce",
@@ -1624,6 +1599,20 @@
       "ticker_label": "✈️ Dramatic video shows military plane slamming into buildings near Ecuador airport"
     },
     {
+      "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+      "description": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+      "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+      "published": "Fri, 01 Jan 2027 16:00:13 +0000",
+      "source": "Al Jazeera",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "natural_disaster",
+      "ticker_emoji": "🌪️",
+      "ticker_label": "🌪️ Franklin expedition wreck dives paused: What it means for the mystery"
+    },
+    {
       "title": "The surreal facades of America's strip clubs",
       "description": "Some people travel the world in search of adventure, while others seek out natural wonders, cultural landmarks or culinary experiences. But French photographer François Prost was looking for something altogether different during his recent road trip across America: strip clubs.",
       "url": "https://www.cnn.com/style/article/francois-prost-gentlemens-club/index.html",
@@ -1693,6 +1682,17 @@
       "ticker_label": "💥 India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir"
     },
     {
+      "title": "Pope Leo calls for peace and salvation in New Year's message",
+      "description": "The first US pope said neither \"the worship of power\" nor accelerating technological progress can guarantee the salvation the world needs. He added that \"the thirst for peace and freedom is growing.\"",
+      "url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 1 Jan 2027 16:24:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "New Year's Eve: How the world ushered in 2027",
       "description": "From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe.",
       "url": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-xml-mrss",
@@ -1748,17 +1748,6 @@
       "is_ticker": false
     },
     {
-      "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-      "description": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
-      "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
-      "published": "Fri, 01 Jan 2027 08:30:24 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 9,
-      "severity_level": "Medium",
-      "is_ticker": false
-    },
-    {
       "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
       "description": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village",
       "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
@@ -1787,6 +1776,17 @@
       "ticker_label": "💥 At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir"
     },
     {
+      "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+      "description": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
+      "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+      "published": "Fri, 01 Jan 2027 08:30:24 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 9,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
       "description": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
@@ -1798,10 +1798,10 @@
       "is_ticker": false
     },
     {
-      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
       "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 15:39:51 GMT",
+      "published": "Fri, 01 Jan 2027 16:22:45 GMT",
       "source": "BBC News",
       "type": "rss",
       "severity_score": 8,
@@ -2109,6 +2109,20 @@
       "ticker_label": "🌪️ California storm disrupts New Year's plans. And, missed chances to investigate Epstein"
     },
     {
+      "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
+      "description": "Fear grips a former fishing village under the shadow of the Christ of Havana statue",
+      "url": "https://abcnews.com/International/wireStory/havana-neighborhood-doors-pocked-shrapnel-sleepless-night-after-139244923",
+      "published": "Wed, 30 Dec 2026 01:56:35 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 7,
+      "severity_level": "Medium",
+      "is_ticker": true,
+      "ticker_category": "war",
+      "ticker_emoji": "🪖",
+      "ticker_label": "🪖 In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike"
+    },
+    {
       "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -2206,6 +2220,17 @@
       "ticker_label": "🪖 Trump promises a 'free Cuba' at meeting of Latin American allies"
     },
     {
+      "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+      "description": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort",
+      "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
+      "published": "Fri, 01 Jan 2027 09:10:26 -0500",
+      "source": "ABC News International",
+      "type": "rss",
+      "severity_score": 5,
+      "severity_level": "Medium",
+      "is_ticker": false
+    },
+    {
       "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
       "description": "Storm Éric has swept into France, disrupting New Year’s Day travel with strong winds, heavy rain and snow",
       "url": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
@@ -2218,17 +2243,6 @@
       "ticker_category": "natural_disaster",
       "ticker_emoji": "🌪️",
       "ticker_label": "🌪️ Storm Éric slams France, snarling holiday travel with wind, rain and snow"
-    },
-    {
-      "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-      "description": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort",
-      "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-      "published": "Fri, 01 Jan 2027 09:10:26 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 5,
-      "severity_level": "Medium",
-      "is_ticker": false
     },
     {
       "title": "Florida woman and her parents found murdered in their home days after Christmas; police ask for help",
@@ -2422,17 +2436,6 @@
       "is_ticker": false
     },
     {
-      "title": "Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year's Eve festivities",
-      "description": "Rio de Janeiro is experiencing a severe heat wave, causing power cuts across the city as it prepares for New Year's Eve celebrations",
-      "url": "https://abcnews.com/International/wireStory/rio-de-janeiro-residents-face-scorching-heat-power-139270183",
-      "published": "Wed, 30 Dec 2026 18:24:39 -0500",
-      "source": "ABC News International",
-      "type": "rss",
-      "severity_score": 2,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Navy veteran dies nearly 2 years after alleged bus beatdown in another public transit killing in city",
       "description": "A North Carolina man faces a second-degree murder charge after Navy veteran James Markham Godfrey died two years after an alleged Charlotte bus assault.",
       "url": "https://www.foxnews.com/us/navy-veteran-dies-nearly-2-years-after-alleged-bus-beatdown-another-public-transit-killing-city",
@@ -2530,7 +2533,7 @@
       "is_ticker": false
     },
     {
-      "title": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+      "title": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
       "description": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
       "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
       "published": "Fri, 01 Jan 2027 13:46:44 +0000",
@@ -2709,6 +2712,17 @@
       "is_ticker": false
     },
     {
+      "title": "Europe's crucial elections: What to expect in 2027",
+      "description": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?",
+      "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-all-1573-xml-mrss",
+      "published": "Fri, 1 Jan 2027 16:14:00 GMT",
+      "source": "Deutsche Welle",
+      "type": "rss",
+      "severity_score": 1,
+      "severity_level": "Low",
+      "is_ticker": false
+    },
+    {
       "title": "US raises tariffs on Canadian vehicles, auto parts",
       "description": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
       "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-xml-mrss",
@@ -2742,17 +2756,6 @@
       "is_ticker": false
     },
     {
-      "title": "Germany's Bundeswehr races to rearm — but at what cost?",
-      "description": "Germany's armed forces will have more money than ever in 2027. But the record budget raises questions: Will it be spent on the right weapons? Can they manage to recruit thousands of new soldiers?",
-      "url": "https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-xml-mrss",
-      "published": "Thu, 31 Dec 2026 10:16:00 GMT",
-      "source": "Deutsche Welle",
-      "type": "rss",
-      "severity_score": 1,
-      "severity_level": "Low",
-      "is_ticker": false
-    },
-    {
       "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
       "description": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
       "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
@@ -2775,10 +2778,10 @@
       "is_ticker": false
     },
     {
-      "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
-      "description": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address",
-      "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
-      "published": "Fri, 01 Jan 2027 03:58:20 -0500",
+      "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+      "description": "French President Emmanuel Macron says that “history will judge” his 10 years in office and that it was “the greatest honor” of his life to serve France",
+      "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
+      "published": "Thu, 31 Dec 2026 16:09:20 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2786,10 +2789,10 @@
       "is_ticker": false
     },
     {
-      "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
-      "description": "French President Emmanuel Macron says that “history will judge” his 10 years in office and that it was “the greatest honor” of his life to serve France",
-      "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
-      "published": "Thu, 31 Dec 2026 16:09:20 -0500",
+      "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+      "description": "Taiwan's President Lai Ching-te calls for peace with China and preservation of the status quo in his New Year's address",
+      "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
+      "published": "Fri, 01 Jan 2027 03:58:20 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
@@ -2819,10 +2822,10 @@
       "is_ticker": false
     },
     {
-      "title": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
-      "description": "Brazil's President Luiz Inácio Lula da Silva has appointed Jorge Viana as Environment Minister in his fourth term",
-      "url": "https://abcnews.com/International/wireStory/brazils-lula-taps-jorge-viana-environment-minister-snubbing-139270264",
-      "published": "Wed, 30 Dec 2026 18:24:38 -0500",
+      "title": "Anglo American establishes $100M fund for those affected by Chile toxic spills",
+      "description": "Anglo American has announced a $100 million fund to support those affected by toxic discharges from Chile's Los Bronces copper mine",
+      "url": "https://abcnews.com/International/wireStory/anglo-american-establishes-100-million-fund-directly-affected-139266479",
+      "published": "Wed, 30 Dec 2026 14:14:29 -0500",
       "source": "ABC News International",
       "type": "rss",
       "severity_score": 1,
